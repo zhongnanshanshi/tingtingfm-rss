@@ -11,14 +11,32 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner><itunes:name>北京交通广播FM103.9</itunes:name></itunes:owner>
-    <lastBuildDate>Wed, 09 Dec 2026 23:04:11 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:44:22 +0800</lastBuildDate>
     <generator>tingtingfm-rss</generator>
+    <item>
+      <title>20261211期：行走天下（原联e会）</title>
+      <description>20261211期：行走天下（原联e会）</description>
+      <guid isPermaLink="false">ttfm-ydkvsPBbbJ</guid>
+      <pubDate>Fri, 11 Dec 2026 17:12:59 +0800</pubDate>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1211/e0/f4/e0f42ecfe291e034bfc0279bbaeab0ae.m4a?auth_key=1797921862-pCWjtwSw-0-dbcaf3848a50cfa6fcf16c2e27ecec12" type="audio/mp4" length="0"/>
+      <itunes:duration>00:57:25</itunes:duration>
+      <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPBbbJ</link>
+    </item>
+    <item>
+      <title>20261210期：羽绒服定价权正在换手</title>
+      <description>20261210期：羽绒服定价权正在换手</description>
+      <guid isPermaLink="false">ttfm-polrsLPARJ</guid>
+      <pubDate>Thu, 10 Dec 2026 17:12:58 +0800</pubDate>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1210/d4/71/d4712e24147167883198874df01761d1.m4a?auth_key=1797921862-KiIYe56Y-0-19d5b25404b629505c97eda2c47e760c" type="audio/mp4" length="0"/>
+      <itunes:duration>00:57:46</itunes:duration>
+      <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLPARJ</link>
+    </item>
     <item>
       <title>20261209期：从中餐申遗到中餐出海</title>
       <description>20261209期：从中餐申遗到中餐出海</description>
       <guid isPermaLink="false">ttfm-Lo7PspbRpa</guid>
       <pubDate>Wed, 09 Dec 2026 17:12:56 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1209/e6/e8/e6e88ada3cb119b27cfbbe45487c8691.m4a?auth_key=1797692650-ejqKFPkO-0-b0f2356d9a16c1428952f3a16fb8c70a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1209/e6/e8/e6e88ada3cb119b27cfbbe45487c8691.m4a?auth_key=1797921862-tVuMaZax-0-663f1185e256650dc17bbe8e7b8ef832" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Lo7PspbRpa</link>
     </item>
@@ -27,7 +45,7 @@
       <description>20261208期：机器人话题还在持续火爆， 离进家庭还有几步？</description>
       <guid isPermaLink="false">ttfm-ydkvsPrL4J</guid>
       <pubDate>Tue, 08 Dec 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1208/c8/ee/c8ee41fb50ec0b4217b23fdbad5064f8.m4a?auth_key=1797692650-wAJcZw9q-0-f23fb5792fd17f4bb3f7551d382666df" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1208/c8/ee/c8ee41fb50ec0b4217b23fdbad5064f8.m4a?auth_key=1797921862-V4WsEcj6-0-d1961dab4a0dfd83c2790aac51103d2b" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPrL4J</link>
     </item>
@@ -36,7 +54,7 @@
       <description>20261207期：天下看点：AI短剧突然刹车；字节腾讯阿里为AI办公投入十亿；AI发现密码缺陷</description>
       <guid isPermaLink="false">ttfm-VJLvspQA6o</guid>
       <pubDate>Mon, 07 Dec 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1207/3f/ea/3feac9eb3f2b158d8c4bba6bde6b23fe.m4a?auth_key=1797692650-iiNitFE6-0-59bae7c6691e6e3d01559f69b40121b3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1207/3f/ea/3feac9eb3f2b158d8c4bba6bde6b23fe.m4a?auth_key=1797921862-wgTGJUkU-0-6276838f94b36331f85ecc2a1e7f1f4f" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspQA6o</link>
     </item>
@@ -45,7 +63,7 @@
       <description>20261206期：中餐申遗・烟火文脉与数字守护</description>
       <guid isPermaLink="false">ttfm-qaN0swrDNd</guid>
       <pubDate>Sun, 06 Dec 2026 17:13:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1206/cf/fa/cffabcc05f80d5171f9e67516f51baae.m4a?auth_key=1797692650-yFgQU2UY-0-38db25c11ac539c03b9c4d746e5b6864" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1206/cf/fa/cffabcc05f80d5171f9e67516f51baae.m4a?auth_key=1797921862-0h19SS7i-0-d315017e7238a7afc0b57946107514d0" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:38</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/qaN0swrDNd</link>
     </item>
@@ -54,7 +72,7 @@
       <description>20261205期：从巴菲特去世谈起…</description>
       <guid isPermaLink="false">ttfm-ndKes1YPNa</guid>
       <pubDate>Sat, 05 Dec 2026 17:12:49 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1205/9e/49/9e49e5876c1b7e6ef36b91cce9039b27.m4a?auth_key=1797692650-964wVrPz-0-df0b009aa59d184289e683dc4fac820c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1205/9e/49/9e49e5876c1b7e6ef36b91cce9039b27.m4a?auth_key=1797921862-hzgznF0a-0-f4a60fe60fd12437400b4c6edce0e647" type="audio/mp4" length="0"/>
       <itunes:duration>00:58:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1YPNa</link>
     </item>
@@ -63,7 +81,7 @@
       <description>20261204期：热水器怎么选合适？</description>
       <guid isPermaLink="false">ttfm-6oDvsBv0ZJ</guid>
       <pubDate>Fri, 04 Dec 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1204/b0/3a/b03a1dd0c0fee0b34d30ee84067efd0f.m4a?auth_key=1797692650-PGISP307-0-ad0444cbd698787548a6d86680a1f053" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1204/b0/3a/b03a1dd0c0fee0b34d30ee84067efd0f.m4a?auth_key=1797921862-gEEZe7pP-0-f51491f678dbebc98bec1d5204be4c9f" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:29</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6oDvsBv0ZJ</link>
     </item>
@@ -72,7 +90,7 @@
       <description>20261203期：你今年的目标都实现了吗？</description>
       <guid isPermaLink="false">ttfm-xJvKsbKmmd</guid>
       <pubDate>Thu, 03 Dec 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1203/f1/cb/f1cbf86860cee7820ff2ab5765cebdb6.m4a?auth_key=1797692650-m5Sg2xXf-0-18345f84ab7741ea3f569144793b48c5" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1203/f1/cb/f1cbf86860cee7820ff2ab5765cebdb6.m4a?auth_key=1797921862-FZuYS6uH-0-19dbe4e742515a5a6bad0f7fae69f775" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xJvKsbKmmd</link>
     </item>
@@ -81,7 +99,7 @@
       <description>20261202期：车究竟是什么？兴趣？工具？娱乐？</description>
       <guid isPermaLink="false">ttfm-zJeWsW5Vjo</guid>
       <pubDate>Wed, 02 Dec 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1202/0b/c2/0bc2d69ba1a08e6987ae2fbdd4394ad7.m4a?auth_key=1797692650-GuAovChv-0-a0a9d4e8e4701bfcb70f7f8946d88de8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1202/0b/c2/0bc2d69ba1a08e6987ae2fbdd4394ad7.m4a?auth_key=1797921862-m9oJfSZx-0-cdb56bb6f02955bb34a85550c9c78100" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:15</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsW5Vjo</link>
     </item>
@@ -90,7 +108,7 @@
       <description>20261201期：小纸巾，大生意</description>
       <guid isPermaLink="false">ttfm-7oZbsWkWbo</guid>
       <pubDate>Tue, 01 Dec 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1201/49/af/49af0185a6a23567eff1deb94df29bd6.m4a?auth_key=1797692650-YB0eJ62j-0-9b99ea5cb42297f7075c6ecb59d5deba" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1201/49/af/49af0185a6a23567eff1deb94df29bd6.m4a?auth_key=1797921862-UR74HKI9-0-22fc61a8ba0b6f38af6f965f93d5f019" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/7oZbsWkWbo</link>
     </item>
@@ -99,7 +117,7 @@
       <description>20261130期：天下看点：冯骥对后AI时代的思考；AI证出黎曼猜想；外卖少了，美团反赚</description>
       <guid isPermaLink="false">ttfm-gay7s9EyLd</guid>
       <pubDate>Mon, 30 Nov 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1130/b2/2d/b22d2ca97be6de594cee68f64b9d760d.m4a?auth_key=1797692650-8Cohad4Z-0-d9e718eca4fd4ae640481e3ca492a318" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1130/b2/2d/b22d2ca97be6de594cee68f64b9d760d.m4a?auth_key=1797921862-zgHi4c5g-0-19c93109dee86bbf7f1b5cd17c3f1e4d" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9EyLd</link>
     </item>
@@ -108,7 +126,7 @@
       <description>20261129期：普通人也能玩科学</description>
       <guid isPermaLink="false">ttfm-ZJ3esK1pKo</guid>
       <pubDate>Sun, 29 Nov 2026 17:12:51 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1129/13/d6/13d6b56a098f5404ede7c447c42752d7.m4a?auth_key=1797692650-IxgHijsE-0-612abc4a4f85fffa11f962f734e21a4f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1129/13/d6/13d6b56a098f5404ede7c447c42752d7.m4a?auth_key=1797921862-XcHA9lqW-0-13f760ea24a496d1910bf8aa3e04116c" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esK1pKo</link>
     </item>
@@ -117,7 +135,7 @@
       <description>20261128期：您有输出型爱好吗？这期好玩~</description>
       <guid isPermaLink="false">ttfm-4o6Qs9ZNgd</guid>
       <pubDate>Sat, 28 Nov 2026 17:13:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1128/57/bf/57bfbf677829bb9718ebcb4f8d626cf2.m4a?auth_key=1797692650-ZgxSFcf2-0-a5f273e69cb6cb49e8622ca3d67b070b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1128/57/bf/57bfbf677829bb9718ebcb4f8d626cf2.m4a?auth_key=1797921862-0umyT8XG-0-823be9111c18a2712252c42adada329d" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:51</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs9ZNgd</link>
     </item>
@@ -126,7 +144,7 @@
       <description>20261127期：入冬第一台净化器，钱要花在哪里</description>
       <guid isPermaLink="false">ttfm-qaN0sw7EDd</guid>
       <pubDate>Fri, 27 Nov 2026 17:13:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1127/29/42/2942ccd3a324b9299b9fb021c276358d.m4a?auth_key=1797692650-vwPdjYPI-0-51a2415ebe10459a5e3671e653ba138e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1127/29/42/2942ccd3a324b9299b9fb021c276358d.m4a?auth_key=1797921862-c8ryjmWX-0-2af0d5806bed6bd300398fc262b209ce" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:45</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/qaN0sw7EDd</link>
     </item>
@@ -135,7 +153,7 @@
       <description>20261126期：你买东西更看重品质、款式、还是价格？</description>
       <guid isPermaLink="false">ttfm-6JW8s2QB2d</guid>
       <pubDate>Thu, 26 Nov 2026 17:13:27 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1126/e8/f8/e8f8e383f6bdcd1a6f5acec19a1d0cfb.m4a?auth_key=1797692650-PztwMqna-0-f37e88a31966deb0984a7d6759359df5" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1126/e8/f8/e8f8e383f6bdcd1a6f5acec19a1d0cfb.m4a?auth_key=1797921862-cUy2i06c-0-2e264b38fc4e8eb83901ffe28a86dd43" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2QB2d</link>
     </item>
@@ -144,7 +162,7 @@
       <description>20261125期：主机，买还是不买？</description>
       <guid isPermaLink="false">ttfm-goqZsGE6la</guid>
       <pubDate>Wed, 25 Nov 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1125/75/20/7520f2f9bf8db39c982d9bf7de7cfbeb.m4a?auth_key=1797692650-CGRBxXUb-0-c5d1c28a5760fe44ac5f0bc05561aa64" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1125/75/20/7520f2f9bf8db39c982d9bf7de7cfbeb.m4a?auth_key=1797921862-snT8C5D4-0-a17d241fd0d3e274fbd381d117744d0e" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsGE6la</link>
     </item>
@@ -153,7 +171,7 @@
       <description>20261124期：综艺为什么把讨论度抢走了？</description>
       <guid isPermaLink="false">ttfm-qaN0sw7OPd</guid>
       <pubDate>Tue, 24 Nov 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1124/d8/a1/d8a110b21a8f10a6a10f37785f1e4e74.m4a?auth_key=1797692650-H1hdW2n2-0-6f04169cbcfc8d32cb4e8bee97ce376c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1124/d8/a1/d8a110b21a8f10a6a10f37785f1e4e74.m4a?auth_key=1797921862-vHmZ0Olr-0-2a7da1b3e10c404bb4b431deab20ff5c" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:16</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/qaN0sw7OPd</link>
     </item>
@@ -162,7 +180,7 @@
       <description>20261123期：天下看点：ANT巨额IPO；AI办公三国争霸；AI短片逆势出圈；红果整治AI短剧</description>
       <guid isPermaLink="false">ttfm-3aMvs1xPGJ</guid>
       <pubDate>Mon, 23 Nov 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1123/be/e9/bee9ed08c3ab4fa3c19ba9f0f3ae26ea.m4a?auth_key=1797692650-0AZRqwHH-0-569a53b27e128604aa1d84a148d5549b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1123/be/e9/bee9ed08c3ab4fa3c19ba9f0f3ae26ea.m4a?auth_key=1797921862-aRJrb6zJ-0-62eb8a04839f3e18bef98b28f3d39820" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:23</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/3aMvs1xPGJ</link>
     </item>
@@ -171,7 +189,7 @@
       <description>20261122期：用绣花的精细干搬砖的活</description>
       <guid isPermaLink="false">ttfm-ydkvsP8ZeJ</guid>
       <pubDate>Sun, 22 Nov 2026 17:12:52 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1122/62/54/62542dc4f197504504c57fd3eda836bb.m4a?auth_key=1797692650-UqOndG3i-0-41dcf880fcda93c66d9d4a7967f59c1e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1122/62/54/62542dc4f197504504c57fd3eda836bb.m4a?auth_key=1797921862-ryTPHQtt-0-6c6785e333957b94afcb43d76fbc23bf" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:39</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsP8ZeJ</link>
     </item>
@@ -180,7 +198,7 @@
       <description>20261121期：我们什么时候能迎来机器人进家庭？</description>
       <guid isPermaLink="false">ttfm-0dGMsnpbAa</guid>
       <pubDate>Sat, 21 Nov 2026 17:13:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1121/86/fc/86fc1d8f48cb206868c1a60da5452b25.m4a?auth_key=1797692650-apYvsmEH-0-9074024b7a184774008c7a3610b67e43" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1121/86/fc/86fc1d8f48cb206868c1a60da5452b25.m4a?auth_key=1797921862-SBr3eUQ7-0-f6484a586d6364307050501270d8d560" type="audio/mp4" length="0"/>
       <itunes:duration>00:58:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnpbAa</link>
     </item>
@@ -189,7 +207,7 @@
       <description>20261120期：鲜食，凭什么火？</description>
       <guid isPermaLink="false">ttfm-4o6Qs9Km5d</guid>
       <pubDate>Fri, 20 Nov 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1120/ad/d1/add1c60823de5402c10a8147535dbf91.m4a?auth_key=1797692650-VR8Kuaqh-0-1710d6fab4ba486eb4f3c8a740207a31" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1120/ad/d1/add1c60823de5402c10a8147535dbf91.m4a?auth_key=1797921862-YqxbO06z-0-7e5760a419cace8813931132e6767278" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs9Km5d</link>
     </item>
@@ -198,7 +216,7 @@
       <description>20261119期：房产圈新玩法，先看装修方案，再决定买不买房？</description>
       <guid isPermaLink="false">ttfm-6JW8s2QDLd</guid>
       <pubDate>Thu, 19 Nov 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1119/c9/a0/c9a0f76248614851853caffca89232dd.m4a?auth_key=1797692650-2R3ZSFQu-0-33bfac795592e4c0a211d90536e3a419" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1119/c9/a0/c9a0f76248614851853caffca89232dd.m4a?auth_key=1797921862-fW8pV04C-0-f128d654707855b7af5c8e48e34d7bac" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2QDLd</link>
     </item>
@@ -207,7 +225,7 @@
       <description>20261118期：有线耳机的强势回归</description>
       <guid isPermaLink="false">ttfm-gay7s9Xb3d</guid>
       <pubDate>Wed, 18 Nov 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1118/84/db/84db5ca7530b220997bab845b1fc5e0f.m4a?auth_key=1797692650-qmpuPq0m-0-1b9935e80894d15308f009fb5edb67ef" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1118/84/db/84db5ca7530b220997bab845b1fc5e0f.m4a?auth_key=1797921862-v2fBPxRn-0-89ebb008db0bbc1d3ce78e15ec81dad0" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:54</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9Xb3d</link>
     </item>
@@ -216,7 +234,7 @@
       <description>20261117期：Token（词元）会成为话费么？</description>
       <guid isPermaLink="false">ttfm-0dGMsnpgna</guid>
       <pubDate>Tue, 17 Nov 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1117/81/0a/810afd47357b8c707501b758d07d9b90.m4a?auth_key=1797692650-E60D0zSQ-0-1c8fc450b35bebf2c076ab3ea19cb63f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1117/81/0a/810afd47357b8c707501b758d07d9b90.m4a?auth_key=1797921862-8hugZuAQ-0-48c7a7abaf1cf94d20a743a45dbfb34a" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnpgna</link>
     </item>
@@ -225,7 +243,7 @@
       <description>20261116期：天下看点：BLG夺冠B站送会员；AI偷走演员脸；野人先生首轮融资；机器人获KPI</description>
       <guid isPermaLink="false">ttfm-zJeWsWVzBo</guid>
       <pubDate>Mon, 16 Nov 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1116/18/09/1809f3fff6134727b801195db31cb4da.m4a?auth_key=1797692650-XSUIWh4j-0-6324e7c3d39fb32022447fc8cf096b49" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1116/18/09/1809f3fff6134727b801195db31cb4da.m4a?auth_key=1797921862-T0Cyx8uL-0-8cbc7f62a20624fa2c0dd3c0749fb284" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsWVzBo</link>
     </item>
@@ -234,7 +252,7 @@
       <description>20261115期：大模型能算出真优惠吗？</description>
       <guid isPermaLink="false">ttfm-kdjgsjQ2Oo</guid>
       <pubDate>Sun, 15 Nov 2026 17:12:51 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1115/c2/11/c211ded19989444bac70a8c93f4e11a9.m4a?auth_key=1797692650-MWutAyL0-0-654a83d6b18a612d6d572682d5460c09" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1115/c2/11/c211ded19989444bac70a8c93f4e11a9.m4a?auth_key=1797921862-x0VS4Hq2-0-7264045c992af0e584eae2aede89241c" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:24</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjQ2Oo</link>
     </item>
@@ -243,7 +261,7 @@
       <description>20261114期：天气变冷，如何科学调节心情？</description>
       <guid isPermaLink="false">ttfm-ydkvsP8ODJ</guid>
       <pubDate>Sat, 14 Nov 2026 17:12:49 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1114/d8/a7/d8a7cbcb97c3f39d5e674e986b2d5a73.m4a?auth_key=1797692650-nthii6Qp-0-70f4aeb59ac30f210f232be1d56644c4" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1114/d8/a7/d8a7cbcb97c3f39d5e674e986b2d5a73.m4a?auth_key=1797921862-35LQjah8-0-e8e3f5069b021fc6f8a64e1e860521f8" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:33</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsP8ODJ</link>
     </item>
@@ -252,7 +270,7 @@
       <description>20261113期：盘点双十一，看懂消费新趋势</description>
       <guid isPermaLink="false">ttfm-OdPXsz847d</guid>
       <pubDate>Fri, 13 Nov 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1113/cf/2e/cf2e4f270c836039257544cce08786ae.m4a?auth_key=1797692650-XuJFwCzo-0-7bda4025ea88fb5979cb467fc7759a9d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1113/cf/2e/cf2e4f270c836039257544cce08786ae.m4a?auth_key=1797921862-T5d6N7sg-0-77af7c51c26442b207756e8d8610feda" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:16</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/OdPXsz847d</link>
     </item>
@@ -261,7 +279,7 @@
       <description>20261112期：那些装修里的规矩，一定要遵守吗？</description>
       <guid isPermaLink="false">ttfm-raEvsAXklJ</guid>
       <pubDate>Thu, 12 Nov 2026 17:12:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1112/74/3b/743bee7b0a4801efd946240a27df81f2.m4a?auth_key=1797692650-OuO9mMfj-0-46e0f333bd800c4daa7204d3044e8367" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1112/74/3b/743bee7b0a4801efd946240a27df81f2.m4a?auth_key=1797921862-gT2Uoizi-0-b00d0a60358136001083a81754fd3bdf" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:23</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/raEvsAXklJ</link>
     </item>
@@ -270,7 +288,7 @@
       <description>20261111期：今年双十一，还是买手机的好时机吗？</description>
       <guid isPermaLink="false">ttfm-Lo7PspPz8a</guid>
       <pubDate>Wed, 11 Nov 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1111/f7/3b/f73b100b9f54c0d77afe3bb78d705214.m4a?auth_key=1797692650-syzAiyWS-0-f55156b3166deadb39f846a139638e1b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1111/f7/3b/f73b100b9f54c0d77afe3bb78d705214.m4a?auth_key=1797921862-Tt8HAqDb-0-39caeff0c888568b4328bdfd0c9ed86a" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Lo7PspPz8a</link>
     </item>
@@ -279,7 +297,7 @@
       <description>20261110期：桌面上的“造物机”------3D打印机选购指南！</description>
       <guid isPermaLink="false">ttfm-VJLvspK4mo</guid>
       <pubDate>Tue, 10 Nov 2026 17:12:59 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1110/90/62/90624c5cba018b20de5d17e4a7a5d495.m4a?auth_key=1797692650-EZu58766-0-bd9359c79b19b6ea2b10af0692d49c09" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1110/90/62/90624c5cba018b20de5d17e4a7a5d495.m4a?auth_key=1797921862-OQPQoOso-0-62699e01d38490c937f2b1a0d92b8a28" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:52</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspK4mo</link>
     </item>
@@ -288,7 +306,7 @@
       <description>20261109期：天下看点：AI词元进入直播间热销；AI冲击搜索引擎；人形机器人遇实战考验</description>
       <guid isPermaLink="false">ttfm-9onZsWLzQo</guid>
       <pubDate>Mon, 09 Nov 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1109/ba/83/ba83e6da1bc8db909b476bcb51ad2324.m4a?auth_key=1797692650-0asfvFV9-0-d26157a3543cf75c1c40722ae008b2ca" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1109/ba/83/ba83e6da1bc8db909b476bcb51ad2324.m4a?auth_key=1797921862-k1j4xVXr-0-3ef13f1d245c56705f102da1821e8362" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/9onZsWLzQo</link>
     </item>
@@ -297,7 +315,7 @@
       <description>20261108期：入冬护健康，科技来帮忙</description>
       <guid isPermaLink="false">ttfm-YdY3sxQBDa</guid>
       <pubDate>Sun, 08 Nov 2026 17:12:51 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1108/39/04/39040ad6f6ee6f43f946b54002434c5f.m4a?auth_key=1797692650-vdvF6xaV-0-e48a07ce9e61094e98cc1dc646ddc17a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1108/39/04/39040ad6f6ee6f43f946b54002434c5f.m4a?auth_key=1797921862-tn4fdnXD-0-6fedb5e4a004cc9f1259902a2ec502c7" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:28</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sxQBDa</link>
     </item>
@@ -306,7 +324,7 @@
       <description>20261107期：邀请TGA评委来聊聊影之刃零！</description>
       <guid isPermaLink="false">ttfm-7oZbsWrNro</guid>
       <pubDate>Sat, 07 Nov 2026 17:13:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1107/d6/9e/d69e82f501a3802ced93f56fd21959ec.m4a?auth_key=1797692650-eYAACUmH-0-12c1c942baa5f94bd8325398beb869fa" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1107/d6/9e/d69e82f501a3802ced93f56fd21959ec.m4a?auth_key=1797921862-euOyImdv-0-fdc4fa88584fb30b559728687e0eded5" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:33</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/7oZbsWrNro</link>
     </item>
@@ -315,7 +333,7 @@
       <description>20261106期：路由器选购，看懂WiFi新世代</description>
       <guid isPermaLink="false">ttfm-kdjgsjgY3o</guid>
       <pubDate>Fri, 06 Nov 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1106/92/51/9251669c3bce0efba1e444b34fa49698.m4a?auth_key=1797692650-JGvBeLXa-0-cba025a078981acea5277814cfdc4977" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1106/92/51/9251669c3bce0efba1e444b34fa49698.m4a?auth_key=1797921862-7m3lEe7P-0-caea44c977297bb8c536b58f25344997" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:03</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjgY3o</link>
     </item>
@@ -324,7 +342,7 @@
       <description>20261105期：全包圆家居装修</description>
       <guid isPermaLink="false">ttfm-QdBWs0b41o</guid>
       <pubDate>Thu, 05 Nov 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1105/53/eb/53eb28ba87418a28dc43ae76914ed6a5.m4a?auth_key=1797692650-ZELPzaxw-0-d295d44c65355a329ec2f5e3e116c422" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1105/53/eb/53eb28ba87418a28dc43ae76914ed6a5.m4a?auth_key=1797921862-KguVoN2f-0-84d16e29051c771b855ee6367880d3d9" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QdBWs0b41o</link>
     </item>
@@ -333,7 +351,7 @@
       <description>20261104期：双十一耳机推荐</description>
       <guid isPermaLink="false">ttfm-zJeWsWkB9o</guid>
       <pubDate>Wed, 04 Nov 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1104/c6/4b/c64b7fe84e0858eb58e67ce98b7e680b.m4a?auth_key=1797692650-o24GyOVL-0-bb453d256ad1fe37f7ccdfe911d13c13" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1104/c6/4b/c64b7fe84e0858eb58e67ce98b7e680b.m4a?auth_key=1797921862-p6oFnNLV-0-08c5cf56f564b61bd905f5fb8bfe7057" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:24</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsWkB9o</link>
     </item>
@@ -342,7 +360,7 @@
       <description>20261103期：泡泡玛特不灵了吗？</description>
       <guid isPermaLink="false">ttfm-2d9esKvlQd</guid>
       <pubDate>Tue, 03 Nov 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1103/96/ad/96ad28cfa9a8e5d71aa0815f7121a136.m4a?auth_key=1797692650-y4qfTaMp-0-07fe3f6d8bf09e4c0e9289be934bad8f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1103/96/ad/96ad28cfa9a8e5d71aa0815f7121a136.m4a?auth_key=1797921862-BwBNZkFV-0-e8d0dde361445e2799c842280fad99ef" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:30</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/2d9esKvlQd</link>
     </item>
@@ -351,7 +369,7 @@
       <description>20261102期：天下看点：泡泡玛特营收遇冷；红果短剧引热议；苹果AI牵手阿里；《影之刃零》发售</description>
       <guid isPermaLink="false">ttfm-Oo5psrpeQd</guid>
       <pubDate>Mon, 02 Nov 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1102/14/b4/14b4da0023072148dbafa568024749c2.m4a?auth_key=1797692650-3uGfVqXn-0-84edec59aa1e2568ba5115e987c4ad1c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1102/14/b4/14b4da0023072148dbafa568024749c2.m4a?auth_key=1797921862-Z7j0cpkW-0-3d3323d3c5c231927a7e96af3a84cfa2" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrpeQd</link>
     </item>
@@ -360,7 +378,7 @@
       <description>20261101期：广交会：AI 家电走进生活</description>
       <guid isPermaLink="false">ttfm-ZJ3esKRk9o</guid>
       <pubDate>Sun, 01 Nov 2026 17:12:52 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1101/30/3f/303f5ec15673089c10c938868b983234.m4a?auth_key=1797692650-SbUaaD86-0-54a4cca9e7d825373eda0ba24982fd6f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1101/30/3f/303f5ec15673089c10c938868b983234.m4a?auth_key=1797921862-3vB8ZYbn-0-e57ef260150aa08620e85447f0bcb5ec" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:46</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKRk9o</link>
     </item>
@@ -369,7 +387,7 @@
       <description>20261031期：汇报！我们都用AI做了这些！</description>
       <guid isPermaLink="false">ttfm-YdY3sxqyWa</guid>
       <pubDate>Sat, 31 Oct 2026 17:12:48 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1031/99/c7/99c7b360ee5b3e21c87ee502d893ffdc.m4a?auth_key=1797692650-JbxrV53H-0-5205b2a5e07b895e170b6234648d1ea1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1031/99/c7/99c7b360ee5b3e21c87ee502d893ffdc.m4a?auth_key=1797921862-8UAowPCD-0-b9f6de9a9e217b358913550665961d69" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:44</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sxqyWa</link>
     </item>
@@ -378,7 +396,7 @@
       <description>20261030期：整装公司的材料库，到底是怎么选出来的？</description>
       <guid isPermaLink="false">ttfm-OowlsbzEva</guid>
       <pubDate>Fri, 30 Oct 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1030/88/70/88709ac7089b7008d2fb670bcf9080fd.m4a?auth_key=1797692650-8uc8ElqS-0-797500cddf822fb20160fab155592abb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1030/88/70/88709ac7089b7008d2fb670bcf9080fd.m4a?auth_key=1797921862-PB1curBo-0-53450e74498f921142d548f91a025bfa" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:43</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/OowlsbzEva</link>
     </item>
@@ -387,7 +405,7 @@
       <description>20261029期：电视与投影怎么选？</description>
       <guid isPermaLink="false">ttfm-vJ0PsMRn3J</guid>
       <pubDate>Thu, 29 Oct 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1029/ab/27/ab27160bd57a0671f4e2e570c5dac853.m4a?auth_key=1797692650-2XbLLXGc-0-ce4abaa94c47737ce9ac537c47278bd6" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1029/ab/27/ab27160bd57a0671f4e2e570c5dac853.m4a?auth_key=1797921862-Jt22mXYF-0-8ac72438b99855dc8ca01df0715c87ac" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:13</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vJ0PsMRn3J</link>
     </item>
@@ -396,7 +414,7 @@
       <description>20261028期：电商的AI导购，能完全相信吗？</description>
       <guid isPermaLink="false">ttfm-9onZsW46jo</guid>
       <pubDate>Wed, 28 Oct 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1028/43/56/435652481b60e65da55711698941ee23.m4a?auth_key=1797692650-5zexpAr7-0-0faf5d6c18997740e63c8df77eb2d7b5" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1028/43/56/435652481b60e65da55711698941ee23.m4a?auth_key=1797921862-2KwXOUN9-0-b2a1b61c2e21e20266ba796d2dcb65e7" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:54</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/9onZsW46jo</link>
     </item>
@@ -405,7 +423,7 @@
       <description>20261027期：大闸蟹生意经变了么？</description>
       <guid isPermaLink="false">ttfm-QJgAsY0rro</guid>
       <pubDate>Tue, 27 Oct 2026 17:12:27 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1027/c1/a5/c1a5e28a662bbba04846b9464fc85d32.m4a?auth_key=1797692650-LZ4qqADb-0-634d0956183db7e72b509cb8581c0120" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1027/c1/a5/c1a5e28a662bbba04846b9464fc85d32.m4a?auth_key=1797921862-U9Gxd7NR-0-29d5071035508ad5b63531e2c096f0c9" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:23</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsY0rro</link>
     </item>
@@ -414,7 +432,7 @@
       <description>20261026期：天下看点：小鹏经理发言争议；星巴克消费入座；Deepseek开源；国家保障就业</description>
       <guid isPermaLink="false">ttfm-Lo7Psp9KZa</guid>
       <pubDate>Mon, 26 Oct 2026 17:12:55 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1026/8b/1a/8b1a405f63f6bb23cc374eaaf8e11174.m4a?auth_key=1797692650-TKlMCnLc-0-e8a8be967af2e2fa96f53d293f1ae14d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1026/8b/1a/8b1a405f63f6bb23cc374eaaf8e11174.m4a?auth_key=1797921862-sA9v6Esh-0-bcba43bf659d471cdf66203cf1c5ce5f" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:36</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Lo7Psp9KZa</link>
     </item>
@@ -423,7 +441,7 @@
       <description>20261025期：现代科技如何守护古老长城？</description>
       <guid isPermaLink="false">ttfm-VJLvspnypo</guid>
       <pubDate>Sun, 25 Oct 2026 17:13:14 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1025/27/97/2797cff873981565b1bbd171fdf03884.m4a?auth_key=1797692650-pYo47LSr-0-63587674f46728eb848b8aee59eadef7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1025/27/97/2797cff873981565b1bbd171fdf03884.m4a?auth_key=1797921862-XYX6Hl6a-0-520ea139797f0cd541caf8f4c9dbbe3a" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:13</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspnypo</link>
     </item>
@@ -432,7 +450,7 @@
       <description>20261024期：这些宝藏up主，千万别错过！</description>
       <guid isPermaLink="false">ttfm-0dGMsn9kwa</guid>
       <pubDate>Sat, 24 Oct 2026 17:13:10 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1024/18/bf/18bfb65d6c13ff05caf7827bee28305f.m4a?auth_key=1797692650-lpay6t6g-0-68354a167e8dbf85036b8b8d05177bba" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1024/18/bf/18bfb65d6c13ff05caf7827bee28305f.m4a?auth_key=1797921862-inG0wfzp-0-cd30a4b58c7c2de406b73f5e35d87f71" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:50</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsn9kwa</link>
     </item>
@@ -441,7 +459,7 @@
       <description>20261023期：双十一AI新变革</description>
       <guid isPermaLink="false">ttfm-ZJ3esKVRYo</guid>
       <pubDate>Fri, 23 Oct 2026 17:13:00 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1023/1d/e8/1de84e0e818c6f4674f2ed7a062099a8.m4a?auth_key=1797692650-gEgFA8bU-0-a39691cd1f5f66a08dd997b0b5ecfd7b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1023/1d/e8/1de84e0e818c6f4674f2ed7a062099a8.m4a?auth_key=1797921862-4C2NqK5C-0-ca1b796d6a26a3d84a1f5c0ebf3f6599" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:00</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKVRYo</link>
     </item>
@@ -450,7 +468,7 @@
       <description>20261022期：手机销量下滑，AI硬件成新宠</description>
       <guid isPermaLink="false">ttfm-ndKes1718a</guid>
       <pubDate>Thu, 22 Oct 2026 17:12:59 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1022/b5/1e/b51e1a674a13da813176a5a0e2180d7b.m4a?auth_key=1797692650-nVCRU9ij-0-4f2a01275704fb63c1c899ad0e48ddba" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1022/b5/1e/b51e1a674a13da813176a5a0e2180d7b.m4a?auth_key=1797921862-uBon0hjd-0-3a5bd55ee106599ba142cbc0f1e7f7b4" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1718a</link>
     </item>
@@ -459,7 +477,7 @@
       <description>20261021期：防窥屏是谁的刚需？</description>
       <guid isPermaLink="false">ttfm-gay7s9VN8d</guid>
       <pubDate>Wed, 21 Oct 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1021/fe/b9/feb994d50795589c6da0efa827572b76.m4a?auth_key=1797692650-mXCutOcL-0-c958bd77e7b2dc299a4d66073e37d16f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1021/fe/b9/feb994d50795589c6da0efa827572b76.m4a?auth_key=1797921862-IiWyTqad-0-b06c61ab28f16daec4019347bb88efe0" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:25</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9VN8d</link>
     </item>
@@ -468,7 +486,7 @@
       <description>20261020期：红果对阵绿泡泡，短剧大战真的来了？</description>
       <guid isPermaLink="false">ttfm-xo4GsK85Od</guid>
       <pubDate>Tue, 20 Oct 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1020/47/9e/479e14c5ff28424e484818bdea38df98.m4a?auth_key=1797692650-XM0hx3Ih-0-9d6f17f358ded49ff6042639d0b8fbd4" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1020/47/9e/479e14c5ff28424e484818bdea38df98.m4a?auth_key=1797921862-Ogbd3KsF-0-397dd4c6771b65051916a0085010429a" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsK85Od</link>
     </item>
@@ -477,7 +495,7 @@
       <description>20261019期：天下看点：AI算力涌向短剧？；AI卧底智斗电诈；LV在中国遇冷</description>
       <guid isPermaLink="false">ttfm-PorqsvQ4xd</guid>
       <pubDate>Mon, 19 Oct 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1019/70/4f/704f26fecf3b369a4488a3c3e399e4f5.m4a?auth_key=1797692650-puraB2qd-0-624fd3f6dcb39ece23e9787765f240f4" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1019/70/4f/704f26fecf3b369a4488a3c3e399e4f5.m4a?auth_key=1797921862-MCPuurHv-0-1b01619d7b7ef684e04547b08d7ccc6d" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:43</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PorqsvQ4xd</link>
     </item>
@@ -486,7 +504,7 @@
       <description>20261018期：更年期，是一种怎样的经历？</description>
       <guid isPermaLink="false">ttfm-eaVrsA0K6a</guid>
       <pubDate>Sun, 18 Oct 2026 17:12:20 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1018/75/57/75576503daca73c98543bf0f7c26177b.m4a?auth_key=1797692650-ev8psRQi-0-4929785dcce2e0ed4c80a53f66f3210f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1018/75/57/75576503daca73c98543bf0f7c26177b.m4a?auth_key=1797921862-wynX0F7m-0-6dacdaff45d3a22981249bdbd1270240" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eaVrsA0K6a</link>
     </item>
@@ -495,7 +513,7 @@
       <description>20261017期：面对热搜，你有过疲劳吗？</description>
       <guid isPermaLink="false">ttfm-ydkvsPWnwJ</guid>
       <pubDate>Sat, 17 Oct 2026 17:12:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1017/cc/3b/cc3b57c05d09af02d1ca4fef778b6b68.m4a?auth_key=1797692650-PXOn7pWD-0-607d5141733bc879705e95539f6d026a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1017/cc/3b/cc3b57c05d09af02d1ca4fef778b6b68.m4a?auth_key=1797921862-Htgp9r3a-0-195ef80831fc32560a420967814e34ff" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:16</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPWnwJ</link>
     </item>
@@ -504,7 +522,7 @@
       <description>20261016期：记住这套顺口溜儿，装修不踩坑！</description>
       <guid isPermaLink="false">ttfm-vdz8sOeBqa</guid>
       <pubDate>Fri, 16 Oct 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1016/93/31/93318b31b7945a463230f8ac13e88c61.m4a?auth_key=1797692650-qFFEcS3Z-0-583e1b3e19a333090c7034931c842418" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1016/93/31/93318b31b7945a463230f8ac13e88c61.m4a?auth_key=1797921862-RCSOkns0-0-1c507e0896a0645cd6bf6b2a2d52451d" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:27</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOeBqa</link>
     </item>
@@ -513,7 +531,7 @@
       <description>20261015期：秋冬主流加湿器选购全攻略</description>
       <guid isPermaLink="false">ttfm-QdBWs0pMko</guid>
       <pubDate>Thu, 15 Oct 2026 17:12:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1015/58/09/5809fb0ef2d153d7e3d19dd9b3f0ee58.m4a?auth_key=1797692650-idzdI1YF-0-0ed3c97cac664e9595b7e05a25b218a0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1015/58/09/5809fb0ef2d153d7e3d19dd9b3f0ee58.m4a?auth_key=1797921862-yCvc2XQr-0-2bc8483f25ce27c8362ed640a686e448" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:38</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QdBWs0pMko</link>
     </item>
@@ -522,7 +540,7 @@
       <description>20261014期：当运营商开始搞AI</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6wYEd</guid>
       <pubDate>Wed, 14 Oct 2026 17:12:55 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1014/37/9f/379fcef85414d085c2c333f974244ddc.m4a?auth_key=1797692650-EagobpPy-0-c3f3674a0018d21411cf218bea58fb76" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1014/37/9f/379fcef85414d085c2c333f974244ddc.m4a?auth_key=1797921862-2FNouHAm-0-128c7f9b3667c778b08d587849d36806" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:26</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6wYEd</link>
     </item>
@@ -531,7 +549,7 @@
       <description>20261013期：解码郑钦文的商业版图</description>
       <guid isPermaLink="false">ttfm-ydkvsPWjgJ</guid>
       <pubDate>Tue, 13 Oct 2026 17:13:01 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1013/9c/7f/9c7f08b64fdccd1ddf0c2148886b85a5.m4a?auth_key=1797692650-aSf59hQQ-0-f5ef14023aef1131023748a7c0080103" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1013/9c/7f/9c7f08b64fdccd1ddf0c2148886b85a5.m4a?auth_key=1797921862-19q6k3cH-0-37dbdabdb21487431bf35e29ccadad6b" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPWjgJ</link>
     </item>
@@ -540,7 +558,7 @@
       <description>20261012期：天下看点：新质生产力顶层文件出台；豆包转型；安踏入股彪马遇考；具身乐园迎运营大考</description>
       <guid isPermaLink="false">ttfm-ea8RsgRALd</guid>
       <pubDate>Mon, 12 Oct 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1012/d2/93/d293623e773e3a5d25175b136f0d7fbe.m4a?auth_key=1797692650-0901Uw6z-0-71d27f2bd4a9d27cf0b5f94f93142c22" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1012/d2/93/d293623e773e3a5d25175b136f0d7fbe.m4a?auth_key=1797921862-1hHmS4G4-0-84b0d596a32d95f343a5e85bfbd699cb" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:22</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsgRALd</link>
     </item>
@@ -549,7 +567,7 @@
       <description>20261011期：银发出行，守望夕阳</description>
       <guid isPermaLink="false">ttfm-6JW8s2Yevd</guid>
       <pubDate>Sun, 11 Oct 2026 17:13:16 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1011/33/f2/33f2ce814abdc3f8ee54ab56df9f8b99.m4a?auth_key=1797692650-V4s8KXX3-0-5702b1cfdf461b1951c0d8c354b0697d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1011/33/f2/33f2ce814abdc3f8ee54ab56df9f8b99.m4a?auth_key=1797921862-IPaUAj7N-0-6cb0eae1735e999ef344b92919f84bcb" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:54</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2Yevd</link>
     </item>
@@ -558,7 +576,7 @@
       <description>20261010期：难忘的数码产品</description>
       <guid isPermaLink="false">ttfm-ZdRjs8ypZd</guid>
       <pubDate>Sat, 10 Oct 2026 17:12:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1010/9e/de/9ede8cb3f56659ab81e2bc8fda6a4725.m4a?auth_key=1797692650-PgYy8c87-0-1906f3a7c2791abb7ac099905e10a4bf" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1010/9e/de/9ede8cb3f56659ab81e2bc8fda6a4725.m4a?auth_key=1797921862-U6TUo7mn-0-6e70245d9350115f041814719db42e08" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:50</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs8ypZd</link>
     </item>
@@ -567,7 +585,7 @@
       <description>20261009期：装修的安全感和不安全感</description>
       <guid isPermaLink="false">ttfm-xJvKsbDb0d</guid>
       <pubDate>Fri, 09 Oct 2026 17:12:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1009/20/12/201286eca325b5e1e7c6aacfead591ec.m4a?auth_key=1797692650-QrKFc4vP-0-0eb530de30da1afa9ed2455647e39a07" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1009/20/12/201286eca325b5e1e7c6aacfead591ec.m4a?auth_key=1797921862-WdfNVI7u-0-5dccc607ac43d2af7b7167fed9fa46ce" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xJvKsbDb0d</link>
     </item>
@@ -576,7 +594,7 @@
       <description>20261008期：当假期被拼成13天，文旅市场发生了什么？</description>
       <guid isPermaLink="false">ttfm-xo4GsKQmgd</guid>
       <pubDate>Thu, 08 Oct 2026 17:12:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1008/da/fd/dafdedc1dea3dc27913920b1bd3b7e05.m4a?auth_key=1797692650-M9RRPsVl-0-d379cd11096b52395dea754011d8775a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1008/da/fd/dafdedc1dea3dc27913920b1bd3b7e05.m4a?auth_key=1797921862-xd0gUHyJ-0-3dd50f9955e1b1fc32beba5aaf0dcd0a" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsKQmgd</link>
     </item>
@@ -585,7 +603,7 @@
       <description>20261007期：外骨骼已经发展成这样了？！快来听听嘉宾的亲身体验！</description>
       <guid isPermaLink="false">ttfm-7oZbsWMeQo</guid>
       <pubDate>Wed, 07 Oct 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1007/31/8f/318f8cac102f7f546eb07586cde61a10.m4a?auth_key=1797692650-JB8Tnp8h-0-0f8ed63f9d521b00d831dd79679e9ef0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1007/31/8f/318f8cac102f7f546eb07586cde61a10.m4a?auth_key=1797921862-MM7YB4Hg-0-8ac72fc2947ffcfb425d9c7c03ea9c51" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:29</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/7oZbsWMeQo</link>
     </item>
@@ -594,7 +612,7 @@
       <description>20261006期：这些好用的办公外设 你都用过吗？</description>
       <guid isPermaLink="false">ttfm-ZoAws1MA8J</guid>
       <pubDate>Tue, 06 Oct 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1006/28/1e/281ed52061cd6bd1740793d56112e4b2.m4a?auth_key=1797692650-9CIixSFd-0-49fbdbca96d04f77d646817cf31d009d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1006/28/1e/281ed52061cd6bd1740793d56112e4b2.m4a?auth_key=1797921862-kH3xWMtt-0-0ccbaa6080c843a8548c1b354a1bead9" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:56</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1MA8J</link>
     </item>
@@ -603,7 +621,7 @@
       <description>20261005期：中文脱口秀不瘟不火？</description>
       <guid isPermaLink="false">ttfm-gay7s99p7d</guid>
       <pubDate>Mon, 05 Oct 2026 17:12:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1005/4c/9d/4c9d5f824863473f95466ebdbeb8830c.m4a?auth_key=1797692650-m0UVPHQ2-0-37743c9f403027f6554f8b1cf1b3a381" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1005/4c/9d/4c9d5f824863473f95466ebdbeb8830c.m4a?auth_key=1797921862-BwNlatnt-0-0bc21d2a08725b02e9ca5ade334053a7" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:36</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s99p7d</link>
     </item>
@@ -612,7 +630,7 @@
       <description>20261004期：全包圆家装节目</description>
       <guid isPermaLink="false">ttfm-gay7s99lQd</guid>
       <pubDate>Sun, 04 Oct 2026 17:13:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1004/6c/74/6c7412049a79f5fc98777f3f60dfee48.m4a?auth_key=1797692650-YXaVjP8s-0-945111badf5b15b0377fd2b581fca160" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1004/6c/74/6c7412049a79f5fc98777f3f60dfee48.m4a?auth_key=1797921862-hEcAjwXa-0-90c6e0534b462f5f50791be44392e6bf" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s99lQd</link>
     </item>
@@ -621,7 +639,7 @@
       <description>20261003期：假期可以畅快听音乐节了？今年音乐节有哪些特点？</description>
       <guid isPermaLink="false">ttfm-VJLvspp0Bo</guid>
       <pubDate>Sat, 03 Oct 2026 17:13:21 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1003/ee/c4/eec4b5e85049f2ca57b5307161a08f51.m4a?auth_key=1797692650-VQ1Hm9Yf-0-7439cbe38d1b830fa69184016bdee631" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1003/ee/c4/eec4b5e85049f2ca57b5307161a08f51.m4a?auth_key=1797921862-3xwh7QIf-0-25c55d5e483f5cc844f454c946ac397a" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:34</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspp0Bo</link>
     </item>
@@ -630,7 +648,7 @@
       <description>20261002期：大国工匠来做客！未来轨道交通的智慧工地还会更“聪明”吗？</description>
       <guid isPermaLink="false">ttfm-MJmvseeV1d</guid>
       <pubDate>Fri, 02 Oct 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1002/8a/e9/8ae9b966047f1a11eb5060e84e3cd0d9.m4a?auth_key=1797692650-dKTn6DPz-0-32701857699fc7ff8c9bcd2be9a3fb60" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1002/8a/e9/8ae9b966047f1a11eb5060e84e3cd0d9.m4a?auth_key=1797921862-8ruZTzqo-0-c9f03eb80d1802d0381a83466199409e" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvseeV1d</link>
     </item>
@@ -639,7 +657,7 @@
       <description>20261001期：大国工匠来做客！聊聊火箭装配的那些事</description>
       <guid isPermaLink="false">ttfm-YdY3sxxjXa</guid>
       <pubDate>Thu, 01 Oct 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1001/c9/2b/c92b36eb2ba9fea3e6c29e5d0d995a06.m4a?auth_key=1797692650-fEM4Hu8u-0-db233941c2c01671e66935fc7753d104" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1001/c9/2b/c92b36eb2ba9fea3e6c29e5d0d995a06.m4a?auth_key=1797921862-RNqfSJOg-0-e485223781a97081fb4d9fb04dd2bdc0" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:29</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sxxjXa</link>
     </item>
@@ -648,7 +666,7 @@
       <description>20260930期：相机租赁、旅拍修图...我们还为出片花过什么钱？</description>
       <guid isPermaLink="false">ttfm-ZoAws115zJ</guid>
       <pubDate>Wed, 30 Sep 2026 17:12:56 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0930/69/1f/691f2baee7ce41d2cc0eb0c9405fae70.m4a?auth_key=1797692650-7mKLe58i-0-f8189b361cc5fc876d46205e3a20e06d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0930/69/1f/691f2baee7ce41d2cc0eb0c9405fae70.m4a?auth_key=1797921862-gruCowyS-0-730394d18c198b6d6ddbe72b145b5963" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws115zJ</link>
     </item>
@@ -657,7 +675,7 @@
       <description>20260929期：长假7天，怎么帮孩子把状态稳住？</description>
       <guid isPermaLink="false">ttfm-goqZsGGAqa</guid>
       <pubDate>Tue, 29 Sep 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0929/8e/8f/8e8f6d322a8160f427ca6c0c13800d78.m4a?auth_key=1797692650-nxnTLHTC-0-1fcfb638ab6961104b5a2c27c067ea48" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0929/8e/8f/8e8f6d322a8160f427ca6c0c13800d78.m4a?auth_key=1797921862-BNtIvduI-0-d8423da035e241cdb88b04e825255caa" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:36</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsGGAqa</link>
     </item>
@@ -666,7 +684,7 @@
       <description>20260928期：天下看点：微信AI迭代；中东巨资入局瑞幸；OpenAI紧急叫停相关模型训练工作</description>
       <guid isPermaLink="false">ttfm-raEvsAAQLJ</guid>
       <pubDate>Mon, 28 Sep 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0928/44/99/44994051d46cda5c5811bb398a598a2f.m4a?auth_key=1797692650-J1EBwxHD-0-64c99340441a3f48ca4caee2450152df" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0928/44/99/44994051d46cda5c5811bb398a598a2f.m4a?auth_key=1797921862-TP6iOmmC-0-3e2b23169347cad25eb5aa64a601ee02" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:21</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/raEvsAAQLJ</link>
     </item>
@@ -675,7 +693,7 @@
       <description>20260927期：AI 动画来了，画师何去何从？</description>
       <guid isPermaLink="false">ttfm-3aMvs11ZrJ</guid>
       <pubDate>Sun, 27 Sep 2026 17:12:52 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0927/92/c4/92c42129642d0be5546e058b3ab0f589.m4a?auth_key=1797692650-mRU5K9Aw-0-fcfc24692fb348afa53e9ef3a8b9ce52" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0927/92/c4/92c42129642d0be5546e058b3ab0f589.m4a?auth_key=1797921862-WX8mkPtD-0-4059aadcaaca744e531dbec5fab177c9" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/3aMvs11ZrJ</link>
     </item>
@@ -684,7 +702,7 @@
       <description>20260926期：假期看什么？这份八部佳作清单请查收</description>
       <guid isPermaLink="false">ttfm-Oo5psrr6jd</guid>
       <pubDate>Sat, 26 Sep 2026 17:12:49 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0926/d7/2d/d72dbef86e61224a2e308d38f5c7c544.m4a?auth_key=1797692650-bdsCL4RY-0-c87749ffe5ce27d37819125938de4681" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0926/d7/2d/d72dbef86e61224a2e308d38f5c7c544.m4a?auth_key=1797921862-XyAWkdce-0-512b247b4d298dce990ba637e9ee6ea6" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:46</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrr6jd</link>
     </item>
@@ -693,7 +711,7 @@
       <description>20260925期：假日出行必备科技好物推荐</description>
       <guid isPermaLink="false">ttfm-VJLvsppLbo</guid>
       <pubDate>Fri, 25 Sep 2026 17:12:31 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0925/f4/09/f409551be9c2faf08b65d72491b72a88.m4a?auth_key=1797692650-DDCPnisJ-0-f1e6bd5f5e65d9f84e962b711db67e48" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0925/f4/09/f409551be9c2faf08b65d72491b72a88.m4a?auth_key=1797921862-1wZfR3EP-0-40af4e854c96126aafe8bf989ea17657" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:16</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvsppLbo</link>
     </item>
@@ -702,7 +720,7 @@
       <description>20260924期：装修验收的这些细节，你知道吗？</description>
       <guid isPermaLink="false">ttfm-4o6Qs99w8d</guid>
       <pubDate>Thu, 24 Sep 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0924/29/08/2908a184682006ed85cb0dace1f63cd4.m4a?auth_key=1797692650-LZEZSeAf-0-e6fa657680421f17d630606bf1538725" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0924/29/08/2908a184682006ed85cb0dace1f63cd4.m4a?auth_key=1797921862-vumfFqAv-0-1e819512c0cc9b7d0a192babbbe5f4c9" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:30</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs99w8d</link>
     </item>
@@ -711,7 +729,7 @@
       <description>20260923期：假期前夕，这些好用的拍摄工具你都了解吗？</description>
       <guid isPermaLink="false">ttfm-ndKes11Oya</guid>
       <pubDate>Wed, 23 Sep 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0923/83/2d/832de2b0d85b9fc9628720adbec075dc.m4a?auth_key=1797692650-mBUCF1hH-0-72283cb834f5763da14111c542f3363f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0923/83/2d/832de2b0d85b9fc9628720adbec075dc.m4a?auth_key=1797921862-9V7Oza2c-0-31b8a2eb8eb735f149cbeb4e939ae0a6" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:55</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes11Oya</link>
     </item>
@@ -720,7 +738,7 @@
       <description>20260922期：“养生月饼”火了：真健康，还是新噱头？</description>
       <guid isPermaLink="false">ttfm-gay7s996qd</guid>
       <pubDate>Tue, 22 Sep 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0922/e9/9a/e99a4599d25e0a4e10e9b28d7fdccf8e.m4a?auth_key=1797692650-fRreJ6Tg-0-5ad75106604b89a78898e13abac41c74" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0922/e9/9a/e99a4599d25e0a4e10e9b28d7fdccf8e.m4a?auth_key=1797921862-ltsS1A1q-0-26fc79e8b2543ada6ce060329771f06b" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s996qd</link>
     </item>
@@ -729,7 +747,7 @@
       <description>20260921期：天下看点：钟薛高复出价格腰斩；野人先生真正护城河；机器人零样本通过家务测试</description>
       <guid isPermaLink="false">ttfm-5aOXs1yQ6J</guid>
       <pubDate>Mon, 21 Sep 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0921/c9/43/c94312befd418d51c0f2741799793002.m4a?auth_key=1797692650-G2Np8Ujv-0-35411760d17ffc90d968c7fd81f0171d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0921/c9/43/c94312befd418d51c0f2741799793002.m4a?auth_key=1797921862-YpB9BPt7-0-3390d2a742e0219a2ba3c60e486562a8" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:33</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs1yQ6J</link>
     </item>
@@ -738,7 +756,7 @@
       <description>20260920期：解码巨人之旅330</description>
       <guid isPermaLink="false">ttfm-zJeWsWBXGo</guid>
       <pubDate>Sun, 20 Sep 2026 17:12:52 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0920/c8/ae/c8ae7629c105885629130f6c22424940.m4a?auth_key=1797692650-GDkNn8Ul-0-b2394df1534a959a493e1479d0803ebf" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0920/c8/ae/c8ae7629c105885629130f6c22424940.m4a?auth_key=1797921862-76AlejNh-0-a3b04667c095d7730921ae99bb80d35d" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsWBXGo</link>
     </item>
@@ -747,7 +765,7 @@
       <description>20260919期：演唱会内卷升级：卷票价、卷场景、卷城市联动</description>
       <guid isPermaLink="false">ttfm-3aMvs1vYPJ</guid>
       <pubDate>Sat, 19 Sep 2026 17:12:51 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0919/f5/ee/f5ee3ca831d4ef336864dd1d6b397256.m4a?auth_key=1797692650-PPDnaEfm-0-5f9fffe0a78dfda4fd51a87d2d217953" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0919/f5/ee/f5ee3ca831d4ef336864dd1d6b397256.m4a?auth_key=1797921862-I38WWD06-0-14f7433f19d6481024c295ab87413ac7" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:31</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/3aMvs1vYPJ</link>
     </item>
@@ -756,7 +774,7 @@
       <description>20260918期：商场大食堂化时代降临</description>
       <guid isPermaLink="false">ttfm-eaVrsAXnea</guid>
       <pubDate>Fri, 18 Sep 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0918/bd/0b/bd0b647957e7fce3dcc61eae9f798b8f.m4a?auth_key=1797692650-Q3ggUa1e-0-94b70b4acbe87234cf5dd27fde9c1665" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0918/bd/0b/bd0b647957e7fce3dcc61eae9f798b8f.m4a?auth_key=1797921862-a3cbkpf6-0-b4fb3cff310e40d74667cab141738eba" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:22</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eaVrsAXnea</link>
     </item>
@@ -765,7 +783,7 @@
       <description>20260917期：科技改变家装</description>
       <guid isPermaLink="false">ttfm-vdz8sOmV6a</guid>
       <pubDate>Thu, 17 Sep 2026 17:12:59 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0917/ba/36/ba36240d146956ae7e6c9216494d319f.m4a?auth_key=1797692650-JaKZuDJJ-0-06ce365e54f1c48bd42483dccedf3bfb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0917/ba/36/ba36240d146956ae7e6c9216494d319f.m4a?auth_key=1797921862-ipe3rEYA-0-d87f5f02a726b0c3766efeba017a962c" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:36</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOmV6a</link>
     </item>
@@ -774,7 +792,7 @@
       <description>20260916期：耳机展洞察行业新方向</description>
       <guid isPermaLink="false">ttfm-ea8Rsgx29d</guid>
       <pubDate>Wed, 16 Sep 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0916/4b/a3/4ba3a1f2401fc2dacf99132261759b97.m4a?auth_key=1797692650-SJktVmON-0-b0d47c19e556e11eef1b0d512a4fa535" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0916/4b/a3/4ba3a1f2401fc2dacf99132261759b97.m4a?auth_key=1797921862-F1hnYrqC-0-f2e8ebab9515c3b73a4d53c23697ee03" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:22</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8Rsgx29d</link>
     </item>
@@ -783,7 +801,7 @@
       <description>20260915期：AI短剧冲量后市场大洗牌</description>
       <guid isPermaLink="false">ttfm-6JW8s2lvld</guid>
       <pubDate>Tue, 15 Sep 2026 17:13:26 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0915/74/b7/74b7898d43e70706bd7f430d712fb648.m4a?auth_key=1797692650-PgRFdcXl-0-0d6e31a48a4a455ba6843f3cc0e7b30f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0915/74/b7/74b7898d43e70706bd7f430d712fb648.m4a?auth_key=1797921862-QfHlWtQJ-0-354a4739384b58c806daf8ad3d023def" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2lvld</link>
     </item>
@@ -792,7 +810,7 @@
       <description>20260914期：天下看点：2026服贸会圆满落幕；iPhone Due预售火爆；2026外滩大会</description>
       <guid isPermaLink="false">ttfm-ZoAws1D4YJ</guid>
       <pubDate>Mon, 14 Sep 2026 17:11:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0914/28/70/2870a4600cd36bc74bccb7b4b4c0d665.m4a?auth_key=1797692650-XMIFUIFd-0-7273e044cd4afcf428b8e4bdc7253a1b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0914/28/70/2870a4600cd36bc74bccb7b4b4c0d665.m4a?auth_key=1797921862-P83XR8fN-0-5933278a4a560f75970b71aebcf41275" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:48</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1D4YJ</link>
     </item>
@@ -801,7 +819,7 @@
       <description>20260913期：服贸会上的老字号</description>
       <guid isPermaLink="false">ttfm-goqZsG17Ka</guid>
       <pubDate>Sun, 13 Sep 2026 17:13:20 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0913/09/94/0994a40868ce9e78e44c11ff6fc1c820.m4a?auth_key=1797692650-mRA4wHib-0-698898607bf314d6943e78512f1a12ce" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0913/09/94/0994a40868ce9e78e44c11ff6fc1c820.m4a?auth_key=1797921862-kugbX9ql-0-ce33a27b18e567132efa64c83ea1bca6" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:24</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsG17Ka</link>
     </item>
@@ -810,7 +828,7 @@
       <description>20260912期：从柏林电子消费展看电子消费产品的去屏幕化</description>
       <guid isPermaLink="false">ttfm-PorqsvBBRd</guid>
       <pubDate>Sat, 12 Sep 2026 17:13:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0912/c8/70/c870f47e6b62d845035ee488f9aae63c.m4a?auth_key=1797692650-zuGPaeLL-0-f1f77f8b3ed339c4937a3e778b5f8ad7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0912/c8/70/c870f47e6b62d845035ee488f9aae63c.m4a?auth_key=1797921862-iGVMulyX-0-953308feb99edeab6bf55ec7377c5e5a" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:32</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PorqsvBBRd</link>
     </item>
@@ -819,7 +837,7 @@
       <description>20260911期：阔屏三折叠新形态破局新生</description>
       <guid isPermaLink="false">ttfm-zJeWsWBLLo</guid>
       <pubDate>Fri, 11 Sep 2026 17:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0911/34/c3/34c351a6acf4e4534ab332f66155961f.m4a?auth_key=1797692650-WOAxPMaG-0-d14ae524aef4a26adbf56b19a5ff258f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0911/34/c3/34c351a6acf4e4534ab332f66155961f.m4a?auth_key=1797921862-M7ho6aEj-0-64e1aa55d7e931ab48a1de9d9ca86e48" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:46</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsWBLLo</link>
     </item>
@@ -828,7 +846,7 @@
       <description>20260910期：造车新势力，打造移动之家</description>
       <guid isPermaLink="false">ttfm-PJQvsWkgjd</guid>
       <pubDate>Thu, 10 Sep 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0910/2d/f7/2df7989d51555f63dc4c5905762a1217.m4a?auth_key=1797692650-y51FQ25d-0-850aa01988da7f9172f4a5e419f10c15" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0910/2d/f7/2df7989d51555f63dc4c5905762a1217.m4a?auth_key=1797921862-2QDrqY9l-0-2a0fd7db20f0a167d5e4049c57464de1" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:29</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PJQvsWkgjd</link>
     </item>
@@ -837,7 +855,7 @@
       <description>20260909期：开学季AI学习工具爆火</description>
       <guid isPermaLink="false">ttfm-QdBWs0vDZo</guid>
       <pubDate>Wed, 09 Sep 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0909/ca/7c/ca7ced32c2daeafe436a0ad9bfb973c1.m4a?auth_key=1797692650-wDU8uHF4-0-19a2e0d1385b74807430c1f2ebe2f56e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0909/ca/7c/ca7ced32c2daeafe436a0ad9bfb973c1.m4a?auth_key=1797921862-P0F6N3He-0-2c3f83ef941e71472770569f9882221d" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:30</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QdBWs0vDZo</link>
     </item>
@@ -846,7 +864,7 @@
       <description>20260908期：中文脱口秀不瘟不火？</description>
       <guid isPermaLink="false">ttfm-Vob5sYKjyd</guid>
       <pubDate>Tue, 08 Sep 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0908/31/50/315054ef2c62c8e3eadfee16ebcac0c1.m4a?auth_key=1797692650-wiTORAWx-0-7ce5575ae32e125c868d14b6b744ced4" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0908/31/50/315054ef2c62c8e3eadfee16ebcac0c1.m4a?auth_key=1797921862-Xsj4gZX7-0-b9637a3ac6b64066d090b78f43464bc9" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Vob5sYKjyd</link>
     </item>
@@ -855,7 +873,7 @@
       <description>20260907期：天下看点：国内首份Agent用户行为报告发布；小鹏机器人刷新融资记录；苹果交接</description>
       <guid isPermaLink="false">ttfm-6JW8s2AbWd</guid>
       <pubDate>Mon, 07 Sep 2026 17:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0907/83/50/8350ae311f104fbdc7a09a4b247b686e.m4a?auth_key=1797692650-C7s8Ft0s-0-2f1c462b94104a41652067aecf881920" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0907/83/50/8350ae311f104fbdc7a09a4b247b686e.m4a?auth_key=1797921862-ta1vNpZm-0-b0ca3e64d86be0cd13b49332696c1c22" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:15</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2AbWd</link>
     </item>
@@ -864,7 +882,7 @@
       <description>20260906期：脑机接口：科技赋能助残，解锁未来新场景</description>
       <guid isPermaLink="false">ttfm-gay7s9DAMd</guid>
       <pubDate>Sun, 06 Sep 2026 17:13:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0906/ec/ca/eccaed855cf8a6a7b0010988ac2e801f.m4a?auth_key=1797692650-2VmbX7bN-0-d76e01b52dfda691dee6d87e2450cd7b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0906/ec/ca/eccaed855cf8a6a7b0010988ac2e801f.m4a?auth_key=1797921862-odGt9l1F-0-30cb93dea2de8f49713ff45027b38441" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:22</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9DAMd</link>
     </item>
@@ -873,7 +891,7 @@
       <description>20260905期：9月新手机你期待哪一款？</description>
       <guid isPermaLink="false">ttfm-goqZsG8yBa</guid>
       <pubDate>Sat, 05 Sep 2026 17:13:12 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0905/71/c6/71c68e9e97d27771c5dada39b916105e.m4a?auth_key=1797692650-SbqGdyN6-0-cfa1e67061746237dbf5f5202899099e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0905/71/c6/71c68e9e97d27771c5dada39b916105e.m4a?auth_key=1797921862-9lavt9Cb-0-9cca439658c2b7f29b9d6b9b6432d4e2" type="audio/mp4" length="0"/>
       <itunes:duration>00:58:18</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsG8yBa</link>
     </item>
@@ -882,7 +900,7 @@
       <description>20260904期：九月新机扎堆，旗舰全面前瞻</description>
       <guid isPermaLink="false">ttfm-MJmvsePRnd</guid>
       <pubDate>Fri, 04 Sep 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0904/6d/57/6d5762c07f337a4c1d4fb3163fdb6071.m4a?auth_key=1797692650-ElBoSReT-0-6acde71b95dfa7f6a4c61661d586a2d8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0904/6d/57/6d5762c07f337a4c1d4fb3163fdb6071.m4a?auth_key=1797921862-GXeFVqCW-0-8b1063af116a68f8d00dd8829fab7be9" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvsePRnd</link>
     </item>
@@ -891,27 +909,9 @@
       <description>20260903期：谁说装修一定要“照规矩来”？</description>
       <guid isPermaLink="false">ttfm-7oZbsW5vvo</guid>
       <pubDate>Thu, 03 Sep 2026 17:12:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0903/28/0d/280d457aed64a7c073e480fa38d36b61.m4a?auth_key=1797692650-CYSNAduO-0-4bd86d640f7fcb1c287729191fb06f0d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0903/28/0d/280d457aed64a7c073e480fa38d36b61.m4a?auth_key=1797921862-K8WL0zTd-0-7d4905f88f5f8d8b876b0f560f45ce96" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:54</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/7oZbsW5vvo</link>
-    </item>
-    <item>
-      <title>20260902期：外骨骼已经发展成这样了？！快来听嘉宾的亲身体验！</title>
-      <description>20260902期：外骨骼已经发展成这样了？！快来听嘉宾的亲身体验！</description>
-      <guid isPermaLink="false">ttfm-vJ0PsMDmjJ</guid>
-      <pubDate>Wed, 02 Sep 2026 17:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0902/b2/5d/b25d4f06ff5a3d3890490ea49ce9e77e.m4a?auth_key=1797692650-1jsNz82T-0-204e6424e3142b77ca4b3608cacbe6e1" type="audio/mp4" length="0"/>
-      <itunes:duration>00:56:51</itunes:duration>
-      <link>https://mobile.tingtingfm.com/v3/vod/2/vJ0PsMDmjJ</link>
-    </item>
-    <item>
-      <title>20260901期：运动品牌发布财报，销售全靠小孩哥？</title>
-      <description>20260901期：运动品牌发布财报，销售全靠小孩哥？</description>
-      <guid isPermaLink="false">ttfm-polrsLGmVJ</guid>
-      <pubDate>Tue, 01 Sep 2026 17:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0901/bb/f2/bbf20d3ed5420ca71b50f1ca3963425e.m4a?auth_key=1797692650-1KkiDcUp-0-9bb6d380e3caede16cee631334b6a6eb" type="audio/mp4" length="0"/>
-      <itunes:duration>00:57:08</itunes:duration>
-      <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLGmVJ</link>
     </item>
   </channel>
 </rss>
