@@ -11,14 +11,41 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner><itunes:name>北京文艺广播FM87.6</itunes:name></itunes:owner>
-    <lastBuildDate>Sun, 13 Dec 2026 13:24:50 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:48:44 +0800</lastBuildDate>
     <generator>tingtingfm-rss</generator>
+    <item>
+      <title>20261216期：文化经纬线中外传奇故事</title>
+      <description>20261216期：文化经纬线中外传奇故事</description>
+      <guid isPermaLink="false">ttfm-OowlsbZ8Xa</guid>
+      <pubDate>Wed, 16 Dec 2026 12:13:09 +0800</pubDate>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1216/08/c9/08c933ddcdf89048a0c2396f42d8a8a7.m4a?auth_key=1798321724-Z22L5uNR-0-97b2489441dcec2a0145ad78a6d7895c" type="audio/mp4" length="0"/>
+      <itunes:duration>00:59:14</itunes:duration>
+      <link>https://mobile.tingtingfm.com/v3/vod/2/OowlsbZ8Xa</link>
+    </item>
+    <item>
+      <title>20261215期：文化经纬线中外传奇故事</title>
+      <description>20261215期：文化经纬线中外传奇故事</description>
+      <guid isPermaLink="false">ttfm-Rd1ZsP4Rqo</guid>
+      <pubDate>Tue, 15 Dec 2026 12:13:09 +0800</pubDate>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1215/f9/79/f979de5c93cb5ba86e088145c268c27e.m4a?auth_key=1798321724-E09rknxO-0-eeccf7ce2ff1af38ee2b7fb19294432e" type="audio/mp4" length="0"/>
+      <itunes:duration>00:59:14</itunes:duration>
+      <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsP4Rqo</link>
+    </item>
+    <item>
+      <title>20261214期：文化经纬线中外传奇故事</title>
+      <description>20261214期：文化经纬线中外传奇故事</description>
+      <guid isPermaLink="false">ttfm-OdPXszGE7d</guid>
+      <pubDate>Mon, 14 Dec 2026 12:12:58 +0800</pubDate>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1214/79/a7/79a7a3d480a03db56349a8c647d9a8d9.m4a?auth_key=1798321724-CDOyklNl-0-269ea179b717360041d2a75d75b30e7b" type="audio/mp4" length="0"/>
+      <itunes:duration>00:59:14</itunes:duration>
+      <link>https://mobile.tingtingfm.com/v3/vod/2/OdPXszGE7d</link>
+    </item>
     <item>
       <title>20261213期：文化经纬线中外传奇故事</title>
       <description>20261213期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-polrsLmbgJ</guid>
       <pubDate>Sun, 13 Dec 2026 12:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1213/41/c9/41c9d3a9eed233fca6eef6dc1327a6eb.m4a?auth_key=1798003489-95MKofkU-0-ac482d469c85979830dd6ee3785d8935" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1213/41/c9/41c9d3a9eed233fca6eef6dc1327a6eb.m4a?auth_key=1798321724-ihtELMFD-0-8bcdb97205a92a65a5701733b618391d" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLmbgJ</link>
     </item>
@@ -27,7 +54,7 @@
       <description>20261212期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ea8Rsg6p2d</guid>
       <pubDate>Sat, 12 Dec 2026 12:13:09 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1212/c8/b1/c8b1b39bed6f72e5364c5d297774cffc.m4a?auth_key=1798003489-bSUMtxxk-0-60699deea9c53fd706df89b48b3c4735" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1212/c8/b1/c8b1b39bed6f72e5364c5d297774cffc.m4a?auth_key=1798321724-1TjNdHOQ-0-00350d2a1e3d3b009d427759a73e35ca" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8Rsg6p2d</link>
     </item>
@@ -36,7 +63,7 @@
       <description>20261211期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-3aMvs1QWnJ</guid>
       <pubDate>Fri, 11 Dec 2026 12:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1211/37/53/3753797a6d80a73d2fb15a3fd741a9b1.m4a?auth_key=1798003489-9RQ9WPnA-0-d897b8da9c8da89a620edadb908bfe95" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1211/37/53/3753797a6d80a73d2fb15a3fd741a9b1.m4a?auth_key=1798321724-FCj4fNFC-0-5f1366f66f7a57cae30692780a73ffc2" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/3aMvs1QWnJ</link>
     </item>
@@ -45,7 +72,7 @@
       <description>20261210期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-VJLvspQW7o</guid>
       <pubDate>Thu, 10 Dec 2026 12:13:09 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1210/cb/ed/cbeda2d3d124495a98273215321370a6.m4a?auth_key=1798003489-7UHnTTqL-0-ef53146f32ccdda7b5e7eb10192de075" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1210/cb/ed/cbeda2d3d124495a98273215321370a6.m4a?auth_key=1798321724-XGj6J0hI-0-f8ba66eba2719438f8dc880a0c08617e" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:13</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspQW7o</link>
     </item>
@@ -54,7 +81,7 @@
       <description>20261209期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-4o6Qs9Z3Zd</guid>
       <pubDate>Wed, 09 Dec 2026 12:13:09 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1209/ee/f2/eef22a1fec35181f0940c4954d723c30.m4a?auth_key=1798003489-2ftpwnDP-0-2b12066dd929271d6e3e509d0b3daa2b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1209/ee/f2/eef22a1fec35181f0940c4954d723c30.m4a?auth_key=1798321724-EvgL3p1Y-0-952f33d2a97617b9020e809583af9e1f" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs9Z3Zd</link>
     </item>
@@ -63,7 +90,7 @@
       <description>20261208期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-Rd1ZsP63yo</guid>
       <pubDate>Tue, 08 Dec 2026 12:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1208/28/88/2888833b8516804910ecba4e6972ad61.m4a?auth_key=1798003489-RKc7AZ8G-0-602d923fbec47758b00b8616ba36ee4a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1208/28/88/2888833b8516804910ecba4e6972ad61.m4a?auth_key=1798321724-Xi1l4Xae-0-1d3a0a7396b2d8bb386af9ce9717fb98" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsP63yo</link>
     </item>
@@ -72,7 +99,7 @@
       <description>20261207期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ZoAws1GOnJ</guid>
       <pubDate>Mon, 07 Dec 2026 12:12:09 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1207/60/81/608185c5b1dee8ffc5c7e3fcfefc7605.m4a?auth_key=1798003489-whovS6k3-0-87018ff95759f44bdcf17568f2d0a932" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1207/60/81/608185c5b1dee8ffc5c7e3fcfefc7605.m4a?auth_key=1798321724-1yMwj3m1-0-a6a7dc88ce9fe844169134655f01f535" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1GOnJ</link>
     </item>
@@ -81,7 +108,7 @@
       <description>20261206期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-vJ0PsMVP2J</guid>
       <pubDate>Sun, 06 Dec 2026 12:12:10 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1206/94/f0/94f047a1fe1282dd3d4f8d09aa390032.m4a?auth_key=1798003489-wC2Q0wqz-0-39308946539576ee162b0790a8d7d7dc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1206/94/f0/94f047a1fe1282dd3d4f8d09aa390032.m4a?auth_key=1798321724-vHhE2kml-0-aad6e3800ad927730e796e6275c8a07d" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vJ0PsMVP2J</link>
     </item>
@@ -90,7 +117,7 @@
       <description>20261205期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-5aOXs1A9jJ</guid>
       <pubDate>Sat, 05 Dec 2026 12:13:09 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1205/a7/a0/a7a0e2776254fe3146d1d30234a6b80c.m4a?auth_key=1798003489-E1JcXDcl-0-3b566305e0b9fa63c2756dc57355808f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1205/a7/a0/a7a0e2776254fe3146d1d30234a6b80c.m4a?auth_key=1798321724-UNNTDfBV-0-48e9fe9d549755767e3b119e00866f69" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs1A9jJ</link>
     </item>
@@ -99,7 +126,7 @@
       <description>20261204期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-eoxBsOZlWJ</guid>
       <pubDate>Fri, 04 Dec 2026 12:12:10 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1204/54/7a/547a920142f8f2282b29461356ac0a48.m4a?auth_key=1798003489-pBh6nCaf-0-86614aa04e2b165ec1be1b774279f0a6" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1204/54/7a/547a920142f8f2282b29461356ac0a48.m4a?auth_key=1798321724-ZXu2LEPr-0-a8e87b91e33806c9585636818ffef8ec" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eoxBsOZlWJ</link>
     </item>
@@ -108,7 +135,7 @@
       <description>20261203期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-PJQvsWBK7d</guid>
       <pubDate>Thu, 03 Dec 2026 12:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1203/04/91/0491ca061d7c35865ce0800bd03cf1f5.m4a?auth_key=1798003489-jEBj8Zlz-0-819914930d61902094d8fdebb5419e69" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1203/04/91/0491ca061d7c35865ce0800bd03cf1f5.m4a?auth_key=1798321724-EdXZsu5r-0-115bf62b8a0a596a58d4ae0b74b027c4" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PJQvsWBK7d</link>
     </item>
@@ -117,7 +144,7 @@
       <description>20261202期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-5aOXs1AjXJ</guid>
       <pubDate>Wed, 02 Dec 2026 12:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1202/45/cc/45cc3e84140a2b69906803f6f0d7cf12.m4a?auth_key=1798003489-qWzqUEHc-0-db01b6d58230b258b7fa5a54fc7fe1b1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1202/45/cc/45cc3e84140a2b69906803f6f0d7cf12.m4a?auth_key=1798321724-PUxeje9R-0-22e26f8131df0fa2baa5264dcc6b9224" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs1AjXJ</link>
     </item>
@@ -126,7 +153,7 @@
       <description>20261201期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-raEvsAwjVJ</guid>
       <pubDate>Tue, 01 Dec 2026 12:12:56 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1201/cb/4e/cb4edbd956e5227bd8a3f27309e3eaca.m4a?auth_key=1798003489-Dq5qNOHJ-0-162ffb68dfae3afa9652fc7b96ad4113" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1201/cb/4e/cb4edbd956e5227bd8a3f27309e3eaca.m4a?auth_key=1798321724-1I0PZofc-0-c972c390cc02ffd8b8916e0d8f07ab47" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/raEvsAwjVJ</link>
     </item>
@@ -135,7 +162,7 @@
       <description>20261130期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-YdY3sx018a</guid>
       <pubDate>Mon, 30 Nov 2026 12:13:11 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1130/0b/aa/0baa5ebb318f8c712c4d972235bdb7b3.m4a?auth_key=1798003489-GB4YvKGj-0-80cf8712886e44f3a76637b9b787da35" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1130/0b/aa/0baa5ebb318f8c712c4d972235bdb7b3.m4a?auth_key=1798321724-Udf9uViM-0-2425c29468894db6476ee157719ab987" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sx018a</link>
     </item>
@@ -144,7 +171,7 @@
       <description>20261129期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-6JW8s2Dywd</guid>
       <pubDate>Sun, 29 Nov 2026 12:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1129/6a/88/6a88f1f30134a95344fdd6ed4fd535e2.m4a?auth_key=1798003489-akny7pHN-0-301be8c48e90da66cf0a7c29e524f96c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1129/6a/88/6a88f1f30134a95344fdd6ed4fd535e2.m4a?auth_key=1798321724-4UTHog9A-0-3c3248044a3bf3644657626420e23fb5" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2Dywd</link>
     </item>
@@ -153,7 +180,7 @@
       <description>20261128期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ZoAws1GANJ</guid>
       <pubDate>Sat, 28 Nov 2026 12:13:10 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1128/1c/d3/1cd31361d2684e155c6e086334bc7acd.m4a?auth_key=1798003489-kATv8QyJ-0-05ed917810346c4ee5bef2f09d986010" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1128/1c/d3/1cd31361d2684e155c6e086334bc7acd.m4a?auth_key=1798321724-Xv0T8Y9L-0-6de930c06d4b957df6c7c46bcd730457" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1GANJ</link>
     </item>
@@ -162,7 +189,7 @@
       <description>20261127期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-xJvKsbjEpd</guid>
       <pubDate>Fri, 27 Nov 2026 12:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1127/f7/08/f708f335bdd3649dcf81b30bde02d605.m4a?auth_key=1798003489-FQDA9pDd-0-c128c40a3d6f2cdb30657a52505325eb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1127/f7/08/f708f335bdd3649dcf81b30bde02d605.m4a?auth_key=1798321724-b6xFSeVE-0-1a4fc6b61b6f1896588bb4de2e583362" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xJvKsbjEpd</link>
     </item>
@@ -171,7 +198,7 @@
       <description>20261126期：文化经纬线中外传奇故事</description>
       <guid isPermaLink="false">ttfm-QJgAsYOLbo</guid>
       <pubDate>Thu, 26 Nov 2026 12:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1126/ab/ee/abee37aac9bae21aab71eb9dca19cc95.m4a?auth_key=1798003489-Xw5k7j1g-0-b593b2931562b1e192959dbc3db878c6" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1126/ab/ee/abee37aac9bae21aab71eb9dca19cc95.m4a?auth_key=1798321724-UQPdydqD-0-29fd96451b6dd29a30d01da0f1c1a7b1" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsYOLbo</link>
     </item>
@@ -180,7 +207,7 @@
       <description>20261125期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-vJ0PsM7ngJ</guid>
       <pubDate>Wed, 25 Nov 2026 12:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1125/94/61/946126445596c8ee848d3b9b7e9a6f0c.m4a?auth_key=1798003489-EovQIWEw-0-f3ba105b1485d3c075c527b00d07060e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1125/94/61/946126445596c8ee848d3b9b7e9a6f0c.m4a?auth_key=1798321724-wy72WUwF-0-0c5ef55654a48e085f92eab560c8f91b" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vJ0PsM7ngJ</link>
     </item>
@@ -189,7 +216,7 @@
       <description>20261124期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-polrsLxY3J</guid>
       <pubDate>Tue, 24 Nov 2026 12:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1124/13/08/13089ca6a8af55587b1c8bb2e4adac6a.m4a?auth_key=1798003489-g5154QTM-0-056945152d890346a25d25debfb6c9c6" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1124/13/08/13089ca6a8af55587b1c8bb2e4adac6a.m4a?auth_key=1798321724-Ja7DNw8V-0-194c96a6ede512be6ce1e06ae635ff9a" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLxY3J</link>
     </item>
@@ -198,7 +225,7 @@
       <description>20261123期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-0dGMsnpN4a</guid>
       <pubDate>Mon, 23 Nov 2026 12:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1123/1e/08/1e08207e11496ef7db074b3d1be03221.m4a?auth_key=1798003489-T9xxGCAa-0-09328ec7338c300ad060d72a53dbfecf" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1123/1e/08/1e08207e11496ef7db074b3d1be03221.m4a?auth_key=1798321724-9aEz8Nv7-0-9bae14261e8c3000198795df92befb57" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnpN4a</link>
     </item>
@@ -207,7 +234,7 @@
       <description>20261122期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-raEvsA30jJ</guid>
       <pubDate>Sun, 22 Nov 2026 12:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1122/eb/75/eb75d6d04fd64791a91ae249e08d2a8e.m4a?auth_key=1798003489-1QxGojiI-0-6567b99e8908d2baa24fab9bdd14eda3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1122/eb/75/eb75d6d04fd64791a91ae249e08d2a8e.m4a?auth_key=1798321724-FwQ34MWs-0-a452325b94d215c6b67f924b8ffc76d9" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/raEvsA30jJ</link>
     </item>
@@ -216,7 +243,7 @@
       <description>20261121期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-OowlsbLAna</guid>
       <pubDate>Sat, 21 Nov 2026 12:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1121/0f/69/0f69de45f27ea38dfc3fda2cbf780056.m4a?auth_key=1798003489-gDOngDBu-0-730ac79789007bf8c417cf0ecbef95d3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1121/0f/69/0f69de45f27ea38dfc3fda2cbf780056.m4a?auth_key=1798321724-xCUH3RUl-0-07f294211a076fbd83b787d399e46db4" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/OowlsbLAna</link>
     </item>
@@ -225,7 +252,7 @@
       <description>20261120期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-VJLvsp12yo</guid>
       <pubDate>Fri, 20 Nov 2026 12:12:32 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1120/f4/e1/f4e1322730bbf4367a9204270b58cde6.m4a?auth_key=1798003489-iPi0Kgc2-0-449e464837fec50447de9f4f87addd39" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1120/f4/e1/f4e1322730bbf4367a9204270b58cde6.m4a?auth_key=1798321724-E7wkUoYF-0-eab2922cd018d54f99422018ac8f6f91" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvsp12yo</link>
     </item>
@@ -234,7 +261,7 @@
       <description>20261119期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-xo4GsKXXMd</guid>
       <pubDate>Thu, 19 Nov 2026 12:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1119/d5/1a/d51a47ae9d8ed04c3d1523babf02c5b7.m4a?auth_key=1798003489-9YZ1rxSW-0-6ee582c13cc0d72fd6f50547c42b6218" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1119/d5/1a/d51a47ae9d8ed04c3d1523babf02c5b7.m4a?auth_key=1798321724-zMfTk0HA-0-6f48ea53f546e903e3892a1d534de610" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsKXXMd</link>
     </item>
@@ -243,7 +270,7 @@
       <description>20261118期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-YdY3sxwxVa</guid>
       <pubDate>Wed, 18 Nov 2026 12:13:10 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1118/ac/82/ac827b6d7a2cd19c87be6537bc9397b8.m4a?auth_key=1798003489-jOoc8vTZ-0-1e2582c72594b465bcee800257b5964a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1118/ac/82/ac827b6d7a2cd19c87be6537bc9397b8.m4a?auth_key=1798321724-zOA05LUV-0-ed28f4ba1efffb685cf18c5c166afa59" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sxwxVa</link>
     </item>
@@ -252,7 +279,7 @@
       <description>20261117期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ZoAws1qp4J</guid>
       <pubDate>Tue, 17 Nov 2026 12:13:10 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1117/b9/d7/b9d7d7082c4726b613907cd77246eb05.m4a?auth_key=1798003489-5yuU9PHy-0-81dc5f9b15861161094b02ea8343667f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1117/b9/d7/b9d7d7082c4726b613907cd77246eb05.m4a?auth_key=1798321724-VUDFRMoj-0-aa5e9ed91c91bdfd1b580a01e81e6304" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1qp4J</link>
     </item>
@@ -261,7 +288,7 @@
       <description>20261116期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-5aOXs1eLeJ</guid>
       <pubDate>Mon, 16 Nov 2026 12:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1116/f3/a3/f3a31180587758b65fafefb828cb7b96.m4a?auth_key=1798003489-rR4vifwI-0-925e811351244d78dd8e8e06a38aeba6" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1116/f3/a3/f3a31180587758b65fafefb828cb7b96.m4a?auth_key=1798321724-R30riY73-0-d582e5b884b1a17c7fc1b3e555241e7e" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs1eLeJ</link>
     </item>
@@ -270,7 +297,7 @@
       <description>20261115期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-0dGMsnpqva</guid>
       <pubDate>Sun, 15 Nov 2026 12:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1115/27/d5/27d57b93d5604a15ed7b05e5d3a651e2.m4a?auth_key=1798003489-2TPPlAIj-0-19e9871220d2406382307b317a03482a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1115/27/d5/27d57b93d5604a15ed7b05e5d3a651e2.m4a?auth_key=1798321724-rYXNeZqZ-0-f480c30ceee91069ea9908dc8fb70d20" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnpqva</link>
     </item>
@@ -279,7 +306,7 @@
       <description>20261114期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ea8Rsg71Zd</guid>
       <pubDate>Sat, 14 Nov 2026 12:13:09 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1114/df/60/df60ad383ef88735c2d83b6040e72f65.m4a?auth_key=1798003489-CESWUjWS-0-b13fd4adc786944f74353428d3e12b2f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1114/df/60/df60ad383ef88735c2d83b6040e72f65.m4a?auth_key=1798321724-eK3JE14w-0-3373213cf0bf3e35b2db014c2910e421" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8Rsg71Zd</link>
     </item>
@@ -288,7 +315,7 @@
       <description>20261113期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-Rd1ZsPDvDo</guid>
       <pubDate>Fri, 13 Nov 2026 12:13:10 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1113/b8/60/b8607e69890ba9741e56cce5b23a8320.m4a?auth_key=1798003489-P95o4qAM-0-ecef1a186f5d52643d04a0ba40cb788e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1113/b8/60/b8607e69890ba9741e56cce5b23a8320.m4a?auth_key=1798321724-eUkz1qft-0-2f63fbead9a4e3c1d60bd1f6ac48c8a8" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsPDvDo</link>
     </item>
@@ -297,7 +324,7 @@
       <description>20261112期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-VJLvspKvgo</guid>
       <pubDate>Thu, 12 Nov 2026 12:13:25 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1112/2e/b7/2eb7a71bd8aa571299d25b8405e3ec9a.m4a?auth_key=1798003489-tpL7mgNf-0-4941007bcf117047ad5e0c3d7a6f8950" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1112/2e/b7/2eb7a71bd8aa571299d25b8405e3ec9a.m4a?auth_key=1798321724-0RRHAldg-0-f6b565add07012bbcf33c48384c89ae0" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspKvgo</link>
     </item>
@@ -306,7 +333,7 @@
       <description>20261111期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ea8Rsg7V2d</guid>
       <pubDate>Wed, 11 Nov 2026 12:11:59 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1111/7c/88/7c8869d2f4633055e16f2d9872edf368.m4a?auth_key=1798003489-v5Y6t6mY-0-f0b58af073b1bf28c55feffd309e7e7d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1111/7c/88/7c8869d2f4633055e16f2d9872edf368.m4a?auth_key=1798321724-fhoEh8Xu-0-b7467275b4edccd4c8c4e64e201cbc00" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8Rsg7V2d</link>
     </item>
@@ -315,7 +342,7 @@
       <description>20261110期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ndKes1pvza</guid>
       <pubDate>Tue, 10 Nov 2026 12:13:10 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1110/37/67/37678c591f3e7b330fa95c0d590a0218.m4a?auth_key=1798003489-0kE8vhep-0-525cd84e59eac894e87406fc80597476" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1110/37/67/37678c591f3e7b330fa95c0d590a0218.m4a?auth_key=1798321724-zB5hZwZs-0-e9289afc2e77e1463ad9a95d3a556e6c" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1pvza</link>
     </item>
@@ -324,7 +351,7 @@
       <description>20261109期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ZoAws1R5vJ</guid>
       <pubDate>Mon, 09 Nov 2026 12:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1109/c2/cb/c2cb66df1399337560685bf5adc2afef.m4a?auth_key=1798003489-XbIdVvik-0-130be51bccd7aa4c019121a9ff8fd3be" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1109/c2/cb/c2cb66df1399337560685bf5adc2afef.m4a?auth_key=1798321724-nhRGEOwu-0-78512878ce45f43fcf329727e56d101b" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1R5vJ</link>
     </item>
@@ -333,7 +360,7 @@
       <description>20261108期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-PJQvsWl7Yd</guid>
       <pubDate>Sun, 08 Nov 2026 12:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1108/84/c7/84c7a02558832b0e014ba935ebe8a091.m4a?auth_key=1798003489-ZKsvN4rh-0-026b5dc24ed836ec968f1505883da086" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1108/84/c7/84c7a02558832b0e014ba935ebe8a091.m4a?auth_key=1798321724-O1k5p9oK-0-4066e258d1683d6d80f75b6539b297f5" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PJQvsWl7Yd</link>
     </item>
@@ -342,7 +369,7 @@
       <description>20261107期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-QdBWs0b86o</guid>
       <pubDate>Sat, 07 Nov 2026 12:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1107/2a/c5/2ac508b583493a8311f35a9a09af5676.m4a?auth_key=1798003489-iGsGew4A-0-4a1eeebecebedc5d1ea6d603de25de4d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1107/2a/c5/2ac508b583493a8311f35a9a09af5676.m4a?auth_key=1798321724-qhdeBHDV-0-868af1cc6867970551e4ec1b7a43fd62" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QdBWs0b86o</link>
     </item>
@@ -351,7 +378,7 @@
       <description>20261106期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6ME2d</guid>
       <pubDate>Fri, 06 Nov 2026 12:13:10 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1106/51/07/5107a9cedcb63f21e8e0ca9870e710cd.m4a?auth_key=1798003489-YeSpIdj1-0-5cb03dac694f5df8752442b2b7bc19e1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1106/51/07/5107a9cedcb63f21e8e0ca9870e710cd.m4a?auth_key=1798321724-DVY5kbPH-0-7ce158f0a33748e2d17cd20952b62119" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6ME2d</link>
     </item>
@@ -360,7 +387,7 @@
       <description>20261105期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-PJQvsWl0pd</guid>
       <pubDate>Thu, 05 Nov 2026 12:12:56 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1105/b8/88/b888c17738a00a803fe28ec0e97568ab.m4a?auth_key=1798003489-J7PXdi0t-0-877d31526787d3bbe69dad8f707e7689" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1105/b8/88/b888c17738a00a803fe28ec0e97568ab.m4a?auth_key=1798321724-vY4qcVPT-0-deee2056e6b398945c8b57a0f6cbaa43" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PJQvsWl0pd</link>
     </item>
@@ -369,7 +396,7 @@
       <description>20261104期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ZJ3esKR4Ro</guid>
       <pubDate>Wed, 04 Nov 2026 12:13:27 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1104/bc/f3/bcf3c13b2acd55d7920348b31fe59859.m4a?auth_key=1798003489-bD5dOOH7-0-43a0eec119bd5a786a1e074bf783a047" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1104/bc/f3/bcf3c13b2acd55d7920348b31fe59859.m4a?auth_key=1798321724-tvlCSK9m-0-e574b790b58b6130051cd51c8fa1d410" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKR4Ro</link>
     </item>
@@ -378,7 +405,7 @@
       <description>20261103期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ZJ3esKRyAo</guid>
       <pubDate>Tue, 03 Nov 2026 12:12:52 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1103/e0/10/e010979b069fa0cae512efc2caf7634a.m4a?auth_key=1798003489-yXUzslFA-0-5833ec09572a3159a3fe6fdaa85d16fb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1103/e0/10/e010979b069fa0cae512efc2caf7634a.m4a?auth_key=1798321724-ZkBM3ACS-0-1dff33bc42f2025dc5a026deaf49e53a" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKRyAo</link>
     </item>
@@ -387,7 +414,7 @@
       <description>20261102期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-YdY3sxQL6a</guid>
       <pubDate>Mon, 02 Nov 2026 12:13:27 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1102/4e/2b/4e2ba317ad4b382e5808e7ff652d905b.m4a?auth_key=1798003489-EMqoANVj-0-ca7e297696a7f35de833222476d8d1b3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1102/4e/2b/4e2ba317ad4b382e5808e7ff652d905b.m4a?auth_key=1798321724-7XNuEAWP-0-bd757db3f08fe2506c189576d6f7b1d1" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sxQL6a</link>
     </item>
@@ -396,7 +423,7 @@
       <description>20261101期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-6oDvsB7xgJ</guid>
       <pubDate>Sun, 01 Nov 2026 12:12:56 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1101/94/87/9487c44c7ead5c9fda4c5fb33c75dfff.m4a?auth_key=1798003489-mvkMQMTo-0-45f3c8f83f8e6a275dbf81a515a51345" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1101/94/87/9487c44c7ead5c9fda4c5fb33c75dfff.m4a?auth_key=1798321724-9hhz35C3-0-3ea25b1cdc8af30789f2b5b85c6f8a47" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6oDvsB7xgJ</link>
     </item>
@@ -405,7 +432,7 @@
       <description>20261031期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-MaXAs7057J</guid>
       <pubDate>Sat, 31 Oct 2026 12:12:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1031/a9/54/a95472900b93e80a7c31f519c60d30b0.m4a?auth_key=1798003489-w6gufIMv-0-b7cdd1083744b125c3416e885d6c6877" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1031/a9/54/a95472900b93e80a7c31f519c60d30b0.m4a?auth_key=1798321724-DOAAMnj6-0-c09a1b0bf91f8fa00c453a986e26561d" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MaXAs7057J</link>
     </item>
@@ -414,7 +441,7 @@
       <description>20261030期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-polrsLDgNJ</guid>
       <pubDate>Fri, 30 Oct 2026 12:13:10 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1030/b5/52/b55282a95031c4b0509df3fed5e14118.m4a?auth_key=1798003489-Z8G28jdy-0-e3292463b938dd8d01baf3227c45c19d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1030/b5/52/b55282a95031c4b0509df3fed5e14118.m4a?auth_key=1798321724-263rDwsD-0-ce3adba0470dce6b67f87f3e0d30c282" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLDgNJ</link>
     </item>
@@ -423,7 +450,7 @@
       <description>20261029期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-eoxBsO2pzJ</guid>
       <pubDate>Thu, 29 Oct 2026 12:13:11 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1029/f5/31/f53163d5fae7845aaf8d964385c3f2bc.m4a?auth_key=1798003489-vkRDWpPY-0-7e09e559d529d6ddc467403ae49a1b95" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1029/f5/31/f53163d5fae7845aaf8d964385c3f2bc.m4a?auth_key=1798321724-jNfNNmJE-0-2b04758f0f0fa70e86aa65649f9a2982" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eoxBsO2pzJ</link>
     </item>
@@ -432,7 +459,7 @@
       <description>20261028期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ydkvsP9wMJ</guid>
       <pubDate>Wed, 28 Oct 2026 12:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1028/0e/5a/0e5af0b21e05f3b8b32a1fbdf01b5289.m4a?auth_key=1798003489-r9EX5U3J-0-aed38933affe5a6e907ea2ab7770b26a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1028/0e/5a/0e5af0b21e05f3b8b32a1fbdf01b5289.m4a?auth_key=1798321724-fqOm7gGV-0-0c93d6d3fb4d75b862c197b4fd14bb3e" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsP9wMJ</link>
     </item>
@@ -441,7 +468,7 @@
       <description>20261027期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-OdPXszDYjd</guid>
       <pubDate>Tue, 27 Oct 2026 12:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1027/d4/64/d464f1760551378f1419ec06c3138ab0.m4a?auth_key=1798003489-qhYDvwaw-0-59684e2795548ee64f0be2cbe4beea10" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1027/d4/64/d464f1760551378f1419ec06c3138ab0.m4a?auth_key=1798321724-wWSrR8KO-0-f51a5adcf7324ec97835045a453cbff2" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/OdPXszDYjd</link>
     </item>
@@ -450,7 +477,7 @@
       <description>20261026期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ZJ3esKVWzo</guid>
       <pubDate>Mon, 26 Oct 2026 12:13:19 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1026/1c/31/1c31ec0bc491205f0e4f1fcfafacec6f.m4a?auth_key=1798003489-BWEIFdrz-0-07ef5dad512a8cba03804dd3427619cd" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1026/1c/31/1c31ec0bc491205f0e4f1fcfafacec6f.m4a?auth_key=1798321724-9efepizR-0-06ef44134b51efcfcee98d09bd8c8422" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKVWzo</link>
     </item>
@@ -459,7 +486,7 @@
       <description>20261025期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-qaN0sw1PPd</guid>
       <pubDate>Sun, 25 Oct 2026 12:13:27 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1025/5a/0e/5a0e82a6af253abbd1a6f133a783ca06.m4a?auth_key=1798003489-a8ZprJp1-0-8bb3e9eaf9abcae267d8db3a7a478860" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1025/5a/0e/5a0e82a6af253abbd1a6f133a783ca06.m4a?auth_key=1798321724-fHym1tST-0-a8ba7a8be9ce3019d66033faf58bac27" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/qaN0sw1PPd</link>
     </item>
@@ -468,7 +495,7 @@
       <description>20261024期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-6JW8s2M0Gd</guid>
       <pubDate>Sat, 24 Oct 2026 12:12:54 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1024/29/58/2958e339347b9578d0b2a4e65ab0d2bb.m4a?auth_key=1798003489-439et5ue-0-3f7a246e724b2684d23b9510d0b302b1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1024/29/58/2958e339347b9578d0b2a4e65ab0d2bb.m4a?auth_key=1798321724-osUFkAX0-0-924af8f7b445a44bfca82a80a84161b3" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2M0Gd</link>
     </item>
@@ -477,7 +504,7 @@
       <description>20261023期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-MaXAs700EJ</guid>
       <pubDate>Fri, 23 Oct 2026 12:13:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1023/09/56/095670ebd22c6f77b135a2d111dc70e2.m4a?auth_key=1798003489-dOPiMkMH-0-9c43cf1d418f23b7506a8f19a0cf41b9" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1023/09/56/095670ebd22c6f77b135a2d111dc70e2.m4a?auth_key=1798321724-9A1KHBx2-0-56214d55db3274bb74106f99662dc6c1" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MaXAs700EJ</link>
     </item>
@@ -486,7 +513,7 @@
       <description>20261022期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-xo4GsK8V8d</guid>
       <pubDate>Thu, 22 Oct 2026 12:12:59 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1022/ed/bf/edbf64a9f537558de474e6dfbfc701df.m4a?auth_key=1798003489-DFtDIu1y-0-fe66a73b2c16ffdbf763a5878dafbb68" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1022/ed/bf/edbf64a9f537558de474e6dfbfc701df.m4a?auth_key=1798321724-sLimCVNI-0-bbe366e6d00ee7f64c3db00cde03f2d0" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsK8V8d</link>
     </item>
@@ -495,7 +522,7 @@
       <description>20261021期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-kdjgsjB9Zo</guid>
       <pubDate>Wed, 21 Oct 2026 12:12:56 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1021/31/9a/319ab6264f756cf2fb7886360947fe94.m4a?auth_key=1798003489-26FKrohV-0-761533b6788819817c118c56b1681212" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1021/31/9a/319ab6264f756cf2fb7886360947fe94.m4a?auth_key=1798321724-A5OizpTL-0-89479328f5a08134a422b081e4994856" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjB9Zo</link>
     </item>
@@ -504,7 +531,7 @@
       <description>20261020期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-vJ0PsMRzvJ</guid>
       <pubDate>Tue, 20 Oct 2026 12:12:55 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1020/37/0e/370ec97f3d58021ef949e7c2c02d5ed4.m4a?auth_key=1798003489-wFbE7XfV-0-86c9d86f02696952cbe8bbf05d7189b8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1020/37/0e/370ec97f3d58021ef949e7c2c02d5ed4.m4a?auth_key=1798321724-uVWL2BAe-0-4da35ea5204f6ee4dce916bd567febdb" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vJ0PsMRzvJ</link>
     </item>
@@ -513,7 +540,7 @@
       <description>20261019期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-0dGMsn9zWa</guid>
       <pubDate>Mon, 19 Oct 2026 12:12:59 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1019/55/4c/554c5f04d8c37bdf3e0f8a08d26ba4f9.m4a?auth_key=1798003489-ihxmOKYc-0-7b3d9fa72d37d3740e460ff22b672d61" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1019/55/4c/554c5f04d8c37bdf3e0f8a08d26ba4f9.m4a?auth_key=1798321724-26ZPlTPJ-0-4ac4e292220e348509e349cfbb0700a7" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsn9zWa</link>
     </item>
@@ -522,7 +549,7 @@
       <description>20261018期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-4o6Qs9Mgvd</guid>
       <pubDate>Sun, 18 Oct 2026 12:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1018/2c/ca/2cca4a0d46f8b20dce84fc555361ca75.m4a?auth_key=1798003489-toCrVaDX-0-c64dedc6a0311d13b823fa3fc94948ca" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1018/2c/ca/2cca4a0d46f8b20dce84fc555361ca75.m4a?auth_key=1798321724-3fBrCqwh-0-5fa187c9e86608e5512be973061dcf5a" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs9Mgvd</link>
     </item>
@@ -531,7 +558,7 @@
       <description>20261017期：文化经纬线 落魄乞丐如何化解中年危机解锁开挂人生？这位大诗人告诉您</description>
       <guid isPermaLink="false">ttfm-ea8RsgRXbd</guid>
       <pubDate>Sat, 17 Oct 2026 12:12:26 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1017/36/d4/36d44406717c496a76c4e73949d691fe.m4a?auth_key=1798003489-nuIlTIr9-0-1e82f03ca5ec1bfd6b8a14918c7d03c6" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1017/36/d4/36d44406717c496a76c4e73949d691fe.m4a?auth_key=1798321724-4264appe-0-1c8aa93cc69167b621483d4d8ceb0764" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsgRXbd</link>
     </item>
@@ -540,7 +567,7 @@
       <description>20261016期：文化经纬线 跳槽王魏征的成长史</description>
       <guid isPermaLink="false">ttfm-ea8RsgRn3d</guid>
       <pubDate>Fri, 16 Oct 2026 12:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1016/0c/8c/0c8c065790de6ef9e637fded551f2c95.m4a?auth_key=1798003489-bjHeA4G7-0-442908313390b2da23233df4590442ed" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1016/0c/8c/0c8c065790de6ef9e637fded551f2c95.m4a?auth_key=1798321724-nQnskcDS-0-b990023782b54e347ad2c533f12b4499" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsgRn3d</link>
     </item>
@@ -549,7 +576,7 @@
       <description>20261015期：文化经纬线 梁山好汉一共才36人？水浒传的高光时刻都是虚构的吗？</description>
       <guid isPermaLink="false">ttfm-ZdRjs8yGWd</guid>
       <pubDate>Thu, 15 Oct 2026 12:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1015/04/24/042444b7cc66df80eb67cbab2ebd2117.m4a?auth_key=1798003489-h6PZivx1-0-f7dbbc1cc43df9d18d40dcef9d1720a8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1015/04/24/042444b7cc66df80eb67cbab2ebd2117.m4a?auth_key=1798321724-s3SRa8gp-0-54a52ddc89dfcf3a883f9fdd0a845575" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs8yGWd</link>
     </item>
@@ -558,7 +585,7 @@
       <description>20261014期：文化经纬线 一刮沙尘暴，北京就变成了北宋？得了吧！北宋狂沙你不懂！</description>
       <guid isPermaLink="false">ttfm-ZJ3esKbX0o</guid>
       <pubDate>Wed, 14 Oct 2026 12:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1014/61/73/6173d5381d574118a61a233236a32f9e.m4a?auth_key=1798003489-SMrYDD01-0-775a5d31b01c8af8ca70463546b34710" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1014/61/73/6173d5381d574118a61a233236a32f9e.m4a?auth_key=1798321724-rIj6PgpD-0-cb0439941fe147a9cdaddf06f5de6aa0" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKbX0o</link>
     </item>
@@ -567,7 +594,7 @@
       <description>20261013期：文化经纬线 明代的徽州丝绢案</description>
       <guid isPermaLink="false">ttfm-Oo5psr6Agd</guid>
       <pubDate>Tue, 13 Oct 2026 12:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1013/3a/83/3a83d1b7a9443617fedf03fa450aa27e.m4a?auth_key=1798003489-2z2Xx0vI-0-c17e2b1707591b56d3456ec8c6824b71" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1013/3a/83/3a83d1b7a9443617fedf03fa450aa27e.m4a?auth_key=1798321724-YGz9k9KX-0-4df1f15d90c06b7d958a363172f08e2e" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psr6Agd</link>
     </item>
@@ -576,7 +603,7 @@
       <description>20261012期：文化经纬线 豪门风云</description>
       <guid isPermaLink="false">ttfm-xJvKsbDv2d</guid>
       <pubDate>Mon, 12 Oct 2026 12:12:54 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1012/3d/b0/3db04e2d8026b99d20d9983a1e02bd6f.m4a?auth_key=1798003489-65XqrtDb-0-90fd0bbf50daa00168342f458211a242" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1012/3d/b0/3db04e2d8026b99d20d9983a1e02bd6f.m4a?auth_key=1798321724-jgHaMC00-0-d5f1b7a3946eefa9c70a78b81d180fd5" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xJvKsbDv2d</link>
     </item>
@@ -585,7 +612,7 @@
       <description>20261011期：文化经纬线 豪门风云</description>
       <guid isPermaLink="false">ttfm-MJmvse562d</guid>
       <pubDate>Sun, 11 Oct 2026 12:12:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1011/f8/06/f80689b7c1193ff9d2614fb43f031307.m4a?auth_key=1798003489-7ZaJQXvN-0-5941e42eee13b6ac2045fb0f89518915" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1011/f8/06/f80689b7c1193ff9d2614fb43f031307.m4a?auth_key=1798321724-NHTZuGPC-0-bf586b7324f4150f5fc57548fdb951cd" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvse562d</link>
     </item>
@@ -594,7 +621,7 @@
       <description>20261010期：贾宝玉也不全是虚构，宋代就有个活的！</description>
       <guid isPermaLink="false">ttfm-zJeWsWYkYo</guid>
       <pubDate>Sat, 10 Oct 2026 12:12:59 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1010/61/a8/61a8353d413697d2072bfee4bc5e9b4b.m4a?auth_key=1798003489-H0IvDXrf-0-9ab078c81f62c251fe48c6693a6d1022" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1010/61/a8/61a8353d413697d2072bfee4bc5e9b4b.m4a?auth_key=1798321724-8Z2pJcBV-0-43fc4c5d737d3f1110fabb4e106af186" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsWYkYo</link>
     </item>
@@ -603,7 +630,7 @@
       <description>20261009期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-7oZbsWM9po</guid>
       <pubDate>Fri, 09 Oct 2026 12:13:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1009/3f/54/3f54b3be6ecd30aa251f340bb82ed8d5.m4a?auth_key=1798003489-qppmd6DY-0-1c9aea99d9161e31e6291bece774c140" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1009/3f/54/3f54b3be6ecd30aa251f340bb82ed8d5.m4a?auth_key=1798321724-g7ZN2yC8-0-9a66be4b02729530c98d151ebff51699" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/7oZbsWM9po</link>
     </item>
@@ -612,7 +639,7 @@
       <description>20261008期：文化经纬线 中外传奇故事 除了北洋，大清剩下的三支水师怎么就不给力呢？</description>
       <guid isPermaLink="false">ttfm-5aOXs15vWJ</guid>
       <pubDate>Thu, 08 Oct 2026 12:12:55 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1008/e9/d5/e9d57bca142e3218149edaeef9ecf3f0.m4a?auth_key=1798003489-ZAdvlMDe-0-efbedfc6accae2aca1a4c66bd894efed" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1008/e9/d5/e9d57bca142e3218149edaeef9ecf3f0.m4a?auth_key=1798321724-uI1fXAm5-0-961f62e286fde2ed25eb4edcea73d17a" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs15vWJ</link>
     </item>
@@ -621,7 +648,7 @@
       <description>20261007期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-pdpvsGbRZa</guid>
       <pubDate>Wed, 07 Oct 2026 12:13:09 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1007/e2/c4/e2c4e5610fb39db570686f3cbc624757.m4a?auth_key=1798003489-rNXwHDBE-0-40702c6911f88c43714442c729e889db" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1007/e2/c4/e2c4e5610fb39db570686f3cbc624757.m4a?auth_key=1798321724-yi8Y4CrY-0-e67a122859867814c237b0c5d8644b10" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/pdpvsGbRZa</link>
     </item>
@@ -630,7 +657,7 @@
       <description>20261006期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-4o6Qs9M42d</guid>
       <pubDate>Tue, 06 Oct 2026 12:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1006/8f/ea/8feae40eb1ef9d0d43fed5717b381ea3.m4a?auth_key=1798003489-3bWT5Fez-0-16afe9a6cc232d9b257b674268627579" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1006/8f/ea/8feae40eb1ef9d0d43fed5717b381ea3.m4a?auth_key=1798321724-EOL6Bigl-0-5bf6adf8c179ee34976a7571c38e6f61" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs9M42d</link>
     </item>
@@ -639,7 +666,7 @@
       <description>20261005期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-goqZsGG5ka</guid>
       <pubDate>Mon, 05 Oct 2026 12:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1005/f9/09/f909a023a637cf38124b4a07c45237c7.m4a?auth_key=1798003489-PzOxG87f-0-cc88c878501f2047e99eb8d168768d33" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1005/f9/09/f909a023a637cf38124b4a07c45237c7.m4a?auth_key=1798321724-dJ1oAFwR-0-9ee0d52f0e08d76d537a8b8edcb388c4" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsGG5ka</link>
     </item>
@@ -648,7 +675,7 @@
       <description>20261004期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-MJmvseevEd</guid>
       <pubDate>Sun, 04 Oct 2026 12:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1004/bc/59/bc592f2dbef404de24ffcb6257cd0fa7.m4a?auth_key=1798003489-o8n8NyA3-0-0f7d53a793eb64a811e007d39935d1e4" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1004/bc/59/bc592f2dbef404de24ffcb6257cd0fa7.m4a?auth_key=1798321724-v3FOVqNx-0-0be061809adcffce0eee1fc937a96ca4" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvseevEd</link>
     </item>
@@ -657,7 +684,7 @@
       <description>20261003期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-zJeWsWWAko</guid>
       <pubDate>Sat, 03 Oct 2026 12:13:54 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1003/d3/53/d353293cd4fcc9f7719cce17e8c26b77.m4a?auth_key=1798003489-a2B8YRid-0-a147642dda2b8a284e325e4adc5cb8de" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1003/d3/53/d353293cd4fcc9f7719cce17e8c26b77.m4a?auth_key=1798321724-9E9yQ2hv-0-8c6416c2e05656459b09bf95ae01c917" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsWWAko</link>
     </item>
@@ -666,7 +693,7 @@
       <description>20261002期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-6oDvsBBkqJ</guid>
       <pubDate>Fri, 02 Oct 2026 12:12:39 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1002/d1/91/d19116973b4d11c6e95eefa283ebb580.m4a?auth_key=1798003489-g7FiBKPE-0-ec8dd161c73910c22adaabe72b5ddf78" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1002/d1/91/d19116973b4d11c6e95eefa283ebb580.m4a?auth_key=1798321724-eNk7Q1fO-0-1ba49561235de37731113a40b812261d" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6oDvsBBkqJ</link>
     </item>
@@ -675,7 +702,7 @@
       <description>20261001期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-PorqsvvkEd</guid>
       <pubDate>Thu, 01 Oct 2026 12:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1001/f6/a7/f6a7a369e471c0116c37945532b2039e.m4a?auth_key=1798003489-yBo1JR6N-0-f2865cb2251c592261d64793fcb69296" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1001/f6/a7/f6a7a369e471c0116c37945532b2039e.m4a?auth_key=1798321724-BZCwpKId-0-148cad51aeb7e0cd72376d180b2f5eb5" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PorqsvvkEd</link>
     </item>
@@ -684,7 +711,7 @@
       <description>20260930期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-eoxBsOOgbJ</guid>
       <pubDate>Wed, 30 Sep 2026 12:13:25 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0930/68/d8/68d85b1aa578dc73d4517af10a66a653.m4a?auth_key=1798003489-vmWP7GB2-0-f67d6f3cbbf7d4d08d6ab6b1f27f3195" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0930/68/d8/68d85b1aa578dc73d4517af10a66a653.m4a?auth_key=1798321724-meYBlB3K-0-734564e73ce0ab444750500ee259b4fa" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:13</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eoxBsOOgbJ</link>
     </item>
@@ -693,7 +720,7 @@
       <description>20260929期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-eaVrsAA2Va</guid>
       <pubDate>Tue, 29 Sep 2026 12:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0929/d9/55/d95509e636bc38fd3cb139af68bff129.m4a?auth_key=1798003489-QSEW6KFq-0-b79c9bc9720b78ae1355a15ff41f2e72" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0929/d9/55/d95509e636bc38fd3cb139af68bff129.m4a?auth_key=1798321724-pLUq0t1l-0-2f7de650475bac9ef7a0816c1ca1ffb2" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eaVrsAA2Va</link>
     </item>
@@ -702,7 +729,7 @@
       <description>20260928期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-VJLvspp2Do</guid>
       <pubDate>Mon, 28 Sep 2026 12:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0928/f7/36/f7369e2afd414823790337a8fb767186.m4a?auth_key=1798003489-Q2nVlUhh-0-76c9c27d6f23ec65fa1110561a35ce0d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0928/f7/36/f7369e2afd414823790337a8fb767186.m4a?auth_key=1798321724-CvqL4A8x-0-4ded172cbd0b694598555514b2bd9f27" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspp2Do</link>
     </item>
@@ -711,7 +738,7 @@
       <description>20260927期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-Oo5psrr5Zd</guid>
       <pubDate>Sun, 27 Sep 2026 12:13:56 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0927/39/02/39025cc31220ef6d05dace4520a2d218.m4a?auth_key=1798003489-SWJujtlK-0-3154b1c26745d30dd7d1103645c66a7c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0927/39/02/39025cc31220ef6d05dace4520a2d218.m4a?auth_key=1798321724-4DvCPoxh-0-9a15eef3536a03b95b316eb3bce6041f" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrr5Zd</link>
     </item>
@@ -720,7 +747,7 @@
       <description>20260926期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-YdY3sxxnka</guid>
       <pubDate>Sat, 26 Sep 2026 12:12:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0926/5b/26/5b26ee51ab5587bed7c9c9ab3390828a.m4a?auth_key=1798003489-9JciyxgL-0-7d152f0b60b5c3dd4ff9f900cb35e6e1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0926/5b/26/5b26ee51ab5587bed7c9c9ab3390828a.m4a?auth_key=1798321724-CoSsPIm3-0-cb5d4aa0a561c3ee1eb4c7dc13fc1cce" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sxxnka</link>
     </item>
@@ -729,7 +756,7 @@
       <description>20260925期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-OowlsbblYa</guid>
       <pubDate>Fri, 25 Sep 2026 12:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0925/08/4b/084b6664c5519fe8aa6745710bdb11ff.m4a?auth_key=1798003489-hzQQfWMP-0-46f2bfdb0a94484a81808ba94074ef64" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0925/08/4b/084b6664c5519fe8aa6745710bdb11ff.m4a?auth_key=1798321724-vJTv3HYJ-0-94e627992fd39f42d4116ee4d276f6c9" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/OowlsbblYa</link>
     </item>
@@ -738,7 +765,7 @@
       <description>20260924期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-vJ0PsMMqXJ</guid>
       <pubDate>Thu, 24 Sep 2026 12:13:09 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0924/f0/17/f0177618bec4ca1420acd3baa9d54ba9.m4a?auth_key=1798003489-ig3VE3MS-0-8b70cab72fd53729b555d35cf035abbf" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0924/f0/17/f0177618bec4ca1420acd3baa9d54ba9.m4a?auth_key=1798321724-1atGSA0O-0-bd9c7fd5948b210aa32bc0c8fa967ab5" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vJ0PsMMqXJ</link>
     </item>
@@ -747,7 +774,7 @@
       <description>20260923期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-MJmvseejgd</guid>
       <pubDate>Wed, 23 Sep 2026 12:13:26 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0923/14/a3/14a3580699ec8180094efbf790f589a4.m4a?auth_key=1798003489-rIYwYK4Z-0-a14c7f9aa20f2932970eb759939534e7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0923/14/a3/14a3580699ec8180094efbf790f589a4.m4a?auth_key=1798321724-acpgoZDr-0-d7a614f92dc67889bc3771fe245a02a6" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvseejgd</link>
     </item>
@@ -756,7 +783,7 @@
       <description>20260922期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-eoxBsOePgJ</guid>
       <pubDate>Tue, 22 Sep 2026 12:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0922/14/d9/14d963ecc3793a0b039e7690d44ad75f.m4a?auth_key=1798003489-DFOnMwjI-0-28c398f6edf7172202872c2783eebf39" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0922/14/d9/14d963ecc3793a0b039e7690d44ad75f.m4a?auth_key=1798321724-fcaXgCzJ-0-f6ca48cb5b6021826c71e66e554eb6d3" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eoxBsOePgJ</link>
     </item>
@@ -765,7 +792,7 @@
       <description>20260921期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-Lo7Psp53Ea</guid>
       <pubDate>Mon, 21 Sep 2026 12:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0921/6a/47/6a47be9e5a5f826e9949bdf09860cf91.m4a?auth_key=1798003489-y90UEE1G-0-b5c2288d1e12fb1bdec84297cd1a6796" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0921/6a/47/6a47be9e5a5f826e9949bdf09860cf91.m4a?auth_key=1798321724-PzoSpSXl-0-d533d12bf884e101a85c16753090faeb" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:13</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Lo7Psp53Ea</link>
     </item>
@@ -774,7 +801,7 @@
       <description>20260920期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-VJLvspj0Go</guid>
       <pubDate>Sun, 20 Sep 2026 12:12:59 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0920/8f/0b/8f0b7f4b170eea8fbdc99a152f99e171.m4a?auth_key=1798003489-ydj08uYn-0-570ba933a179b46cce6a674214c8bb9b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0920/8f/0b/8f0b7f4b170eea8fbdc99a152f99e171.m4a?auth_key=1798321724-ILxqchMW-0-0b6c262c2fa7bfef9480ca1806a424f1" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspj0Go</link>
     </item>
@@ -783,7 +810,7 @@
       <description>20260919期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-Oo5psrBKld</guid>
       <pubDate>Sat, 19 Sep 2026 12:13:51 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0919/32/ab/32ab31b794202eed626db718aee72c7f.m4a?auth_key=1798003489-2kvHO4Fh-0-96c5b13fd3e9ef5d3456300cd5757ba0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0919/32/ab/32ab31b794202eed626db718aee72c7f.m4a?auth_key=1798321724-GXbVULLv-0-fa984fb76effdee83abe5166249b188f" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:13</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrBKld</link>
     </item>
@@ -792,7 +819,7 @@
       <description>20260918期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-raEvsAj2gJ</guid>
       <pubDate>Fri, 18 Sep 2026 12:12:59 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0918/b7/fe/b7febd1c483da70762563f2045abf942.m4a?auth_key=1798003489-5u8nniqw-0-f5710369dfc810535622516d886c66aa" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0918/b7/fe/b7febd1c483da70762563f2045abf942.m4a?auth_key=1798321724-J2FkvrSC-0-66de1304b3860ea87f7cb90951f99fb0" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/raEvsAj2gJ</link>
     </item>
@@ -801,7 +828,7 @@
       <description>20260917期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-6JW8s2lprd</guid>
       <pubDate>Thu, 17 Sep 2026 12:13:31 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0917/bd/50/bd50206eaecaf15878bccf67ccc1d84a.m4a?auth_key=1798003489-y1Plqf6B-0-47516e19d75ae8f28cd47f318c6b27a9" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0917/bd/50/bd50206eaecaf15878bccf67ccc1d84a.m4a?auth_key=1798321724-vzNDwfgy-0-376bd4f25b3fb46dcb1bacf223226bf3" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:13</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2lprd</link>
     </item>
@@ -810,7 +837,7 @@
       <description>20260916期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-vdz8sOmKLa</guid>
       <pubDate>Wed, 16 Sep 2026 12:12:56 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0916/01/75/01757283154127854c0dad39e4a20ca3.m4a?auth_key=1798003489-Kh3PnG4T-0-b6a18c1a0ae15eb464b542cbcc9fbed3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0916/01/75/01757283154127854c0dad39e4a20ca3.m4a?auth_key=1798321724-BoT6JUZH-0-a3ccccfc58d60718812ffdd61442f90b" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOmKLa</link>
     </item>
@@ -819,7 +846,7 @@
       <description>20260915期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-MJmvsewGDd</guid>
       <pubDate>Tue, 15 Sep 2026 12:13:31 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0915/6d/c9/6dc9e76f9426b425a1b3fcabfb40201a.m4a?auth_key=1798003489-SJSMuj9u-0-5820b622096561a574b5f34bddafaa6a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0915/6d/c9/6dc9e76f9426b425a1b3fcabfb40201a.m4a?auth_key=1798321724-k74q0JB2-0-893c31d1df66c742341c371c6501a2f1" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvsewGDd</link>
     </item>
@@ -828,7 +855,7 @@
       <description>20260914期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-eoxBsOeZwJ</guid>
       <pubDate>Mon, 14 Sep 2026 12:12:56 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0914/8a/39/8a39d67b674d60da0da973dbbcff119c.m4a?auth_key=1798003489-lQ4a3IlS-0-e869bf0dc783a06b8397e21b051eb8fc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0914/8a/39/8a39d67b674d60da0da973dbbcff119c.m4a?auth_key=1798321724-GYBuE95U-0-e04773db6b576d075fb1b4e90fa25f3a" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eoxBsOeZwJ</link>
     </item>
@@ -837,7 +864,7 @@
       <description>20260913期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-eaVrsAXO3a</guid>
       <pubDate>Sun, 13 Sep 2026 12:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0913/80/4e/804e55836368962f28b4f6623e0a360b.m4a?auth_key=1798003489-Ic7FJ9xi-0-63338e09f0523e5569f59abf6dbc08da" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0913/80/4e/804e55836368962f28b4f6623e0a360b.m4a?auth_key=1798321724-axi3PtoH-0-5cb7f70615594442841eb137209a265f" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eaVrsAXO3a</link>
     </item>
@@ -846,7 +873,7 @@
       <description>20260912期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ydkvsPGYKJ</guid>
       <pubDate>Sat, 12 Sep 2026 12:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0912/cf/67/cf670e01ab82d5086c62b291b09f3d4c.m4a?auth_key=1798003489-WmMzmYQC-0-66705fa4f81075028312d3c7e80cdb61" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0912/cf/67/cf670e01ab82d5086c62b291b09f3d4c.m4a?auth_key=1798321724-0AIsjBHt-0-d70f37e3d057e9af305f9357379efe4b" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPGYKJ</link>
     </item>
@@ -855,7 +882,7 @@
       <description>20260911期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-ea8RsgxNxd</guid>
       <pubDate>Fri, 11 Sep 2026 12:12:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0911/75/7f/757f535d078c9fee696cbe6ae67ad40d.m4a?auth_key=1798003489-kuyxlODt-0-d5b04f5bbd2a8fb976b8f3ba5eacbaea" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0911/75/7f/757f535d078c9fee696cbe6ae67ad40d.m4a?auth_key=1798321724-AZmANGQf-0-906216f8fc47a4e9e0f486a10a17786e" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsgxNxd</link>
     </item>
@@ -864,7 +891,7 @@
       <description>20260910期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6qzVd</guid>
       <pubDate>Thu, 10 Sep 2026 12:13:09 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0910/d8/3e/d83e718129c3dbd8165d058c9260954f.m4a?auth_key=1798003489-UUFu7RNn-0-99184d2af2268c52b13377c98775bc7a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0910/d8/3e/d83e718129c3dbd8165d058c9260954f.m4a?auth_key=1798321724-PY9Gsd8I-0-15cddf4aab2cd49ecabab93dfff5bd86" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6qzVd</link>
     </item>
@@ -873,7 +900,7 @@
       <description>20260909期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-gay7s9K6xd</guid>
       <pubDate>Wed, 09 Sep 2026 12:13:11 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0909/77/ae/77ae4139fb63bc864910deb41895213e.m4a?auth_key=1798003489-glEyKOav-0-5d599faee3fa4ae261eb8c940351d4cb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0909/77/ae/77ae4139fb63bc864910deb41895213e.m4a?auth_key=1798321724-gTIgankA-0-9f303b11013d232b09296b43ae853399" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9K6xd</link>
     </item>
@@ -882,36 +909,9 @@
       <description>20260908期：文化经纬线 中外传奇故事</description>
       <guid isPermaLink="false">ttfm-VJLvspLWEo</guid>
       <pubDate>Tue, 08 Sep 2026 12:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0908/0a/ff/0aff610ded65e2416b86889049c73709.m4a?auth_key=1798003489-1hMUkK2D-0-a463a495b1b8dc5e534bd55079cba5fb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0908/0a/ff/0aff610ded65e2416b86889049c73709.m4a?auth_key=1798321724-AHcrh65s-0-423b15458dead706d61e3ea2a97f0f4a" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspLWEo</link>
-    </item>
-    <item>
-      <title>20260907期：文化经纬线 中外传奇故事</title>
-      <description>20260907期：文化经纬线 中外传奇故事</description>
-      <guid isPermaLink="false">ttfm-MJmvseP3Bd</guid>
-      <pubDate>Mon, 07 Sep 2026 12:12:57 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0907/49/58/49587d1a3f66057b4b7e2620e53cc99c.m4a?auth_key=1798003489-U6HcLqiy-0-da4da180fa4798c8fc2f436634c1c91c" type="audio/mp4" length="0"/>
-      <itunes:duration>00:59:14</itunes:duration>
-      <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvseP3Bd</link>
-    </item>
-    <item>
-      <title>20260906期：文化经纬线 中外传奇故事</title>
-      <description>20260906期：文化经纬线 中外传奇故事</description>
-      <guid isPermaLink="false">ttfm-PorqsvNOgd</guid>
-      <pubDate>Sun, 06 Sep 2026 12:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0906/09/c3/09c31a1b1ba20d93009474b632a1d733.m4a?auth_key=1798003489-PVFdith6-0-d4f7e4b1edce3bc335407cc0ab91a1f6" type="audio/mp4" length="0"/>
-      <itunes:duration>00:59:14</itunes:duration>
-      <link>https://mobile.tingtingfm.com/v3/vod/2/PorqsvNOgd</link>
-    </item>
-    <item>
-      <title>20260905期：文化经纬线 中外传奇故事</title>
-      <description>20260905期：文化经纬线 中外传奇故事</description>
-      <guid isPermaLink="false">ttfm-eoxBsOM0DJ</guid>
-      <pubDate>Sat, 05 Sep 2026 12:13:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0905/37/f4/37f43249edea9847f592863300301b10.m4a?auth_key=1798003489-eX9h8zhq-0-131f73ea823329f2ae5154628c918e4f" type="audio/mp4" length="0"/>
-      <itunes:duration>00:59:14</itunes:duration>
-      <link>https://mobile.tingtingfm.com/v3/vod/2/eoxBsOM0DJ</link>
     </item>
   </channel>
 </rss>
