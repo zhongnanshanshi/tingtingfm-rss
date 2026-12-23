@@ -11,14 +11,23 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner><itunes:name>北京城市广播副中心之声FM102.5 / AM1026</itunes:name></itunes:owner>
-    <lastBuildDate>Wed, 23 Dec 2026 15:22:03 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:47:26 +0800</lastBuildDate>
     <generator>tingtingfm-rss</generator>
+    <item>
+      <title>20261223期：教育面对面</title>
+      <description>20261223期：教育面对面</description>
+      <guid isPermaLink="false">ttfm-goqZsG2X5a</guid>
+      <pubDate>Wed, 23 Dec 2026 19:27:43 +0800</pubDate>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1223/1e/e3/1ee31c1b4ddb943dff501bc49c8e3fa5.m4a?auth_key=1798919246-ElWsXHJk-0-e297c6b8fe150d89fe7e58c6ac1504e0" type="audio/mp4" length="0"/>
+      <itunes:duration>01:29:49</itunes:duration>
+      <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsG2X5a</link>
+    </item>
     <item>
       <title>20261222期：教育面对面</title>
       <description>20261222期：教育面对面</description>
       <guid isPermaLink="false">ttfm-eoxBsO1GgJ</guid>
       <pubDate>Tue, 22 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1222/0a/49/0a49c2215d98e1786b6563e8f78e393b.m4a?auth_key=1798874522-4r7UsYI8-0-72a4db6ab44895be548f35e8a2ea35bc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1222/0a/49/0a49c2215d98e1786b6563e8f78e393b.m4a?auth_key=1798919246-IBudMYXt-0-aa3ecf6f917f22cf725b4969f65e8831" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eoxBsO1GgJ</link>
     </item>
@@ -27,7 +36,7 @@
       <description>20261221期：教育面对面</description>
       <guid isPermaLink="false">ttfm-Lo7PspYwEa</guid>
       <pubDate>Mon, 21 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1221/42/0d/420da82ec135109b195468a460c2730c.m4a?auth_key=1798874522-xjMT2yTI-0-28e42bca353a314b2de59c6ed4afc7ea" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1221/42/0d/420da82ec135109b195468a460c2730c.m4a?auth_key=1798919246-f6Mvf4uo-0-8306dfce2fff1280426aac83e118662a" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Lo7PspYwEa</link>
     </item>
@@ -36,7 +45,7 @@
       <description>20261220期：教育面对面</description>
       <guid isPermaLink="false">ttfm-Oo5psrVw4d</guid>
       <pubDate>Sun, 20 Dec 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1220/be/5e/be5e6c62a54e714560c358a90bfee0a4.m4a?auth_key=1798874522-E5UfkQ3w-0-47d74d321ba12a6af83b9b3a1cfc9f67" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1220/be/5e/be5e6c62a54e714560c358a90bfee0a4.m4a?auth_key=1798919246-AzfdSFtp-0-fc0e11fc4a2db3debfdb38eac45498cb" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrVw4d</link>
     </item>
@@ -45,7 +54,7 @@
       <description>20261219期：教育面对面</description>
       <guid isPermaLink="false">ttfm-0dGMsnk4Ra</guid>
       <pubDate>Sat, 19 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1219/cd/45/cd45be0084c12ce08ce9cea42498f3e3.m4a?auth_key=1798874522-T8HeyCun-0-5b4acd6752bd9189281b62697775f94f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1219/cd/45/cd45be0084c12ce08ce9cea42498f3e3.m4a?auth_key=1798919246-9XZ26UyN-0-c3f9cac5a3eb81a8956d6cb6d47106d3" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnk4Ra</link>
     </item>
@@ -54,7 +63,7 @@
       <description>20261218期：教育面对面</description>
       <guid isPermaLink="false">ttfm-ZJ3esK3DWo</guid>
       <pubDate>Fri, 18 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1218/ff/7c/ff7cb881cb8bbde85d10fcf354aa1380.m4a?auth_key=1798874522-OvpH0xrx-0-0ec18d26dfed095afd878844ee85e83e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1218/ff/7c/ff7cb881cb8bbde85d10fcf354aa1380.m4a?auth_key=1798919246-IdBo5PUq-0-a9bdcd4f30275a52ad21912026f21b86" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esK3DWo</link>
     </item>
@@ -63,7 +72,7 @@
       <description>20261217期：教育面对面</description>
       <guid isPermaLink="false">ttfm-ndKes1n3Xa</guid>
       <pubDate>Thu, 17 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1217/65/68/6568d4d8b84858e9466696337f17b638.m4a?auth_key=1798874522-jXQm7qto-0-b0dff3ea37e2f5cc322cb64de0d02912" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1217/65/68/6568d4d8b84858e9466696337f17b638.m4a?auth_key=1798919246-INYofuza-0-4473d8dd4d516243d128647d1e7e498a" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1n3Xa</link>
     </item>
@@ -72,7 +81,7 @@
       <description>20261216期：教育面对面</description>
       <guid isPermaLink="false">ttfm-gay7s9ZZBd</guid>
       <pubDate>Wed, 16 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1216/5e/63/5e63fb76b8c4006ce301115a61956d7f.m4a?auth_key=1798874522-Zl59WiWd-0-74113dab01ee5ef7e6b54f2017267af7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1216/5e/63/5e63fb76b8c4006ce301115a61956d7f.m4a?auth_key=1798919246-TWawtHKS-0-b43188234510bf427d6d7facad7556c4" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9ZZBd</link>
     </item>
@@ -81,7 +90,7 @@
       <description>20261215期：2027艺考季|北科大、央财招录政策全解析</description>
       <guid isPermaLink="false">ttfm-MJmvse6zDd</guid>
       <pubDate>Tue, 15 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1215/db/6e/db6ee705c8712d974ea9c4b43ba6f685.m4a?auth_key=1798874522-9hKqqrS1-0-c6464806420a1953fb580236e8d85854" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1215/db/6e/db6ee705c8712d974ea9c4b43ba6f685.m4a?auth_key=1798919246-eLxzhuUu-0-c78fed8b509ed01c773f0740e39be1fe" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvse6zDd</link>
     </item>
@@ -90,7 +99,7 @@
       <description>20261214期：教育面对面</description>
       <guid isPermaLink="false">ttfm-Porqsv0v9d</guid>
       <pubDate>Mon, 14 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1214/15/07/1507043153738db56ee4d181b75f9ad8.m4a?auth_key=1798874522-topABibr-0-b4027f23876b1a4777ad0811b8cf5328" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1214/15/07/1507043153738db56ee4d181b75f9ad8.m4a?auth_key=1798919246-PjAec3Rw-0-10b1e0478ba8264f380af0431bdf5cdd" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Porqsv0v9d</link>
     </item>
@@ -99,7 +108,7 @@
       <description>20261213期：教育面对面</description>
       <guid isPermaLink="false">ttfm-3aMvs1QBWJ</guid>
       <pubDate>Sun, 13 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1213/3e/95/3e95b2f54c942908cd5a8f60d9d73f55.m4a?auth_key=1798874522-1bCf6S9r-0-d5cbeda558035356a681b525113a8127" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1213/3e/95/3e95b2f54c942908cd5a8f60d9d73f55.m4a?auth_key=1798919246-TSkgaoZ9-0-39e3f2c54c6b16c4c3822054c12714ff" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/3aMvs1QBWJ</link>
     </item>
@@ -108,7 +117,7 @@
       <description>20261212期：教育面对面</description>
       <guid isPermaLink="false">ttfm-PJQvsWKnAd</guid>
       <pubDate>Sat, 12 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1212/6c/d9/6cd920bc662abd822403fab160fa5e4e.m4a?auth_key=1798874522-DG3wderl-0-bd74ab51d6a0b59561cb8583f321117b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1212/6c/d9/6cd920bc662abd822403fab160fa5e4e.m4a?auth_key=1798919246-XHyK2Bcb-0-921c2b3c6f0ae47ee9349d03ce975499" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PJQvsWKnAd</link>
     </item>
@@ -117,7 +126,7 @@
       <description>20261211期：2027艺考季|北师大、北工大招录政策全解析</description>
       <guid isPermaLink="false">ttfm-vdz8sOqwAa</guid>
       <pubDate>Fri, 11 Dec 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1211/5a/ac/5aac961c5eb62a7ae3aabb696382d722.m4a?auth_key=1798874522-p8x0lMTB-0-c4a5952bb5fe3e46173ec29289747487" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1211/5a/ac/5aac961c5eb62a7ae3aabb696382d722.m4a?auth_key=1798919246-8iZp2Nux-0-7a69629793eb742244b03b66bcd2d83a" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOqwAa</link>
     </item>
@@ -126,7 +135,7 @@
       <description>20261210期：教育面对面</description>
       <guid isPermaLink="false">ttfm-ea8RsgDvvd</guid>
       <pubDate>Thu, 10 Dec 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1210/e5/a6/e5a69679ef86bb27c6f544195c2ad8a5.m4a?auth_key=1798874522-oN6oqTSo-0-5ebb4ae591c1ba3159827233aa88880d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1210/e5/a6/e5a69679ef86bb27c6f544195c2ad8a5.m4a?auth_key=1798919246-tA71RqZ1-0-8df65e90c1441fcee0057be9146de8b0" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsgDvvd</link>
     </item>
@@ -135,7 +144,7 @@
       <description>20261209期：教育面对面</description>
       <guid isPermaLink="false">ttfm-Rd1ZsP6gWo</guid>
       <pubDate>Wed, 09 Dec 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1209/7b/dd/7bdd974f5c7e871fcf2d5d8d68ecd468.m4a?auth_key=1798874522-Xk5XISaH-0-e28ef3dca8e307319dcf0c3501b7e514" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1209/7b/dd/7bdd974f5c7e871fcf2d5d8d68ecd468.m4a?auth_key=1798919246-9omE8Jqw-0-fe9871a8a1808ab1f2f05d4053270ef0" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsP6gWo</link>
     </item>
@@ -144,7 +153,7 @@
       <description>20261208期：教育面对面</description>
       <guid isPermaLink="false">ttfm-VJLvspQvEo</guid>
       <pubDate>Tue, 08 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1208/b8/a8/b8a89a2f80b684d46cb53eec77419e19.m4a?auth_key=1798874522-5braG8x8-0-d015de874f6a881fd04c23411cff4cc1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1208/b8/a8/b8a89a2f80b684d46cb53eec77419e19.m4a?auth_key=1798919246-y65vYv3m-0-fd0539109a52855e4c272d1da7a574a3" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:38</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspQvEo</link>
     </item>
@@ -153,7 +162,7 @@
       <description>20261207期：教育面对面</description>
       <guid isPermaLink="false">ttfm-goqZsGO3Ya</guid>
       <pubDate>Mon, 07 Dec 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1207/80/f3/80f3f89816159364222799ef6d01b919.m4a?auth_key=1798874522-UCKpnKgN-0-9ad6389685f60c9da0495cec2a7b58fc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1207/80/f3/80f3f89816159364222799ef6d01b919.m4a?auth_key=1798919246-NJxLBikQ-0-071a4a3cab613611c7805ef133ae0d2d" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsGO3Ya</link>
     </item>
@@ -162,7 +171,7 @@
       <description>20261206期：北京外国语大学伦敦大学亚非学院联合学院2027首招生＋综合评价招生详解</description>
       <guid isPermaLink="false">ttfm-zJeWsW5ZAo</guid>
       <pubDate>Sun, 06 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1206/c7/92/c792eee6d0c87332f899510932fcc507.m4a?auth_key=1798874522-QNpF0U1r-0-3f37d0049727b0dd5bde6d1c196634b1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1206/c7/92/c792eee6d0c87332f899510932fcc507.m4a?auth_key=1798919246-VvbEq6tU-0-637d54fb7b891340dd46d1666c9783b6" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:38</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsW5ZAo</link>
     </item>
@@ -171,7 +180,7 @@
       <description>20261205期：教育面对面</description>
       <guid isPermaLink="false">ttfm-7oZbsWk2wo</guid>
       <pubDate>Sat, 05 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1205/7f/f1/7ff19cb38226af4a1f96d8a8b7969ef3.m4a?auth_key=1798874522-eMZOc1On-0-adc533edbb32af2a2ed2c28b79fd402d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1205/7f/f1/7ff19cb38226af4a1f96d8a8b7969ef3.m4a?auth_key=1798919246-OZ7tKDwP-0-72734f3f2c0db919372089c35ce7833f" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/7oZbsWk2wo</link>
     </item>
@@ -180,7 +189,7 @@
       <description>20261204期：教育面对面</description>
       <guid isPermaLink="false">ttfm-2d9esKW8Xd</guid>
       <pubDate>Fri, 04 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1204/4a/66/4a665c2e95893f07c12535574014684d.m4a?auth_key=1798874522-di9Z3Yo8-0-6d80308e4e415e9adcfa7fcd77aef179" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1204/4a/66/4a665c2e95893f07c12535574014684d.m4a?auth_key=1798919246-cDiAXnIU-0-7848996b68fcf19e72b6107ba44bdc60" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/2d9esKW8Xd</link>
     </item>
@@ -189,7 +198,7 @@
       <description>20261203期：2027高考英语听口首考 冲刺提分全攻略</description>
       <guid isPermaLink="false">ttfm-5aOXs1A60J</guid>
       <pubDate>Thu, 03 Dec 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1203/37/75/3775a833a0ae1496b94ab553731ae96c.m4a?auth_key=1798874522-AX84bgjE-0-d64ba7cde4cb0c8825324c12a4dca475" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1203/37/75/3775a833a0ae1496b94ab553731ae96c.m4a?auth_key=1798919246-Qqh9uS1I-0-5218dc56853ccccbb0119aae4ab51233" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:39</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs1A60J</link>
     </item>
@@ -198,7 +207,7 @@
       <description>20261202期：红墙边的科技教育｜校内怎么培养，家庭怎么配合？</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6Errd</guid>
       <pubDate>Wed, 02 Dec 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1202/01/5e/015eabee3177bb71d69fbe0a7f279e94.m4a?auth_key=1798874522-kYQZKYbf-0-9389d67fd52501c4cc646ae9ff9bca33" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1202/01/5e/015eabee3177bb71d69fbe0a7f279e94.m4a?auth_key=1798919246-ZWZQvNm8-0-e4122fe6156403b89095bab4f6633e61" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6Errd</link>
     </item>
@@ -207,7 +216,7 @@
       <description>20261201期：北京外国语大学伦敦大学亚非学院联合学院2027首招生＋综合评价招生详解</description>
       <guid isPermaLink="false">ttfm-eaVrsAEAKa</guid>
       <pubDate>Tue, 01 Dec 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1201/85/a7/85a7a7c8cc77ecdc315d182690795a72.m4a?auth_key=1798874522-pmzddtBD-0-2e9d4f002f938e31869e6764d3a31623" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1201/85/a7/85a7a7c8cc77ecdc315d182690795a72.m4a?auth_key=1798919246-dtLeHHXF-0-edd1dcef806600075c0a7ab3576766dd" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eaVrsAEAKa</link>
     </item>
@@ -216,7 +225,7 @@
       <description>20261130期：教育面对面</description>
       <guid isPermaLink="false">ttfm-gay7s9Eypd</guid>
       <pubDate>Mon, 30 Nov 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1130/e7/d7/e7d7f4c54c6f3d30e7886e292c9a565d.m4a?auth_key=1798874522-26WKErzD-0-72dcdbeb3d72ae46cd7041ebf0d8ef8e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1130/e7/d7/e7d7f4c54c6f3d30e7886e292c9a565d.m4a?auth_key=1798919246-QDoHvkaB-0-db75049cef2b5c32df5172b228352976" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:59</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9Eypd</link>
     </item>
@@ -225,7 +234,7 @@
       <description>20261129期：红色先驱光耀京华 走近 对党忠诚的“无名功臣”阎又文</description>
       <guid isPermaLink="false">ttfm-9onZsWp3yo</guid>
       <pubDate>Sun, 29 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1129/14/ae/14ae9b8767c9e7ac8439ffd762c2679e.m4a?auth_key=1798874522-S9ipACsZ-0-243ae4fa2462b9e5bc608bb9c4d04ca8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1129/14/ae/14ae9b8767c9e7ac8439ffd762c2679e.m4a?auth_key=1798919246-zo5bluoB-0-cabe99c95f1f13034bcdfc604db6fda3" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/9onZsWp3yo</link>
     </item>
@@ -234,7 +243,7 @@
       <description>20261128期：教育面对面</description>
       <guid isPermaLink="false">ttfm-qaN0swrgxd</guid>
       <pubDate>Sat, 28 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1128/f2/b0/f2b069038a5de07f170447b1a3f1b8b4.m4a?auth_key=1798874522-wSnRRuMC-0-97c5a653dee8efef10703950e0f016a3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1128/f2/b0/f2b069038a5de07f170447b1a3f1b8b4.m4a?auth_key=1798919246-mlVb8veF-0-ee00bf7d56dd7851e2e2b6044930b859" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/qaN0swrgxd</link>
     </item>
@@ -243,7 +252,7 @@
       <description>20261127期：职面未来｜从大赛看就业：大学生如何提前做好职业规划？</description>
       <guid isPermaLink="false">ttfm-QJgAsYOVAo</guid>
       <pubDate>Fri, 27 Nov 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1127/54/1a/541a9c69e4b403e5d6f949917bf85bf0.m4a?auth_key=1798874522-wJvrdZVD-0-1665f6cfc871c759cf0b72ddee0adcae" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1127/54/1a/541a9c69e4b403e5d6f949917bf85bf0.m4a?auth_key=1798919246-eEwylKbi-0-e558cf0b723807f476445ea030ff0d0d" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsYOVAo</link>
     </item>
@@ -252,7 +261,7 @@
       <description>20261126期：教育面对面</description>
       <guid isPermaLink="false">ttfm-ZoAws1qQLJ</guid>
       <pubDate>Thu, 26 Nov 2026 19:27:45 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1126/c5/cb/c5cbb4ffa58c4fae71eddde5063fecfa.m4a?auth_key=1798874522-wWz5ebTv-0-2304d4a35d5fedb19dacc325bdff3e20" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1126/c5/cb/c5cbb4ffa58c4fae71eddde5063fecfa.m4a?auth_key=1798919246-cfyFIt8H-0-aeac44a40cba8d43122d7895e3957dba" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:42</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1qQLJ</link>
     </item>
@@ -261,7 +270,7 @@
       <description>20261125期：AI点亮全龄未来——解码“人工智能+终身学习”的首都方案</description>
       <guid isPermaLink="false">ttfm-polrsLxgbJ</guid>
       <pubDate>Wed, 25 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1125/b9/ab/b9ab59a06d44f46a41d98fbd38071155.m4a?auth_key=1798874522-KsS9jrIf-0-7d2e7186ff36bd808aa86bfb8f6640bc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1125/b9/ab/b9ab59a06d44f46a41d98fbd38071155.m4a?auth_key=1798919246-bcJsGWtJ-0-0b3c714e6677c391627eaed29bac2787" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLxgbJ</link>
     </item>
@@ -270,7 +279,7 @@
       <description>20261124期：教育面对面</description>
       <guid isPermaLink="false">ttfm-eoxBsOknpJ</guid>
       <pubDate>Tue, 24 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1124/f5/ae/f5aead7748bf2de69fdb5f981daeaeaa.m4a?auth_key=1798874522-GKIuPyri-0-cf2d81b37a539b35805768a5f88133e1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1124/f5/ae/f5aead7748bf2de69fdb5f981daeaeaa.m4a?auth_key=1798919246-X2HRIVQb-0-6d37fa3edf082afdce3d3f8005029d96" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:38</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eoxBsOknpJ</link>
     </item>
@@ -279,7 +288,7 @@
       <description>20261123期：教育面对面</description>
       <guid isPermaLink="false">ttfm-Rd1ZsP1L3o</guid>
       <pubDate>Mon, 23 Nov 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1123/5c/70/5c70cf71c42a28c1a4570446f2b06fc1.m4a?auth_key=1798874522-l4fVaQLg-0-6cfa4ad00800ad25b0447637875f5611" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1123/5c/70/5c70cf71c42a28c1a4570446f2b06fc1.m4a?auth_key=1798919246-bFiNOHjN-0-f689128197d3f7078184c4d81f75cc02" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:59</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsP1L3o</link>
     </item>
@@ -288,7 +297,7 @@
       <description>20261122期：教育面对面</description>
       <guid isPermaLink="false">ttfm-Oo5psr5vVd</guid>
       <pubDate>Sun, 22 Nov 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1122/1f/04/1f04d78bbc0a304a88e3241294c938be.m4a?auth_key=1798874522-7gQKFxRX-0-f82027e5a7685d3e2e750edc0075b4c3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1122/1f/04/1f04d78bbc0a304a88e3241294c938be.m4a?auth_key=1798919246-2TeKgMmC-0-d0cb0725b96a61295c35beebd635715e" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:42</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psr5vVd</link>
     </item>
@@ -297,7 +306,7 @@
       <description>20261121期：教育面对面</description>
       <guid isPermaLink="false">ttfm-0dGMsnpl6a</guid>
       <pubDate>Sat, 21 Nov 2026 19:27:45 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1121/1a/26/1a267590dd09385fe97c0f51d72f9d3f.m4a?auth_key=1798874522-llH4Ngfw-0-c7cdfaf133cf90df7fae4ae6f7f6211d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1121/1a/26/1a267590dd09385fe97c0f51d72f9d3f.m4a?auth_key=1798919246-cPaQKTDR-0-c4560493fb0bf5dee553d98750d2acda" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnpl6a</link>
     </item>
@@ -306,7 +315,7 @@
       <description>20261120期：艺考统考后怎么冲？校考抉择+文化课+英语听口全攻略</description>
       <guid isPermaLink="false">ttfm-xo4GsKXy9d</guid>
       <pubDate>Fri, 20 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1120/97/cd/97cde99a6d55594dbe8c5bac384dbf15.m4a?auth_key=1798874522-DyflkMP2-0-ab6719469b975d39900f28aeec7dcc76" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1120/97/cd/97cde99a6d55594dbe8c5bac384dbf15.m4a?auth_key=1798919246-4uzQVzEk-0-ebc3d3573ee75fd6381621dc6d581ddf" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsKXy9d</link>
     </item>
@@ -315,7 +324,7 @@
       <description>20261119期：教育面对面</description>
       <guid isPermaLink="false">ttfm-ndKes19Ypa</guid>
       <pubDate>Thu, 19 Nov 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1119/17/ce/17ce6107c550c5bf4bad267e2672a84b.m4a?auth_key=1798874522-RWYdr27O-0-5314cac606be50739737a7e4a90399c0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1119/17/ce/17ce6107c550c5bf4bad267e2672a84b.m4a?auth_key=1798919246-jFoqqKVW-0-998a5f2eab0694541fe743f605839efb" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:00</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes19Ypa</link>
     </item>
@@ -324,7 +333,7 @@
       <description>20261118期：专家专访：初三英语期中诊断 + 中招政策全解读</description>
       <guid isPermaLink="false">ttfm-MaXAs7AD1J</guid>
       <pubDate>Wed, 18 Nov 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1118/ab/01/ab0104a83ec4195e0a8729574f38cb75.m4a?auth_key=1798874522-KQfgfZQ9-0-3cb6a1f051d374d274f5018dea18741e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1118/ab/01/ab0104a83ec4195e0a8729574f38cb75.m4a?auth_key=1798919246-pBoeDoGO-0-441a0c15141df465fd67b9e16be4e5d5" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MaXAs7AD1J</link>
     </item>
@@ -333,7 +342,7 @@
       <description>20261117期：北工大×工大附中贯通班如何把大中贯通做成日常</description>
       <guid isPermaLink="false">ttfm-MJmvsekPOd</guid>
       <pubDate>Tue, 17 Nov 2026 19:26:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1117/e5/a7/e5a7f25ae1d71411ece14e4bc51fb8cf.m4a?auth_key=1798874522-1at5YB51-0-8f98fdc8db4ef7a88ef5ac8e94519b86" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1117/e5/a7/e5a7f25ae1d71411ece14e4bc51fb8cf.m4a?auth_key=1798919246-xHFShxNk-0-52bdcce09aa03d7441d2df1bb1bef3c9" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvsekPOd</link>
     </item>
@@ -342,7 +351,7 @@
       <description>20261116期：教育面对面</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6r40d</guid>
       <pubDate>Mon, 16 Nov 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1116/83/c1/83c13569e37235314c9652378b621f8e.m4a?auth_key=1798874522-zun57xSB-0-b0017ae636030506ee44d8aeffaf00d0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1116/83/c1/83c13569e37235314c9652378b621f8e.m4a?auth_key=1798919246-ygcnS1Rs-0-38c2584178603de9acb0cef1a5eddc3a" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:36</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6r40d</link>
     </item>
@@ -351,7 +360,7 @@
       <description>20261115期：探访100个别人家的孩子——西南政法大学徐若琳：在波动区间把每一步踩实</description>
       <guid isPermaLink="false">ttfm-3aMvs1x0BJ</guid>
       <pubDate>Sun, 15 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1115/11/7e/117e4e656cf96825ad499cb32fab4015.m4a?auth_key=1798874522-SV7XcIFM-0-bb04d0ee8e846e2e164c3f2070e567dd" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1115/11/7e/117e4e656cf96825ad499cb32fab4015.m4a?auth_key=1798919246-Y0IT6HyU-0-997c3ceb56bd63822f71105455075506" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/3aMvs1x0BJ</link>
     </item>
@@ -360,7 +369,7 @@
       <description>20261114期：教育面对面</description>
       <guid isPermaLink="false">ttfm-VJLvsp1R0o</guid>
       <pubDate>Sat, 14 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1114/32/7a/327a0ee3df11c099078625d3eb06f1ab.m4a?auth_key=1798874522-FYB8c2fY-0-d74ab20e5907a8874d890f3e7c9bccef" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1114/32/7a/327a0ee3df11c099078625d3eb06f1ab.m4a?auth_key=1798919246-q0ILJe32-0-127b1dfd57beb085d4bd20dcf68129c0" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:39</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvsp1R0o</link>
     </item>
@@ -369,7 +378,7 @@
       <description>20261113期：《挑大学选专业看就业》首师大新专业首年首招·精编</description>
       <guid isPermaLink="false">ttfm-vdz8sOA3Ka</guid>
       <pubDate>Fri, 13 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1113/ea/4a/ea4a2cbc2adfc387da13f87c32ebcb7f.m4a?auth_key=1798874522-uAU4gmQe-0-20d7e7ac5ea5476a1f42d072e0608cdd" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1113/ea/4a/ea4a2cbc2adfc387da13f87c32ebcb7f.m4a?auth_key=1798919246-SE2cReUB-0-64a4cea84d3aef98ef66af34f4008d5f" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOA3Ka</link>
     </item>
@@ -378,7 +387,7 @@
       <description>20261112期：期中考后“把脉”锚定2027高考新方向（英语、地理）</description>
       <guid isPermaLink="false">ttfm-ea8Rsg7Xmd</guid>
       <pubDate>Thu, 12 Nov 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1112/ea/27/ea27ab7385ee4f2f3b5355a8c79538d0.m4a?auth_key=1798874522-hZ8mBDGR-0-08f7a957ef219fe4c44362f2bda19278" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1112/ea/27/ea27ab7385ee4f2f3b5355a8c79538d0.m4a?auth_key=1798919246-uXMWAlbO-0-4b8209eca10f41d34b4ddca3edf6d291" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8Rsg7Xmd</link>
     </item>
@@ -387,7 +396,7 @@
       <description>20261111期：教育面对面</description>
       <guid isPermaLink="false">ttfm-Rd1ZsPD30o</guid>
       <pubDate>Wed, 11 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1111/5b/21/5b211af55029a868603b2423659f25fb.m4a?auth_key=1798874522-dBLm096X-0-a42f5e04c7bb75f5f72e4e31d162265b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1111/5b/21/5b211af55029a868603b2423659f25fb.m4a?auth_key=1798919246-3QwICzfv-0-5b703d04e9b8e546ccecc84bce459b1d" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsPD30o</link>
     </item>
@@ -396,7 +405,7 @@
       <description>20261110期：探访100个别人家的孩子——西南政法大学徐若琳：在波动区间里把每一步踩实</description>
       <guid isPermaLink="false">ttfm-VJLvspK41o</guid>
       <pubDate>Tue, 10 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1110/eb/61/eb618ba311e044e369fd06a5665a5c31.m4a?auth_key=1798874522-0iRmKWR5-0-ce8e1d5a680b0003f4ec8756dd345045" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1110/eb/61/eb618ba311e044e369fd06a5665a5c31.m4a?auth_key=1798919246-XpaCS4si-0-da2cff8dafeb6e10a261d15852fc09f4" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspK41o</link>
     </item>
@@ -405,7 +414,7 @@
       <description>20261109期：教育面对面</description>
       <guid isPermaLink="false">ttfm-polrsLW9xJ</guid>
       <pubDate>Mon, 09 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1109/49/32/4932200b7fabf7ac29a97b988afd1547.m4a?auth_key=1798874522-HAQNPAlE-0-f5d798a883038304137a2afa24dcf017" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1109/49/32/4932200b7fabf7ac29a97b988afd1547.m4a?auth_key=1798919246-loOhwSJo-0-fb2ee3a4482b602d0645a19b848e9b29" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLW9xJ</link>
     </item>
@@ -414,7 +423,7 @@
       <description>20261108期：把“做中学”写进课表——拔尖创新人才怎么在真实问题中成长（精编版）</description>
       <guid isPermaLink="false">ttfm-zJeWsWk3Do</guid>
       <pubDate>Sun, 08 Nov 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1108/5a/d3/5ad3c9fcf88521b8321ac3d374bc221f.m4a?auth_key=1798874522-wUawzsD4-0-4e314595f30d926af2550368f9245525" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1108/5a/d3/5ad3c9fcf88521b8321ac3d374bc221f.m4a?auth_key=1798919246-GRZuXbzX-0-ae3756ff32a67b96e3395002a5c1fef2" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsWk3Do</link>
     </item>
@@ -423,7 +432,7 @@
       <description>20261107期：教育面对面</description>
       <guid isPermaLink="false">ttfm-eaVrsAkv1a</guid>
       <pubDate>Sat, 07 Nov 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1107/2b/82/2b828602d743944bc818770e98ab77b6.m4a?auth_key=1798874522-v6N08xUq-0-bda8ed9f90a836aad190fbe764ebf499" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1107/2b/82/2b828602d743944bc818770e98ab77b6.m4a?auth_key=1798919246-O9gbhbxg-0-a66b685762488c3d4d860cf66bb7515a" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eaVrsAkv1a</link>
     </item>
@@ -432,7 +441,7 @@
       <description>20261106期：挑大学·选专业·看就业|首师大新增专业全解读</description>
       <guid isPermaLink="false">ttfm-2d9esKv3md</guid>
       <pubDate>Fri, 06 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1106/8b/6b/8b6bdef5b4bca1311e44cf14e9e0acd9.m4a?auth_key=1798874522-GYZHoFnB-0-4fd916bee45b72f953e4ba457098cbab" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1106/8b/6b/8b6bdef5b4bca1311e44cf14e9e0acd9.m4a?auth_key=1798919246-zS8Rq9l5-0-16d220831fc5093e5649e1c384fe0fd3" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:42</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/2d9esKv3md</link>
     </item>
@@ -441,7 +450,7 @@
       <description>20261105期：教育面对面</description>
       <guid isPermaLink="false">ttfm-ZJ3esKRVro</guid>
       <pubDate>Thu, 05 Nov 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1105/73/75/73757f6c8cd675d8c280a1b9e6301003.m4a?auth_key=1798874522-tMZS2hor-0-9e03d17dfc9b19ac61fcf9cd534fdc8f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1105/73/75/73757f6c8cd675d8c280a1b9e6301003.m4a?auth_key=1798919246-w5oKY0yq-0-53cf361236d1b0d61652bdecf3d8815a" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:59</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKRVro</link>
     </item>
@@ -450,7 +459,7 @@
       <description>20261104期：把“做中学”写进课表——拔尖创新人才怎么在真实问题中成长</description>
       <guid isPermaLink="false">ttfm-Vob5sYNZGd</guid>
       <pubDate>Wed, 04 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1104/8e/4a/8e4af18ff83b31881f69b245668f9628.m4a?auth_key=1798874522-3kSgbmaS-0-0ed6e00e47618dd75c5acb4d394af43d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1104/8e/4a/8e4af18ff83b31881f69b245668f9628.m4a?auth_key=1798919246-RlFFpY7f-0-c6967b1d5fd0cbf6f91044595a8b6ed2" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Vob5sYNZGd</link>
     </item>
@@ -459,7 +468,7 @@
       <description>20261103期：教育面对面</description>
       <guid isPermaLink="false">ttfm-gay7s9nNrd</guid>
       <pubDate>Tue, 03 Nov 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1103/de/5e/de5e1e685c5266ae62e298afecca4891.m4a?auth_key=1798874522-ZNg58KQd-0-c404cb1cc35dbb711141dde5d2e2d57d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1103/de/5e/de5e1e685c5266ae62e298afecca4891.m4a?auth_key=1798919246-femiELhh-0-16191fed510990207a97aadabb40870c" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9nNrd</link>
     </item>
@@ -468,7 +477,7 @@
       <description>20261102期：孩子如何学 AI？北京人工智能教育布局全解读</description>
       <guid isPermaLink="false">ttfm-MaXAs7O4QJ</guid>
       <pubDate>Mon, 02 Nov 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1102/b8/b4/b8b49130fe2c1146d18d8524eefdca99.m4a?auth_key=1798874522-O2fxL0Dt-0-20d7365af18dfebac91d8315ec7124be" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1102/b8/b4/b8b49130fe2c1146d18d8524eefdca99.m4a?auth_key=1798919246-UKR838Ku-0-68c0144b2aa8013741149a21db6bbf4a" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MaXAs7O4QJ</link>
     </item>
@@ -477,7 +486,7 @@
       <description>20261101期：教育面对面</description>
       <guid isPermaLink="false">ttfm-9onZsWLjlo</guid>
       <pubDate>Sun, 01 Nov 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1101/47/53/4753ecfde6d09fc36a3e5572384b898d.m4a?auth_key=1798874522-4IUW31IB-0-4d04a72647803368d6f5c63ada6f27de" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1101/47/53/4753ecfde6d09fc36a3e5572384b898d.m4a?auth_key=1798919246-K6CAJAJK-0-ce812c5376fa78738a92b3872d6e68f9" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/9onZsWLjlo</link>
     </item>
@@ -486,7 +495,7 @@
       <description>20261031期：教育面对面</description>
       <guid isPermaLink="false">ttfm-eoxBsO25rJ</guid>
       <pubDate>Sat, 31 Oct 2026 19:27:40 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1031/7c/fc/7cfc824bdc7e5e23a0d00d345860b013.m4a?auth_key=1798874522-CQXrkwJJ-0-6d2cd91285138311fb6e48f457f18cd4" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1031/7c/fc/7cfc824bdc7e5e23a0d00d345860b013.m4a?auth_key=1798919246-EkLZMYvn-0-7326b3a111a092a5316613595da64f77" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:59</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eoxBsO25rJ</link>
     </item>
@@ -495,7 +504,7 @@
       <description>20261030期：从“相加”到“相融” 学校美育浸润行动如何落地跨学科学习</description>
       <guid isPermaLink="false">ttfm-QJgAsY0Lpo</guid>
       <pubDate>Fri, 30 Oct 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1030/75/4a/754a2f8bae7c096cd37f78f87db27b05.m4a?auth_key=1798874522-EReBY3Q1-0-328745f8bbce37ff2f672b0965c5f82f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1030/75/4a/754a2f8bae7c096cd37f78f87db27b05.m4a?auth_key=1798919246-lp87XS4f-0-d73bd4531275075afd629da7b50a3f3d" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsY0Lpo</link>
     </item>
@@ -504,7 +513,7 @@
       <description>20261029期：挑大学 选专业 看就业｜北京工商大学：新兴专业与王牌专业一站式解读</description>
       <guid isPermaLink="false">ttfm-ydkvsP9LlJ</guid>
       <pubDate>Thu, 29 Oct 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1029/fa/84/fa8451bc7bf86224834f2f610a1ffa70.m4a?auth_key=1798874522-UtzrfIjC-0-f190cf5622fd75a9a75b2c1aab34503b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1029/fa/84/fa8451bc7bf86224834f2f610a1ffa70.m4a?auth_key=1798919246-Vgbe7ylT-0-df68762de32e5fef132787ae63a235d4" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsP9LlJ</link>
     </item>
@@ -513,7 +522,7 @@
       <description>20261028期：职面未来｜秋招笔面试高峰期，应届生如何走好求职关键一步？</description>
       <guid isPermaLink="false">ttfm-polrsLDYWJ</guid>
       <pubDate>Wed, 28 Oct 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1028/aa/95/aa95e69aec02069298475d9c1b4b5794.m4a?auth_key=1798874522-C6IXt5B6-0-7d33cc14f20e6be74f89f56fd093b1bb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1028/aa/95/aa95e69aec02069298475d9c1b4b5794.m4a?auth_key=1798919246-dJCcyfCB-0-21c2340dc7acd6890cace3152a91ef60" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:01</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLDYWJ</link>
     </item>
@@ -522,7 +531,7 @@
       <description>20261027期：AI赋能好老师｜教师人工智能素养全覆盖培训启动， 一线课堂发生了什么变化？</description>
       <guid isPermaLink="false">ttfm-Lo7Psp9mNa</guid>
       <pubDate>Tue, 27 Oct 2026 19:27:39 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1027/7f/68/7f68240c6d6922fbf8eb9b4b52678882.m4a?auth_key=1798874522-2xFwQRgV-0-9974cafcfc2e70fa0e10514cd9b74b52" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1027/7f/68/7f68240c6d6922fbf8eb9b4b52678882.m4a?auth_key=1798919246-1knsfVTa-0-9b511978b02cb889f37fdf51bdfc9a0c" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Lo7Psp9mNa</link>
     </item>
@@ -531,7 +540,7 @@
       <description>20261026期：教育面对面</description>
       <guid isPermaLink="false">ttfm-Rd1ZsPRW5o</guid>
       <pubDate>Mon, 26 Oct 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1026/73/7e/737ef15313f51154702f3cbc3d6f507b.m4a?auth_key=1798874522-zUX7FTMU-0-4f9577c2254da0fe4551ad5906ffdbd7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1026/73/7e/737ef15313f51154702f3cbc3d6f507b.m4a?auth_key=1798919246-4G6uWxUM-0-3c1807d326a10e1bd9bfa408de14c2ea" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:42</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsPRW5o</link>
     </item>
@@ -540,7 +549,7 @@
       <description>20261025期：红色先驱光耀京华 走近不怕牺牲的潜伏者刘光典</description>
       <guid isPermaLink="false">ttfm-Oo5psrRm0d</guid>
       <pubDate>Sun, 25 Oct 2026 19:27:40 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1025/86/7f/867f0b575b2cc93e5b17434c376b29d7.m4a?auth_key=1798874522-nmyvn8ZY-0-0f6f793916cf86cc335587413afedbd3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1025/86/7f/867f0b575b2cc93e5b17434c376b29d7.m4a?auth_key=1798919246-DNIVlzMY-0-24e872f5d03b411aeeceecf3853a8fda" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrRm0d</link>
     </item>
@@ -549,7 +558,7 @@
       <description>20261024期：挑大学 选专业 看就业｜人工智能教育——北师大师生解读专业前景和高三备考学法</description>
       <guid isPermaLink="false">ttfm-MJmvseZqPd</guid>
       <pubDate>Sat, 24 Oct 2026 19:27:41 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1024/f1/72/f172321fe75cef565309d8a545513566.m4a?auth_key=1798874522-ev02bgym-0-d7846806e86bc34d72d5fdec0ed3cf60" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1024/f1/72/f172321fe75cef565309d8a545513566.m4a?auth_key=1798919246-IL3bGtZQ-0-ce28b4d977383aa1429c1cab6321e419" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvseZqPd</link>
     </item>
@@ -558,7 +567,7 @@
       <description>20261023期：教育面对面</description>
       <guid isPermaLink="false">ttfm-xo4GsK8bqd</guid>
       <pubDate>Fri, 23 Oct 2026 19:27:40 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1023/7d/da/7dda6d884b700a68fa9cbbef09862979.m4a?auth_key=1798874522-MFVPT6QC-0-96546cf5f7201983fd73a52cd3b787c2" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1023/7d/da/7dda6d884b700a68fa9cbbef09862979.m4a?auth_key=1798919246-qnlA0oUv-0-843fd57429abfe12c7be4632579119a6" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:01</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsK8bqd</link>
     </item>
@@ -567,7 +576,7 @@
       <description>20261022期：教育面对面</description>
       <guid isPermaLink="false">ttfm-kdjgsjBj4o</guid>
       <pubDate>Thu, 22 Oct 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1022/76/a4/76a4faa45ed88f20f9bc757a09357984.m4a?auth_key=1798874522-LEZOtQ1I-0-8b33dbc81b865f215bee67f0757226ec" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1022/76/a4/76a4faa45ed88f20f9bc757a09357984.m4a?auth_key=1798919246-DApVmuLY-0-a0e12f2b921379ea63f486e26fe9d62d" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjBj4o</link>
     </item>
@@ -576,7 +585,7 @@
       <description>20261021期：挑大学 选专业 看就业｜人工智能教育——北师大师生解读专业前景和高三备考学法</description>
       <guid isPermaLink="false">ttfm-MaXAs70NmJ</guid>
       <pubDate>Wed, 21 Oct 2026 19:27:45 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1021/6e/86/6e866874ff2848bbb4e2e0251d95ad05.m4a?auth_key=1798874522-v63Ts7SO-0-a81c72820d754e2ef58ecf6f68a7b3b9" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1021/6e/86/6e866874ff2848bbb4e2e0251d95ad05.m4a?auth_key=1798919246-DDtTBOrl-0-9e114979f52563f34291fc89074690a9" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MaXAs70NmJ</link>
     </item>
@@ -585,7 +594,7 @@
       <description>20261020期：如何让高中英语成为优势学科？</description>
       <guid isPermaLink="false">ttfm-PorqsvQl1d</guid>
       <pubDate>Tue, 20 Oct 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1020/41/e3/41e3ef40713a99a8d2de3916cd5ded0c.m4a?auth_key=1798874522-Ub9KkSzP-0-30f6fa65a5a6a5fda136d40951bda5e7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1020/41/e3/41e3ef40713a99a8d2de3916cd5ded0c.m4a?auth_key=1798919246-TOk1Hael-0-23db471258b82b288d9fbfcb8a6f3921" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PorqsvQl1d</link>
     </item>
@@ -594,7 +603,7 @@
       <description>20261019期：红色先驱光耀京华 走近英勇斗争的热血先锋马骏</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6xyXd</guid>
       <pubDate>Mon, 19 Oct 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1019/5c/26/5c2670fb06dbc793ffb27c5c4d098073.m4a?auth_key=1798874522-j2vHOLjW-0-934b1b9e4450ba47392a071e15468736" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1019/5c/26/5c2670fb06dbc793ffb27c5c4d098073.m4a?auth_key=1798919246-8t9BOa2L-0-1ddafa59c5e67363f876854d16635750" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:01</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6xyXd</link>
     </item>
@@ -603,7 +612,7 @@
       <description>20261018期：教育面对面</description>
       <guid isPermaLink="false">ttfm-ZdRjs8ykmd</guid>
       <pubDate>Sun, 18 Oct 2026 19:27:39 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1018/9f/16/9f16457e79ff5e11b465c95c19f778b1.m4a?auth_key=1798874522-5kHbDcLH-0-4a0db692b4fa469e6a9afcf824af5790" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1018/9f/16/9f16457e79ff5e11b465c95c19f778b1.m4a?auth_key=1798919246-550EvaVj-0-8f2af8471e1d424ee98a2b8b7ba60353" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs8ykmd</link>
     </item>
@@ -612,7 +621,7 @@
       <description>20261017期：量子信息科学×全球治理创新人才班——人大师生带你“看懂专业、学对方法”(精编版)</description>
       <guid isPermaLink="false">ttfm-VJLvspwkNo</guid>
       <pubDate>Sat, 17 Oct 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1017/bb/64/bb6472e75381ffa27c63adcbe0015528.m4a?auth_key=1798874522-rWhNcWGI-0-61e0fb47f460732526e6133ebdddbb7b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1017/bb/64/bb6472e75381ffa27c63adcbe0015528.m4a?auth_key=1798919246-jG67auiY-0-f6561e9f699bd8e84a4b786bd1d4504c" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspwkNo</link>
     </item>
@@ -621,7 +630,7 @@
       <description>20261016期：赢在规划 | 高三一轮复习到底应该如何做才能让效果最大化？</description>
       <guid isPermaLink="false">ttfm-vdz8sOeBLa</guid>
       <pubDate>Fri, 16 Oct 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1016/10/c7/10c73cd354992b953bed569a819c1806.m4a?auth_key=1798874522-6XtjhDvr-0-e95e0dc7fa1089b5fb470cf4876305c8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1016/10/c7/10c73cd354992b953bed569a819c1806.m4a?auth_key=1798919246-IiKxSmcb-0-8303c223fc25e4b4915f1f26d7eb73f8" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:43</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOeBLa</link>
     </item>
@@ -630,7 +639,7 @@
       <description>20261015期：教育面对面</description>
       <guid isPermaLink="false">ttfm-ZJ3esKbewo</guid>
       <pubDate>Thu, 15 Oct 2026 19:27:39 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1015/91/d6/91d6cb8dd53c5d8539ff9a37e3407169.m4a?auth_key=1798874522-NETXa2QU-0-92b220121c4cdd6b4d8bbcfb2bb79fe0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1015/91/d6/91d6cb8dd53c5d8539ff9a37e3407169.m4a?auth_key=1798919246-wcHagfMu-0-919eb2fbbc8edc8ca41d2756467a5afd" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKbewo</link>
     </item>
@@ -639,7 +648,7 @@
       <description>20261014期：2027年全国研招报名正式启动｜ 北京考区报考政策解读与冲刺备考指南</description>
       <guid isPermaLink="false">ttfm-ndKes1ZKva</guid>
       <pubDate>Wed, 14 Oct 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1014/ec/70/ec708e425ec82d6cdb65e0900dfbbf90.m4a?auth_key=1798874522-dshvuXc6-0-bf05b21e7b9f22d04738f4db95912005" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1014/ec/70/ec708e425ec82d6cdb65e0900dfbbf90.m4a?auth_key=1798919246-pgSw335e-0-9b02c91d61504946c32011c783942509" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:01</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1ZKva</link>
     </item>
@@ -648,7 +657,7 @@
       <description>20261013期：量子信息科学×全球治理创新人才班——人大师生带你“看懂专业、学对方法”</description>
       <guid isPermaLink="false">ttfm-gay7s9b5bd</guid>
       <pubDate>Tue, 13 Oct 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1013/cb/a0/cba0d28351e407ec289aad2eea77fdab.m4a?auth_key=1798874522-CcNovhob-0-f77d444226ed1cdd706338f03e32809a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1013/cb/a0/cba0d28351e407ec289aad2eea77fdab.m4a?auth_key=1798919246-nB3igXFr-0-95f13b9ca489674b8da0ef53422a7f99" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:44</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9b5bd</link>
     </item>
@@ -657,7 +666,7 @@
       <description>20261012期：探访100个别人家的孩子——北大元培方子辰：在无边界探索中校准成长坐标</description>
       <guid isPermaLink="false">ttfm-qaN0swnY9d</guid>
       <pubDate>Mon, 12 Oct 2026 19:27:40 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1012/cc/59/cc59c4b46ab5179dfbb80ce4059baab4.m4a?auth_key=1798874522-oIoPsn4X-0-dcac9185bff1fe951050c456e70eb265" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1012/cc/59/cc59c4b46ab5179dfbb80ce4059baab4.m4a?auth_key=1798919246-7Ks1hZ9d-0-b6688266fc250b2a70b96d2ce9fa8aea" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:01</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/qaN0swnY9d</link>
     </item>
@@ -666,7 +675,7 @@
       <description>20261011期：教育面对面</description>
       <guid isPermaLink="false">ttfm-kdjgsjwMEo</guid>
       <pubDate>Sun, 11 Oct 2026 19:27:41 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1011/6a/f5/6af5f74619fd33f71a274e2c5693d251.m4a?auth_key=1798874522-XQXZ92su-0-32f50f530da5af9a21d1237d4f9a98c9" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1011/6a/f5/6af5f74619fd33f71a274e2c5693d251.m4a?auth_key=1798919246-4CY7GMvy-0-5112e795e3f82b060fa7ed767b67589f" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:44</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjwMEo</link>
     </item>
@@ -675,7 +684,7 @@
       <description>20261010期：教育面对面</description>
       <guid isPermaLink="false">ttfm-vJ0PsMY7eJ</guid>
       <pubDate>Sat, 10 Oct 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1010/f3/6f/f36ff681e546811bce3c779ef7b5047c.m4a?auth_key=1798874522-BvyQW2Fl-0-5620d84f6870b7770ec59d08594553eb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1010/f3/6f/f36ff681e546811bce3c779ef7b5047c.m4a?auth_key=1798919246-8hJmrZCV-0-8754ca37bb63689b8195291cdebf16f5" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vJ0PsMY7eJ</link>
     </item>
@@ -684,7 +693,7 @@
       <description>20261009期：《从“写家史”到 “懂中国”：燕园杯里的青少年历史素养课》</description>
       <guid isPermaLink="false">ttfm-5aOXs155NJ</guid>
       <pubDate>Fri, 09 Oct 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1009/97/f2/97f2949ad733425b6013cdb5d222d0ab.m4a?auth_key=1798874522-0dMxTiaE-0-89ebc66ed2b3f9e36dabde88cd6bdecc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1009/97/f2/97f2949ad733425b6013cdb5d222d0ab.m4a?auth_key=1798919246-1uPzkqi2-0-779ac81f380247bede0d52bc88cd030c" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:03</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs155NJ</link>
     </item>
@@ -693,7 +702,7 @@
       <description>20261008期：教育面对面</description>
       <guid isPermaLink="false">ttfm-PorqsvKYpd</guid>
       <pubDate>Thu, 08 Oct 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1008/ba/b7/bab7e3406e2bbdd7cada83b74bc15d20.m4a?auth_key=1798874522-3kQhOm8p-0-1d3d5e8305f81388bcb223cd9a7984af" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1008/ba/b7/bab7e3406e2bbdd7cada83b74bc15d20.m4a?auth_key=1798919246-UIlxSH2M-0-db154e98ee0ba91a3cc87d2f3a1e68f0" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:43</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PorqsvKYpd</link>
     </item>
@@ -702,7 +711,7 @@
       <description>20261007期：教育面对面</description>
       <guid isPermaLink="false">ttfm-eaVrsA09ka</guid>
       <pubDate>Wed, 07 Oct 2026 19:26:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1007/c5/b3/c5b3e60f5a35b17b1518373ce28cc8f1.m4a?auth_key=1798874522-4czuxu8W-0-6781d45ce81f9990b416029b589c6200" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1007/c5/b3/c5b3e60f5a35b17b1518373ce28cc8f1.m4a?auth_key=1798919246-nn01WgwD-0-0cc88e7cfeed69f4f78425373d0df64f" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:03</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eaVrsA09ka</link>
     </item>
@@ -711,7 +720,7 @@
       <description>20261006期：教育面对面</description>
       <guid isPermaLink="false">ttfm-OdPXszg39d</guid>
       <pubDate>Tue, 06 Oct 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1006/18/d9/18d96878f58426d8bb5d0e260a9a00e6.m4a?auth_key=1798874522-6Rfi0wXI-0-1b061aaa993f3cc7748074b4c290b18c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1006/18/d9/18d96878f58426d8bb5d0e260a9a00e6.m4a?auth_key=1798919246-Wobi15CY-0-263515819381d9c1b4738e1771452a22" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:45</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/OdPXszg39d</link>
     </item>
@@ -720,7 +729,7 @@
       <description>20261005期：礼赞祖国育新人 首善育人敬师恩·走近北京建筑大学附属实验中学彭曼</description>
       <guid isPermaLink="false">ttfm-gay7s9b6Pd</guid>
       <pubDate>Mon, 05 Oct 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1005/df/aa/dfaaeb3560c6b3f692dc140061c70617.m4a?auth_key=1798874522-oOMRdaWG-0-2bed146cd653f2c85367ceccd66410ee" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1005/df/aa/dfaaeb3560c6b3f692dc140061c70617.m4a?auth_key=1798919246-T7LJrmUe-0-99711caf82aec324ec7e1cc8debb0f85" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:44</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9b6Pd</link>
     </item>
@@ -729,7 +738,7 @@
       <description>20261004期：教育面对面</description>
       <guid isPermaLink="false">ttfm-vJ0PsMMN1J</guid>
       <pubDate>Sun, 04 Oct 2026 19:27:40 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1004/d8/20/d8200070e45df9f8c33501ab12e8bf46.m4a?auth_key=1798874522-9KVsZIIa-0-89b3b72d076bc3f7b1c001614bc600da" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1004/d8/20/d8200070e45df9f8c33501ab12e8bf46.m4a?auth_key=1798919246-4xKOvtOO-0-dfbe4d4d38dcaee21f40b303da336cad" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vJ0PsMMN1J</link>
     </item>
@@ -738,7 +747,7 @@
       <description>20261003期：教育面对面</description>
       <guid isPermaLink="false">ttfm-goqZsGGK2a</guid>
       <pubDate>Sat, 03 Oct 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1003/f9/11/f9118c4f9508e077b5dc073f60724223.m4a?auth_key=1798874522-t9Noxffn-0-339f76117ff3e5aaa16bc105ed7f26cb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1003/f9/11/f9118c4f9508e077b5dc073f60724223.m4a?auth_key=1798919246-vaMgfdRK-0-062e3e076fd49536b246f1bd92847ea5" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsGGK2a</link>
     </item>
@@ -747,7 +756,7 @@
       <description>20261002期：教育面对面</description>
       <guid isPermaLink="false">ttfm-pdpvsGGD0a</guid>
       <pubDate>Fri, 02 Oct 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1002/93/db/93db714c1e4b926f3c3f6ceb352fb1db.m4a?auth_key=1798874522-vJFqtTD0-0-bdcc611da774f0192db3f26b5d885bf6" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1002/93/db/93db714c1e4b926f3c3f6ceb352fb1db.m4a?auth_key=1798919246-wOFesZur-0-714f4ff350366cbfb3500088662cf5fb" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:44</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/pdpvsGGD0a</link>
     </item>
@@ -756,7 +765,7 @@
       <description>20261001期：教育面对面</description>
       <guid isPermaLink="false">ttfm-QJgAsYY6Go</guid>
       <pubDate>Thu, 01 Oct 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1001/55/a3/55a346d6584fe1dd80f379ae7f8033a3.m4a?auth_key=1798874522-jzvc7rH8-0-32166e13941be5b9eef97ffc07d68ffc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1001/55/a3/55a346d6584fe1dd80f379ae7f8033a3.m4a?auth_key=1798919246-0fLB8KiP-0-5de3b2344950da27cff28721affd4036" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:44</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsYY6Go</link>
     </item>
@@ -765,7 +774,7 @@
       <description>20260930期：尊师重教首善育人·北师大二附中姚文：跨越太行山路，做少年成长的“搭台人”</description>
       <guid isPermaLink="false">ttfm-ydkvsPPZ9J</guid>
       <pubDate>Wed, 30 Sep 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0930/9e/ab/9eab66da37a5693ddb8afff2673244ca.m4a?auth_key=1798874522-KM2jErvw-0-46556debfa0afbc6ca160b4a13a00fcc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0930/9e/ab/9eab66da37a5693ddb8afff2673244ca.m4a?auth_key=1798919246-CSDaoxhR-0-3dfe252bf3010db03141e199000f7942" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:45</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPPZ9J</link>
     </item>
@@ -774,7 +783,7 @@
       <description>20260929期：教育面对面</description>
       <guid isPermaLink="false">ttfm-polrsLL6NJ</guid>
       <pubDate>Tue, 29 Sep 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0929/00/80/008018238c20aa8c27ca37b9b581f6df.m4a?auth_key=1798874522-fpGyR50r-0-2acb7886f38c7e4c9dc4dd07dfef0928" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0929/00/80/008018238c20aa8c27ca37b9b581f6df.m4a?auth_key=1798919246-snexO3NL-0-f27e01d7c1e5331e8c2d1d0fd36c575c" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:44</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLL6NJ</link>
     </item>
@@ -783,7 +792,7 @@
       <description>20260928期：尊师重教首善育人·走近特级校长支梅</description>
       <guid isPermaLink="false">ttfm-ea8RsggwPd</guid>
       <pubDate>Mon, 28 Sep 2026 19:27:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0928/05/23/052373489f8dc2c688a426b34def79d8.m4a?auth_key=1798874522-6UgOogdx-0-d71d43de8dae1c22c60be26ec10156b9" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0928/05/23/052373489f8dc2c688a426b34def79d8.m4a?auth_key=1798919246-hGx85SED-0-69740dd9eeccdb595e1351693f5730c3" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:44</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsggwPd</link>
     </item>
@@ -792,7 +801,7 @@
       <description>20260927期：京师奖精编报道——走近 “最美教师” 张福锁院士</description>
       <guid isPermaLink="false">ttfm-6JW8s22DXd</guid>
       <pubDate>Sun, 27 Sep 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0927/2d/9f/2d9f1176f224444a658de2eaa49eee9f.m4a?auth_key=1798874522-jYPAGSr4-0-631f9c4562088137b286d4c4d3db0b0c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0927/2d/9f/2d9f1176f224444a658de2eaa49eee9f.m4a?auth_key=1798919246-qQ3vfagP-0-58a07cc5512169b8fb6901eb512892bf" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:45</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s22DXd</link>
     </item>
@@ -801,7 +810,7 @@
       <description>20260926期：【教育面对面特别报道】京师奖教师王建祥：做学生身后“隐藏的力量”</description>
       <guid isPermaLink="false">ttfm-gay7s99Vyd</guid>
       <pubDate>Sat, 26 Sep 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0926/b0/fb/b0fb399584971f503926d5bb9521dd76.m4a?auth_key=1798874522-6J10Spdo-0-95f97c58f2ac782b8ceb3539e80d164c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0926/b0/fb/b0fb399584971f503926d5bb9521dd76.m4a?auth_key=1798919246-RLNoLFDH-0-3b1cca7380cb91c03ae555dde2abedfb" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s99Vyd</link>
     </item>
@@ -810,7 +819,7 @@
       <description>20260925期：京师奖精编报道——王彦伟</description>
       <guid isPermaLink="false">ttfm-xJvKsbbe8d</guid>
       <pubDate>Fri, 25 Sep 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0925/50/e3/50e3d9db2d777e2e7e232fef633ccb9e.m4a?auth_key=1798874522-HPCXRBi7-0-cb60bc240c8c65b80ad063424fc35c6b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0925/50/e3/50e3d9db2d777e2e7e232fef633ccb9e.m4a?auth_key=1798919246-6YUPP8b4-0-491e2eba6b55eab26bdbdc8d0084525f" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:43</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xJvKsbbe8d</link>
     </item>
@@ -819,7 +828,7 @@
       <description>20260924期：【教育面对面特别报道】北京建筑大学孟璠磊：扎根红墙沃土 共育时代新人</description>
       <guid isPermaLink="false">ttfm-xo4GsKKz2d</guid>
       <pubDate>Thu, 24 Sep 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0924/ed/d9/edd9475e38b43c9e56ee4a2bbdb1fc8e.m4a?auth_key=1798874522-c0KiHupR-0-414e8b52280ea18cafed8f9f26659cca" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0924/ed/d9/edd9475e38b43c9e56ee4a2bbdb1fc8e.m4a?auth_key=1798919246-y1Sy4lq8-0-aebb1c27d428ed6d40d23e3e89d47303" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsKKz2d</link>
     </item>
@@ -828,7 +837,7 @@
       <description>20260923期：【教育面对面特别报道】京师奖教师王建祥：做学生身后“隐藏的力量”</description>
       <guid isPermaLink="false">ttfm-kdjgsjjlbo</guid>
       <pubDate>Wed, 23 Sep 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0923/4b/cd/4bcd8bdf44d436beafc8d238305a44e0.m4a?auth_key=1798874522-27fwRuS2-0-71da0142dcd8872c2b31b96fedb5be35" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0923/4b/cd/4bcd8bdf44d436beafc8d238305a44e0.m4a?auth_key=1798919246-MNAiWh34-0-30ec136c8d47606192aca4b283f3cf7d" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:46</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjjlbo</link>
     </item>
@@ -837,7 +846,7 @@
       <description>20260922期：AI进课堂，一线教师的“进化”与“坚守”</description>
       <guid isPermaLink="false">ttfm-MaXAs77xEJ</guid>
       <pubDate>Tue, 22 Sep 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0922/54/14/5414ce08e7933acf660a70614a5333be.m4a?auth_key=1798874522-2Vo8LlbC-0-c062789b5ce4f4e52c950921d98fcb36" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0922/54/14/5414ce08e7933acf660a70614a5333be.m4a?auth_key=1798919246-UKqfv5WR-0-260e2b5f9b443af4661a675dcb409238" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:46</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MaXAs77xEJ</link>
     </item>
@@ -846,7 +855,7 @@
       <description>20260921期：红色先驱光耀京华——走近担当使命的领路人邓中夏</description>
       <guid isPermaLink="false">ttfm-ZJ3esKNrvo</guid>
       <pubDate>Mon, 21 Sep 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0921/d2/69/d2691514d99bae44fdee3b2b92ae3fb2.m4a?auth_key=1798874522-w7zhT55v-0-87848e87cd2ce03511856b0fadaa6d6e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0921/d2/69/d2691514d99bae44fdee3b2b92ae3fb2.m4a?auth_key=1798919246-pf9CrpFT-0-b0b71b1c3b4ea2ca0c9f83419bdc64bb" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:47</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKNrvo</link>
     </item>
@@ -855,7 +864,7 @@
       <description>20260920期：周末精编</description>
       <guid isPermaLink="false">ttfm-raEvsAj73J</guid>
       <pubDate>Sun, 20 Sep 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0920/51/29/5129a3fbfd111e75b8d1ceb26ebb6d16.m4a?auth_key=1798874522-CcIopdZP-0-7360aa97f86b2b7197f9fe3c7106317e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0920/51/29/5129a3fbfd111e75b8d1ceb26ebb6d16.m4a?auth_key=1798919246-J7qO0P1t-0-a4d53e246a10796d26f704a649ea8d60" type="audio/mp4" length="0"/>
       <itunes:duration>01:30:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/raEvsAj73J</link>
     </item>
@@ -864,7 +873,7 @@
       <description>20260919期：【教育面对面特别报道】特级校长蔡瑞山: 让每一所学校都找到向上的力量</description>
       <guid isPermaLink="false">ttfm-Rd1ZsPEk2o</guid>
       <pubDate>Sat, 19 Sep 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0919/cf/05/cf05e522d4614ff437a9d21c8e08a0c7.m4a?auth_key=1798874522-9pxDreOF-0-88da61d5ce42e8bfd08c1fcd6209038a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0919/cf/05/cf05e522d4614ff437a9d21c8e08a0c7.m4a?auth_key=1798919246-9gZxaoC1-0-e2d905579a5eead3ba2133664c4b7f7d" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:48</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsPEk2o</link>
     </item>
@@ -873,7 +882,7 @@
       <description>20260918期：服贸会正式发布“京娃”系列智能体——0—6岁家庭的实用指南</description>
       <guid isPermaLink="false">ttfm-ZdRjs89G0d</guid>
       <pubDate>Fri, 18 Sep 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0918/08/39/083946b08dfb984c487b0df480968f52.m4a?auth_key=1798874522-8XQcIwrA-0-680cc49fa25780d1e561d6683789521f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0918/08/39/083946b08dfb984c487b0df480968f52.m4a?auth_key=1798919246-oFSgr4ZU-0-5904f714d287363cff6d799656dd8772" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs89G0d</link>
     </item>
@@ -882,7 +891,7 @@
       <description>20260917期：走近 “最美教师” 张福锁院士</description>
       <guid isPermaLink="false">ttfm-vdz8sOmVea</guid>
       <pubDate>Thu, 17 Sep 2026 19:27:43 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0917/63/b0/63b02df2b669a11dfcb4b3bc82309e92.m4a?auth_key=1798874522-wk8u3lMS-0-34cbad0addfd9d9c4aabe819b5026480" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0917/63/b0/63b02df2b669a11dfcb4b3bc82309e92.m4a?auth_key=1798919246-2alw6hyj-0-2e6438842d3b69e2c44d61767e209357" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:48</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOmVea</link>
     </item>
@@ -891,7 +900,7 @@
       <description>20260916期：AI进课堂，边界在哪里？《北京市教育领域人工智能应用指南2026》发布</description>
       <guid isPermaLink="false">ttfm-YdY3sx3B2a</guid>
       <pubDate>Wed, 16 Sep 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0916/95/34/9534944bad92019a273efb43a21a1566.m4a?auth_key=1798874522-tLHgLXJz-0-eab2e77b13978d1460318ae5791baa09" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0916/95/34/9534944bad92019a273efb43a21a1566.m4a?auth_key=1798919246-4UYkmdqk-0-bf60c6feea12bd33150451933acf805a" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:48</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sx3B2a</link>
     </item>
@@ -900,18 +909,9 @@
       <description>20260915期：走近 “京师奖” 获奖教育工作者 王彦伟、张述林</description>
       <guid isPermaLink="false">ttfm-Rd1ZsPE8lo</guid>
       <pubDate>Tue, 15 Sep 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0915/d9/87/d987f075b7d120478336ad59deaa52b6.m4a?auth_key=1798874522-yEWynY47-0-fb315829417975058c8b344c0633e2c8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0915/d9/87/d987f075b7d120478336ad59deaa52b6.m4a?auth_key=1798919246-95xib2vf-0-43d1281ce1aa93c7612539b9e0efb44e" type="audio/mp4" length="0"/>
       <itunes:duration>01:29:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsPE8lo</link>
-    </item>
-    <item>
-      <title>20260914期：【教育面对面教师节特别报道】特级校长蔡瑞山: 让每一所学校都找到向上的力量</title>
-      <description>20260914期：【教育面对面教师节特别报道】特级校长蔡瑞山: 让每一所学校都找到向上的力量</description>
-      <guid isPermaLink="false">ttfm-ydkvsPGBDJ</guid>
-      <pubDate>Mon, 14 Sep 2026 19:27:42 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0914/cb/31/cb31227ee6cad054bff7cf34735f303b.m4a?auth_key=1798874522-062xDQ11-0-657d1599cc665f1f9189c0dff16920bb" type="audio/mp4" length="0"/>
-      <itunes:duration>01:29:49</itunes:duration>
-      <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPGBDJ</link>
     </item>
   </channel>
 </rss>
