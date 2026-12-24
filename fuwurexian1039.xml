@@ -11,14 +11,23 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner><itunes:name>北京交通广播FM103.9</itunes:name></itunes:owner>
-    <lastBuildDate>Thu, 24 Dec 2026 03:47:28 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:31:35 +0800</lastBuildDate>
     <generator>tingtingfm-rss</generator>
+    <item>
+      <title>20261224期：车衣能理赔吗？</title>
+      <description>20261224期：车衣能理赔吗？</description>
+      <guid isPermaLink="false">ttfm-2d9esKwq1d</guid>
+      <pubDate>Thu, 24 Dec 2026 15:12:34 +0800</pubDate>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/audio/radio/2026/1224/5c/96/5c96506bcf4adb00b22cc9e7bd43dc1b.m4a?auth_key=1798961494-uWOaDYBE-0-55a2c606db464fbba1cac49fbb0b7c2f" type="audio/mp4" length="0"/>
+      <itunes:duration>01:00:01</itunes:duration>
+      <link>https://mobile.tingtingfm.com/v3/vod/2/2d9esKwq1d</link>
+    </item>
     <item>
       <title>20261223期：冬季胶套更换能减轻异响吗？</title>
       <description>20261223期：冬季胶套更换能减轻异响吗？</description>
       <guid isPermaLink="false">ttfm-vdz8sOq30a</guid>
       <pubDate>Wed, 23 Dec 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1223/1a/1f/1a1fdf9411317d25b7d3aa656411daec.m4a?auth_key=1798919248-WRrSJ01V-0-9d7fff4cd7a86fc218940eba9951fe73" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1223/1a/1f/1a1fdf9411317d25b7d3aa656411daec.m4a?auth_key=1798961494-BziAxo0j-0-3ddcf5bc8ff35e58c9b6b7fd33698250" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOq30a</link>
     </item>
@@ -27,7 +36,7 @@
       <description>20261222期：摩托车能在12123上上牌照吗？</description>
       <guid isPermaLink="false">ttfm-ea8Rsg6L1d</guid>
       <pubDate>Tue, 22 Dec 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1222/8c/16/8c163e97e04956f6dec4137b8577e4b2.m4a?auth_key=1798919248-bUHqg0sP-0-1f3af59457bec68b44126a91899258e8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1222/8c/16/8c163e97e04956f6dec4137b8577e4b2.m4a?auth_key=1798961494-j3KISJZ6-0-137cd01cdf477bc2e7b288ddded45482" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8Rsg6L1d</link>
     </item>
@@ -36,7 +45,7 @@
       <description>20261221期：混动车的四驱是怎么工作的？</description>
       <guid isPermaLink="false">ttfm-ndKes1nDga</guid>
       <pubDate>Mon, 21 Dec 2026 15:12:35 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1221/61/5e/615efcd5dd649ab03783f9af1399ba4a.m4a?auth_key=1798919248-fbSjMfsh-0-9eaf2d051f3b8a84c55375404a72beca" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1221/61/5e/615efcd5dd649ab03783f9af1399ba4a.m4a?auth_key=1798961494-5sGq42xm-0-70fca7d84a23b181d8f8f9ba87c58d2b" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1nDga</link>
     </item>
@@ -45,7 +54,7 @@
       <description>20261220期：电车的EV轮胎能用多久？</description>
       <guid isPermaLink="false">ttfm-6oDvsB18EJ</guid>
       <pubDate>Sun, 20 Dec 2026 15:13:47 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1220/1a/04/1a04ea93588c5ba3eb9a3df9d4d7ace6.m4a?auth_key=1798919248-3tQqSisz-0-94dc77cda3b62bbdea5c9a1736356734" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1220/1a/04/1a04ea93588c5ba3eb9a3df9d4d7ace6.m4a?auth_key=1798961494-UwDaYSKW-0-863599b049b1cda6e8f8d74dfa35951a" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:03</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6oDvsB18EJ</link>
     </item>
@@ -54,7 +63,7 @@
       <description>20261219期：车衣是越厚越好吗？</description>
       <guid isPermaLink="false">ttfm-MaXAs7LB3J</guid>
       <pubDate>Sat, 19 Dec 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1219/be/54/be5414044576b685c72afc319563e896.m4a?auth_key=1798919248-PqBV3K8z-0-06135bd848dd38b42aa0a98ec948693f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1219/be/54/be5414044576b685c72afc319563e896.m4a?auth_key=1798961494-G5g6DYNF-0-66ebda68b5b6fe4e28c6c0be330ae20b" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MaXAs7LB3J</link>
     </item>
@@ -63,7 +72,7 @@
       <description>20261218期：冬天怎么充电更能保持电量？</description>
       <guid isPermaLink="false">ttfm-QdBWs0ly5o</guid>
       <pubDate>Fri, 18 Dec 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1218/f0/34/f0344eabc2ffee0782ea27174ac38ecb.m4a?auth_key=1798919248-ruPgHGtS-0-1530cb234f95b94f1e2576f83ced7de3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1218/f0/34/f0344eabc2ffee0782ea27174ac38ecb.m4a?auth_key=1798961494-RhMoCXUk-0-e5991a7b8acc35a20cf8dd4efb5c4107" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QdBWs0ly5o</link>
     </item>
@@ -72,7 +81,7 @@
       <description>20261217期：超过十年的车，还能上划痕保险吗？</description>
       <guid isPermaLink="false">ttfm-QJgAsYwKqo</guid>
       <pubDate>Thu, 17 Dec 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1217/11/ee/11ee74b960f283e806417f43838ab834.m4a?auth_key=1798919248-VbeUBuMH-0-316f964cfaa0e4b139bbc75ff9b23b7d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1217/11/ee/11ee74b960f283e806417f43838ab834.m4a?auth_key=1798961494-B63Dn7XD-0-5c8556f4eb0fd1a6e8c83083f46aaa72" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsYwKqo</link>
     </item>
@@ -81,7 +90,7 @@
       <description>20261216期：汽车的大灯清洗能关闭吗？</description>
       <guid isPermaLink="false">ttfm-PJQvsWKKEd</guid>
       <pubDate>Wed, 16 Dec 2026 15:13:02 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1216/2e/19/2e19e4eee753e5db042d5acb63589f76.m4a?auth_key=1798919248-ScEHwDyc-0-7cb033dd05f038232568b23c748c3587" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1216/2e/19/2e19e4eee753e5db042d5acb63589f76.m4a?auth_key=1798961494-56eY3ZKZ-0-f453e0939943588fb558c122b185f82f" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PJQvsWKKEd</link>
     </item>
@@ -90,7 +99,7 @@
       <description>20261215期：在12123上，学法减分最多是几分？</description>
       <guid isPermaLink="false">ttfm-5aOXs1x4MJ</guid>
       <pubDate>Tue, 15 Dec 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1215/71/31/713155aa8117ac332ea179a032172034.m4a?auth_key=1798919248-2asANQ7X-0-dc2493825fe0ca015b1c7f66e1bc08a7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1215/71/31/713155aa8117ac332ea179a032172034.m4a?auth_key=1798961494-gFGWlO5U-0-2e038b0472e259ccd00ec342345e2c74" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs1x4MJ</link>
     </item>
@@ -99,7 +108,7 @@
       <description>20261214期：丰田车的防冻液几年更换？</description>
       <guid isPermaLink="false">ttfm-ZJ3esK3N7o</guid>
       <pubDate>Mon, 14 Dec 2026 15:13:04 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1214/54/24/5424d4d53541a3a979302bef66ee04b5.m4a?auth_key=1798919248-y3zTg3Ho-0-ea5c573e0771bd833c5acfb2d55aab86" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1214/54/24/5424d4d53541a3a979302bef66ee04b5.m4a?auth_key=1798961494-oUoOEMF8-0-31018b6d46111af76f6cf64405bb4cf7" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esK3N7o</link>
     </item>
@@ -108,7 +117,7 @@
       <description>20261213期：什么样的胶套是能单独更换吗？</description>
       <guid isPermaLink="false">ttfm-ndKes1nQYa</guid>
       <pubDate>Sun, 13 Dec 2026 15:13:19 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1213/49/61/4961407d95b73de05d4828d97e2f71cc.m4a?auth_key=1798919248-56ZaNUXj-0-e8b47b60c288b5263a397466232b6469" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1213/49/61/4961407d95b73de05d4828d97e2f71cc.m4a?auth_key=1798961494-wIKLZn8U-0-525727021b0528581117fa6b8f7fcd38" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1nQYa</link>
     </item>
@@ -117,7 +126,7 @@
       <description>20261212期：车衣的防护剐蹭能力取决于什么？</description>
       <guid isPermaLink="false">ttfm-gay7s9Zj6d</guid>
       <pubDate>Sat, 12 Dec 2026 15:12:51 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1212/26/85/2685ad297dad8505221f7205fbce2cdd.m4a?auth_key=1798919248-Sv0aqig9-0-e7189b04a3e449ca1544a5fce13b1530" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1212/26/85/2685ad297dad8505221f7205fbce2cdd.m4a?auth_key=1798961494-uIgpj2lo-0-554f1cff372fae1b166087f5248142b0" type="audio/mp4" length="0"/>
       <itunes:duration>00:54:47</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9Zj6d</link>
     </item>
@@ -126,7 +135,7 @@
       <description>20261211期：红旗车机升级需要付费吗？</description>
       <guid isPermaLink="false">ttfm-MaXAs7L9PJ</guid>
       <pubDate>Fri, 11 Dec 2026 15:12:05 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1211/a3/7e/a37e2aa1e608829af615448b25b624d1.m4a?auth_key=1798919248-CNCsZ9Ap-0-ca3875cd127cd658e18ffe4b59dd1138" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1211/a3/7e/a37e2aa1e608829af615448b25b624d1.m4a?auth_key=1798961494-jtaNjkxo-0-9ceaae3adbd8f349f38b505c652cda65" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MaXAs7L9PJ</link>
     </item>
@@ -135,7 +144,7 @@
       <description>20261210期：电动自行车的保险分几个档次？</description>
       <guid isPermaLink="false">ttfm-xo4GsKewQd</guid>
       <pubDate>Thu, 10 Dec 2026 15:12:35 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1210/87/2e/872ec8e31d0729a3e5f0d6aa124f55c7.m4a?auth_key=1798919248-UyR2DB5H-0-c7f21b9ca03af2d0240eeffceb6e93b6" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1210/87/2e/872ec8e31d0729a3e5f0d6aa124f55c7.m4a?auth_key=1798961494-kVKU2N2V-0-5f3a6244d295d3cce528116b3e929921" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:24</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsKewQd</link>
     </item>
@@ -144,7 +153,7 @@
       <description>20261209期：保时捷差速器油多久更换一次？</description>
       <guid isPermaLink="false">ttfm-QJgAsYEjXo</guid>
       <pubDate>Wed, 09 Dec 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1209/00/6f/006f5f6d06d0d2a6b08f1f6e28a0305f.m4a?auth_key=1798919248-0zfSDzVe-0-1c9293a5d3a9afc0b401f11fdfe7b199" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1209/00/6f/006f5f6d06d0d2a6b08f1f6e28a0305f.m4a?auth_key=1798961494-19OAQ0Qx-0-1087b4ccf87338ae3f866ff2ee078cfc" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsYEjXo</link>
     </item>
@@ -153,7 +162,7 @@
       <description>20261208期：夫妻间变更也要申请通过吗？</description>
       <guid isPermaLink="false">ttfm-vJ0PsMVnEJ</guid>
       <pubDate>Tue, 08 Dec 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1208/cf/29/cf299cf5c5a2f3e6a77dd57cfb963942.m4a?auth_key=1798919248-Qd2xuWPM-0-da70e4a82032e0a7276721b206ad63a1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1208/cf/29/cf299cf5c5a2f3e6a77dd57cfb963942.m4a?auth_key=1798961494-TXc7HQ8D-0-83cdc51607576b958f5750b096733d97" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vJ0PsMVnEJ</link>
     </item>
@@ -162,7 +171,7 @@
       <description>20261207期：别克的GL8目前的在售有几款？</description>
       <guid isPermaLink="false">ttfm-0dGMsnBjla</guid>
       <pubDate>Mon, 07 Dec 2026 15:13:02 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1207/2b/41/2b412058ddb2278d8c84ac772393854c.m4a?auth_key=1798919248-qGLK5wjz-0-2b755b5aa43670d6f5dc98cf4b062f09" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1207/2b/41/2b412058ddb2278d8c84ac772393854c.m4a?auth_key=1798961494-4925qAbL-0-ae1bcc088194d63013eb683b6fac9600" type="audio/mp4" length="0"/>
       <itunes:duration>00:59:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnBjla</link>
     </item>
@@ -171,7 +180,7 @@
       <description>20261206期：奥迪的天窗要多久清洗一次？</description>
       <guid isPermaLink="false">ttfm-4o6Qs9Zxed</guid>
       <pubDate>Sun, 06 Dec 2026 15:13:47 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1206/32/7f/327f097a177e2cf92333973d85e2006f.m4a?auth_key=1798919248-Ynzav8eq-0-f0344bf0cbfb32940cbaa2602a33c8b7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1206/32/7f/327f097a177e2cf92333973d85e2006f.m4a?auth_key=1798961494-fRHhIpKc-0-556d3b7ed3c76dc1e74d984eaa562cfa" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:29</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs9Zxed</link>
     </item>
@@ -180,7 +189,7 @@
       <description>20261205期：车衣能防止融雪剂的侵蚀吗？</description>
       <guid isPermaLink="false">ttfm-ndKes1YxGa</guid>
       <pubDate>Sat, 05 Dec 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1205/ff/08/ff089a71de5b670080717cbaa599a6e0.m4a?auth_key=1798919248-4otXcuiK-0-8c8892430b26ed678698936bb8b1819e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1205/ff/08/ff089a71de5b670080717cbaa599a6e0.m4a?auth_key=1798961494-j2ag8icd-0-9f5cc219ae99ded62f59fdbdfa9587c2" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1YxGa</link>
     </item>
@@ -189,7 +198,7 @@
       <description>20261204期：红旗车中巴车有多少座位？</description>
       <guid isPermaLink="false">ttfm-6JW8s2Dq7d</guid>
       <pubDate>Fri, 04 Dec 2026 15:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1204/ad/08/ad08064314861bee2c69d991798fd7d2.m4a?auth_key=1798919248-99oHWFPg-0-d67c0728f62f7433666f7a4b03b9404f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1204/ad/08/ad08064314861bee2c69d991798fd7d2.m4a?auth_key=1798961494-Uu0bWOSY-0-a7204e34afd6bcea163be6418c0aa737" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2Dq7d</link>
     </item>
@@ -198,7 +207,7 @@
       <description>20261203期：车辆过户，保险怎样变更？</description>
       <guid isPermaLink="false">ttfm-Oo5psrML8d</guid>
       <pubDate>Thu, 03 Dec 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1203/78/72/7872e434c5d0b8d0799fcde712f9e6a4.m4a?auth_key=1798919248-Z5FxHaps-0-63ce9ddc4cf1bbc487195096c662e029" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1203/78/72/7872e434c5d0b8d0799fcde712f9e6a4.m4a?auth_key=1798961494-kmM0d8pN-0-36c58e4ba5537278787bb29cbe4ae690" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrML8d</link>
     </item>
@@ -207,7 +216,7 @@
       <description>20261202期：宾利车的车机英文能变成中文吗？</description>
       <guid isPermaLink="false">ttfm-xo4GsKebNd</guid>
       <pubDate>Wed, 02 Dec 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1202/7d/8c/7d8c3054b6dd64d2ef7899517bad12b8.m4a?auth_key=1798919248-LBHkNXqO-0-fd494300005b4f257dcf0528fbfa5fa9" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1202/7d/8c/7d8c3054b6dd64d2ef7899517bad12b8.m4a?auth_key=1798961494-aaqQgv1I-0-57f4fc5cc26b757a84f20da9ed5176fa" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsKebNd</link>
     </item>
@@ -216,7 +225,7 @@
       <description>20261201期：夫妻变更信息填错了怎么办？</description>
       <guid isPermaLink="false">ttfm-Rd1ZsP6PRo</guid>
       <pubDate>Tue, 01 Dec 2026 15:12:35 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1201/30/6c/306ce6baec43945dddf18b3203f4cf21.m4a?auth_key=1798919248-tuVvV1Lo-0-bd55898b7f2a129934426e92c81c3b3e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1201/30/6c/306ce6baec43945dddf18b3203f4cf21.m4a?auth_key=1798961494-ot5kwZ5P-0-6a611c4d5e4d9f6b6af9bd6481abf15c" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsP6PRo</link>
     </item>
@@ -225,7 +234,7 @@
       <description>20261130期：威尔法什么时候再改款？</description>
       <guid isPermaLink="false">ttfm-ydkvsPr29J</guid>
       <pubDate>Mon, 30 Nov 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1130/d4/92/d492aa1161be454b149801ce8c678ab1.m4a?auth_key=1798919248-LIffzlOm-0-170659d4f9b73d15d6dc917fccd279f1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1130/d4/92/d492aa1161be454b149801ce8c678ab1.m4a?auth_key=1798961494-r8ho8eYA-0-c524ecd33823506cd5486163d1714ecf" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPr29J</link>
     </item>
@@ -234,7 +243,7 @@
       <description>20261129期：夏朗的电动门电机能用多少公里？</description>
       <guid isPermaLink="false">ttfm-polrsLPENJ</guid>
       <pubDate>Sun, 29 Nov 2026 15:12:49 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1129/eb/c2/ebc26d067d2ead066393c552972b00e9.m4a?auth_key=1798919248-q4EE8zFR-0-e9864b7429ecf88bbf55d33840779024" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1129/eb/c2/ebc26d067d2ead066393c552972b00e9.m4a?auth_key=1798961494-txKuIZtz-0-71f43ccb1ad026883d18cbb06e30b007" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:03</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLPENJ</link>
     </item>
@@ -243,7 +252,7 @@
       <description>20261128期：汽车玻璃膜有寿命吗？</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6EyDd</guid>
       <pubDate>Sat, 28 Nov 2026 15:12:50 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1128/53/9e/539ec48b68bafbd200d779b9c5527409.m4a?auth_key=1798919248-6S4Gp5EN-0-34294343da99f041b6e777599e091edc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1128/53/9e/539ec48b68bafbd200d779b9c5527409.m4a?auth_key=1798961494-0VGudOxG-0-63e3ee0df8aa1109c5281d86adbedaf1" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:53</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6EyDd</link>
     </item>
@@ -252,7 +261,7 @@
       <description>20261127期：大众的防冻液都是一个颜色吗？</description>
       <guid isPermaLink="false">ttfm-raEvsA3m1J</guid>
       <pubDate>Fri, 27 Nov 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1127/be/f7/bef74535d7be83b8d312391ae875ff73.m4a?auth_key=1798919248-aNqOQxUT-0-cd899f66bc3d9384ea8ed230fbdc8a64" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1127/be/f7/bef74535d7be83b8d312391ae875ff73.m4a?auth_key=1798961494-t3PGbNjM-0-aebcedcbe7516dc83587a8f78f1c766d" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:27</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/raEvsA3m1J</link>
     </item>
@@ -261,7 +270,7 @@
       <description>20261126期：保险的服务会随车辆转移吗？</description>
       <guid isPermaLink="false">ttfm-Oo5psr5jjd</guid>
       <pubDate>Thu, 26 Nov 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1126/bb/8c/bb8cbf700b72929e072b331571ecc052.m4a?auth_key=1798919248-tiU0QVeq-0-946d3a00541fba86e0155a0ca1ea91ac" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1126/bb/8c/bb8cbf700b72929e072b331571ecc052.m4a?auth_key=1798961494-U11cqi9o-0-d226ceca2fb4a106e610adee9c8f9845" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:32</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psr5jjd</link>
     </item>
@@ -270,7 +279,7 @@
       <description>20261125期：保时捷的防冻液有酸碱值吗？</description>
       <guid isPermaLink="false">ttfm-vdz8sO0B2a</guid>
       <pubDate>Wed, 25 Nov 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1125/d1/fd/d1fd5790fd829fd779f9abb209b47572.m4a?auth_key=1798919248-HkFfBJiS-0-4155b0c1b13d45c118935cf47edbb270" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1125/d1/fd/d1fd5790fd829fd779f9abb209b47572.m4a?auth_key=1798961494-isP7TU3K-0-aa5f2033cf58c24cd9cb670d3857118a" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sO0B2a</link>
     </item>
@@ -279,7 +288,7 @@
       <description>20261124期：车牌照补领需要多久的时间？</description>
       <guid isPermaLink="false">ttfm-ea8RsgKVNd</guid>
       <pubDate>Tue, 24 Nov 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1124/b9/d0/b9d07c4b7049fdd377f200d210edea9e.m4a?auth_key=1798919248-7FutIAs1-0-4b4c612b232d35990bc7edd251e5d9d9" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1124/b9/d0/b9d07c4b7049fdd377f200d210edea9e.m4a?auth_key=1798961494-VJimr4vN-0-b84295198db775ca987208583fa7b5ca" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsgKVNd</link>
     </item>
@@ -288,7 +297,7 @@
       <description>20261123期：别克GL8所有的车都是双开门吗？</description>
       <guid isPermaLink="false">ttfm-QJgAsYO6yo</guid>
       <pubDate>Mon, 23 Nov 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1123/6c/ce/6ccebc6cb99e542dfad388f6cbe11ed0.m4a?auth_key=1798919248-FeGlt16H-0-943617b94e55066ffb3a29011bec4d9e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1123/6c/ce/6ccebc6cb99e542dfad388f6cbe11ed0.m4a?auth_key=1798961494-svUTQ8CO-0-5e58c934013d7d77acdc8afe1760b636" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsYO6yo</link>
     </item>
@@ -297,7 +306,7 @@
       <description>20261122期：四驱车能在雪地里一马平川吗？</description>
       <guid isPermaLink="false">ttfm-MaXAs7AKEJ</guid>
       <pubDate>Sun, 22 Nov 2026 15:12:50 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1122/92/fa/92fa579ad3df7bc93098e8194cd1a490.m4a?auth_key=1798919248-ZPUo2BN6-0-1eeb33b1dffa0417b7e72539be2a7c4b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1122/92/fa/92fa579ad3df7bc93098e8194cd1a490.m4a?auth_key=1798961494-jF0ctCge-0-ed77f1959ba1bc544aeef4abf951bad7" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MaXAs7AKEJ</link>
     </item>
@@ -306,7 +315,7 @@
       <description>20261121期：天窗能贴太阳膜吗？</description>
       <guid isPermaLink="false">ttfm-QdBWs0mRlo</guid>
       <pubDate>Sat, 21 Nov 2026 15:13:19 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1121/54/f4/54f4beb21f168e308ce11023900004e8.m4a?auth_key=1798919248-TF17i8cJ-0-5589a0a391e065c2ab1145702ef66766" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1121/54/f4/54f4beb21f168e308ce11023900004e8.m4a?auth_key=1798961494-EMSWjKyY-0-ca7a4fc71a085a468bad965eb985e51f" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:33</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QdBWs0mRlo</link>
     </item>
@@ -315,7 +324,7 @@
       <description>20261120期：摩托车发动机适合什么样的添加剂?</description>
       <guid isPermaLink="false">ttfm-polrsLxB7J</guid>
       <pubDate>Fri, 20 Nov 2026 15:13:03 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1120/40/03/4003cbde8ecd0b0a4c85a1712552eb69.m4a?auth_key=1798919248-3AyxwU4S-0-d745cac542211cbd235d87d1c00a7322" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1120/40/03/4003cbde8ecd0b0a4c85a1712552eb69.m4a?auth_key=1798961494-94akOCfU-0-97a9555a0840d8b2d89fafdddc70e726" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLxB7J</link>
     </item>
@@ -324,7 +333,7 @@
       <description>20261119期：车辆强制报废后保险能退吗？</description>
       <guid isPermaLink="false">ttfm-Lo7Pspkkga</guid>
       <pubDate>Thu, 19 Nov 2026 15:13:04 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1119/6b/1d/6b1de38b0c29efe67ea4c800e35d6adb.m4a?auth_key=1798919248-L4sh4Tyc-0-806fdb6d58120517326f4c348473ff88" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1119/6b/1d/6b1de38b0c29efe67ea4c800e35d6adb.m4a?auth_key=1798961494-d6EGXFa0-0-9202db7331c084d927e5af3d0bc205c1" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Lo7Pspkkga</link>
     </item>
@@ -333,7 +342,7 @@
       <description>20261118期：奥迪和宝马哪个车后期费用高？</description>
       <guid isPermaLink="false">ttfm-PJQvsWL0Nd</guid>
       <pubDate>Wed, 18 Nov 2026 15:13:03 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1118/b6/87/b687b423fcae7cfbfa1bdde2409da77e.m4a?auth_key=1798919248-Dc0ye57p-0-2040ce1020e784c6f41a30cf4051a981" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1118/b6/87/b687b423fcae7cfbfa1bdde2409da77e.m4a?auth_key=1798961494-bh4LJMgd-0-838650cd4863b75e077e305bf2eed231" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PJQvsWL0Nd</link>
     </item>
@@ -342,7 +351,7 @@
       <description>20261117期：70岁以后驾驶证应该怎么处理？</description>
       <guid isPermaLink="false">ttfm-0dGMsnpZ3a</guid>
       <pubDate>Tue, 17 Nov 2026 15:12:33 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1117/66/25/6625a70b77be78c4be2b99f37730ac4e.m4a?auth_key=1798919248-OvOd1iQQ-0-77da416f182ff8ac452711415f7fb240" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1117/66/25/6625a70b77be78c4be2b99f37730ac4e.m4a?auth_key=1798961494-d38KUXyC-0-19364c0f78b8610ce7715085946e655e" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnpZ3a</link>
     </item>
@@ -351,7 +360,7 @@
       <description>20261116期：丰田车的防冻液几年更换？</description>
       <guid isPermaLink="false">ttfm-qaN0sw7lbd</guid>
       <pubDate>Mon, 16 Nov 2026 15:13:04 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1116/32/ac/32ac7d86e1f95116dc03966e7eefd5d3.m4a?auth_key=1798919248-WR5MDpWM-0-2208ba801ba11f64c6c2d9b1f7e6cb48" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1116/32/ac/32ac7d86e1f95116dc03966e7eefd5d3.m4a?auth_key=1798961494-J93ArAPE-0-9917c861c84477471851704293093966" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:39</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/qaN0sw7lbd</link>
     </item>
@@ -360,7 +369,7 @@
       <description>20261115期：底盘胶套有寿命吗？</description>
       <guid isPermaLink="false">ttfm-6JW8s2Q9md</guid>
       <pubDate>Sun, 15 Nov 2026 15:13:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1115/8f/f4/8ff406ea0eeac875aedfb6e826e767d0.m4a?auth_key=1798919248-VhpQ8DVb-0-5788db053b213030649c8d75dde428b7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1115/8f/f4/8ff406ea0eeac875aedfb6e826e767d0.m4a?auth_key=1798961494-tahbFkRT-0-5d0d20242da3b51bd99052109e082ada" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:03</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2Q9md</link>
     </item>
@@ -369,7 +378,7 @@
       <description>20261114期：玻璃膜的隔热有衰减吗？</description>
       <guid isPermaLink="false">ttfm-6oDvsB9xyJ</guid>
       <pubDate>Sat, 14 Nov 2026 15:13:48 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1114/fb/fc/fbfcea3c62f0c9c396aa5118b63da2b7.m4a?auth_key=1798919248-EHclCYCX-0-238cc2a67de3cd9f1d7e5f521650f9aa" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1114/fb/fc/fbfcea3c62f0c9c396aa5118b63da2b7.m4a?auth_key=1798961494-uYUYYlQc-0-a0d23451802a2aed960e9dc14e082e83" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6oDvsB9xyJ</link>
     </item>
@@ -378,7 +387,7 @@
       <description>20261113期：上汽奥迪的车机更新要多久？</description>
       <guid isPermaLink="false">ttfm-xJvKsbPyYd</guid>
       <pubDate>Fri, 13 Nov 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1113/2e/c0/2ec0083953105a3fd971f8173b8ecb99.m4a?auth_key=1798919248-qb5RXmvo-0-4859dbc73b818ffd6a60beab6b6ff5d0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1113/2e/c0/2ec0083953105a3fd971f8173b8ecb99.m4a?auth_key=1798961494-7FkWXLNS-0-cc4d7c25ab2930cc596763cef3239086" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:03</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xJvKsbPyYd</link>
     </item>
@@ -387,7 +396,7 @@
       <description>20261112期：退保必须要去线下营业厅吗？</description>
       <guid isPermaLink="false">ttfm-pdpvsGO8Ea</guid>
       <pubDate>Thu, 12 Nov 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1112/27/04/27046e16a36a3578206b335c95d6225d.m4a?auth_key=1798919248-n9lVCZDG-0-704935e8420cf569311285a593a1b850" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1112/27/04/27046e16a36a3578206b335c95d6225d.m4a?auth_key=1798961494-rwngFJZL-0-c7faf409ebcade5e78d92648ce3e9d06" type="audio/mp4" length="0"/>
       <itunes:duration>00:58:18</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/pdpvsGO8Ea</link>
     </item>
@@ -396,7 +405,7 @@
       <description>20261111期：进口大众的变速箱油多久更换？</description>
       <guid isPermaLink="false">ttfm-kdjgsjgxlo</guid>
       <pubDate>Wed, 11 Nov 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1111/c1/02/c102c85195c6c5decee6daf462e52009.m4a?auth_key=1798919248-iF7VckAn-0-1a1730e151868749cdac9d400627d32c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1111/c1/02/c102c85195c6c5decee6daf462e52009.m4a?auth_key=1798961494-56mGd1oV-0-8ee662134ce50718306dbddbeea3c31b" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjgxlo</link>
     </item>
@@ -405,7 +414,7 @@
       <description>20261110期：70岁以后是每年都要体检证明吗?</description>
       <guid isPermaLink="false">ttfm-OdPXsz8ZRd</guid>
       <pubDate>Tue, 10 Nov 2026 15:13:04 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1110/5d/eb/5deb930a83ca97b18fab7d793d5db10b.m4a?auth_key=1798919248-6JvBvsNT-0-9798d7888e63f1cb79bf2b449e9b57cc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1110/5d/eb/5deb930a83ca97b18fab7d793d5db10b.m4a?auth_key=1798961494-cKGRNwF8-0-b77828e90d6ff5f16e8485ff180295ec" type="audio/mp4" length="0"/>
       <itunes:duration>01:02:13</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/OdPXsz8ZRd</link>
     </item>
@@ -414,7 +423,7 @@
       <description>20261109期：格瑞维亚的后排电视能投屏吗？</description>
       <guid isPermaLink="false">ttfm-0dGMsnX7ja</guid>
       <pubDate>Mon, 09 Nov 2026 15:13:03 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1109/25/9b/259bd220f75ffbdedf44f6b6b3fd8328.m4a?auth_key=1798919248-Mt0Irxom-0-bc5c36ff2ac7dae8319ee8a1c3133d27" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1109/25/9b/259bd220f75ffbdedf44f6b6b3fd8328.m4a?auth_key=1798961494-yTbmk6Bp-0-c92f040a026932b1936ec4377ee11a6f" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnX7ja</link>
     </item>
@@ -423,7 +432,7 @@
       <description>20261108期：双层玻璃怎样更换？</description>
       <guid isPermaLink="false">ttfm-raEvsAXbXJ</guid>
       <pubDate>Sun, 08 Nov 2026 15:13:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1108/49/9c/499cecb4b8788eb3c592d66bedf4ef0b.m4a?auth_key=1798919248-1fvppfjd-0-370d1ff536582ff651574a726c25974b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1108/49/9c/499cecb4b8788eb3c592d66bedf4ef0b.m4a?auth_key=1798961494-slToM0GN-0-3388d2e2c808e1bb9d06c9cec7f0a3e4" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/raEvsAXbXJ</link>
     </item>
@@ -432,7 +441,7 @@
       <description>20261107期：车内顶棚能用蒸汽清洗吗？</description>
       <guid isPermaLink="false">ttfm-6JW8s21vWd</guid>
       <pubDate>Sat, 07 Nov 2026 15:13:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1107/7c/39/7c390bd173f4e01ef566e8ca3907ca88.m4a?auth_key=1798919248-esTXzfyH-0-d5870a3bd600f2cd8f89141367e02bd1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1107/7c/39/7c390bd173f4e01ef566e8ca3907ca88.m4a?auth_key=1798961494-a198Ihk2-0-8f283a7a01ffdd7d10c3767997c0f6ad" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s21vWd</link>
     </item>
@@ -441,7 +450,7 @@
       <description>20261106期：上汽奥迪的电车最长续航？</description>
       <guid isPermaLink="false">ttfm-Rd1ZsPD6Lo</guid>
       <pubDate>Fri, 06 Nov 2026 15:13:02 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1106/ba/bb/babbd67ac22ca54c856e33f54f95bc83.m4a?auth_key=1798919248-9TjY2E6I-0-fc027ace07569ed2556404670b1b02f7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1106/ba/bb/babbd67ac22ca54c856e33f54f95bc83.m4a?auth_key=1798961494-hFewBKg3-0-d1882f3ff79db0a0a61fcb27d601d3b2" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:03</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsPD6Lo</link>
     </item>
@@ -450,7 +459,7 @@
       <description>20261105期：保险断保几天，折扣就没有了？</description>
       <guid isPermaLink="false">ttfm-9onZsWL4Wo</guid>
       <pubDate>Thu, 05 Nov 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1105/3c/dd/3cdd3c6863587003af7156f573e322d3.m4a?auth_key=1798919248-sDNd1HHy-0-2429ca5630c7ade9e9e62eb6a6017ac9" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1105/3c/dd/3cdd3c6863587003af7156f573e322d3.m4a?auth_key=1798961494-2P4ZDX1Y-0-7c1d864bbfdcc2264b025d4002909cc1" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/9onZsWL4Wo</link>
     </item>
@@ -459,7 +468,7 @@
       <description>20261104期：奥迪后风挡加热丝断裂能补吗？</description>
       <guid isPermaLink="false">ttfm-qaN0swmRzd</guid>
       <pubDate>Wed, 04 Nov 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1104/46/40/4640f3d8f4b7a9b5e017c3b729177f1c.m4a?auth_key=1798919248-LGik4i8b-0-e1a34fb560272d6dd997f848b9c485e2" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1104/46/40/4640f3d8f4b7a9b5e017c3b729177f1c.m4a?auth_key=1798961494-T42kO1iW-0-7a4c8b2947eff2036d03c53ac7af78b5" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/qaN0swmRzd</link>
     </item>
@@ -468,7 +477,7 @@
       <description>20261103期：奶奶的指标可以给孙子吗？</description>
       <guid isPermaLink="false">ttfm-kdjgsjg9Go</guid>
       <pubDate>Tue, 03 Nov 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1103/4b/60/4b60989d6ca21b016dcf508c35511f36.m4a?auth_key=1798919248-TQz4wwt5-0-e0edece46ecefc5b81bed638e63b59a9" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1103/4b/60/4b60989d6ca21b016dcf508c35511f36.m4a?auth_key=1798961494-IXOPEGaZ-0-6f3014833071b381a82127b3adebaf76" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:34</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjg9Go</link>
     </item>
@@ -477,7 +486,7 @@
       <description>20261102期：霸道的差速器油更换周期？</description>
       <guid isPermaLink="false">ttfm-ydkvsPN3VJ</guid>
       <pubDate>Mon, 02 Nov 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1102/0d/b5/0db599d76f91bbb97fccabb634ee33aa.m4a?auth_key=1798919248-LQQGj06G-0-5682419e14163b9d3cbaca877c0a0b46" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1102/0d/b5/0db599d76f91bbb97fccabb634ee33aa.m4a?auth_key=1798961494-MRBePAWz-0-8518f497f28bf4eb54c9f0f8d614d26a" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPN3VJ</link>
     </item>
@@ -486,7 +495,7 @@
       <description>20261101期：大众的防冻液多久更换一次？</description>
       <guid isPermaLink="false">ttfm-0dGMsnXzEa</guid>
       <pubDate>Sun, 01 Nov 2026 15:13:45 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1101/9a/95/9a952ca1cc45961640d918f1a3016daa.m4a?auth_key=1798919248-DlnrH68U-0-e07d41bf1f6532c53dfa98c59b866dc3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1101/9a/95/9a952ca1cc45961640d918f1a3016daa.m4a?auth_key=1798961494-0gy5t0jl-0-e5fabe8f121acf0517b6e84fa45411ed" type="audio/mp4" length="0"/>
       <itunes:duration>00:58:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnXzEa</link>
     </item>
@@ -495,7 +504,7 @@
       <description>20261031期：天窗能贴膜吗？</description>
       <guid isPermaLink="false">ttfm-4o6Qs9qBVd</guid>
       <pubDate>Sat, 31 Oct 2026 15:13:44 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1031/da/68/da68a9e8de217d2aeed71970f3e0474d.m4a?auth_key=1798919248-n1wIjeNS-0-5f6d86a1805cb07bca03d9c6ce5650f2" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1031/da/68/da68a9e8de217d2aeed71970f3e0474d.m4a?auth_key=1798961494-hEGO17ZE-0-cbf4a0214f861b9ed3f3362f4fee1aeb" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs9qBVd</link>
     </item>
@@ -504,7 +513,7 @@
       <description>20261030期：红旗天工系的车机多久升级一次？</description>
       <guid isPermaLink="false">ttfm-6JW8s2Mjwd</guid>
       <pubDate>Fri, 30 Oct 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1030/4a/81/4a81571bb90fb0ead76d10a4a49fc5cb.m4a?auth_key=1798919248-7NsCcAWM-0-edadf054a17740055d6d561927cbf532" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1030/4a/81/4a81571bb90fb0ead76d10a4a49fc5cb.m4a?auth_key=1798961494-deVQjMAQ-0-7eda37eab7049f64f720f14040d0f623" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2Mjwd</link>
     </item>
@@ -513,7 +522,7 @@
       <description>20261029期：外地保险能在北京理赔吗？</description>
       <guid isPermaLink="false">ttfm-ZdRjs8lV2d</guid>
       <pubDate>Thu, 29 Oct 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1029/ed/58/ed58cca1138b989bf6be4fe0d487d35d.m4a?auth_key=1798919248-wcrGWkTH-0-92b94ddbf3b7206ae8c443aec73a8e80" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1029/ed/58/ed58cca1138b989bf6be4fe0d487d35d.m4a?auth_key=1798961494-N13ENx0c-0-40b0a412f68cb343156cc5d9cfb76da9" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:52</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs8lV2d</link>
     </item>
@@ -522,7 +531,7 @@
       <description>20261028期：奥迪车门多少钱一个？</description>
       <guid isPermaLink="false">ttfm-vdz8sOrLla</guid>
       <pubDate>Wed, 28 Oct 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1028/98/18/981846b8b9501e5f97a709043eb93a9e.m4a?auth_key=1798919248-Id91ySR6-0-b4ae44aa3874bb4091b8d7d63f326411" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1028/98/18/981846b8b9501e5f97a709043eb93a9e.m4a?auth_key=1798961494-8mdfu2W7-0-ecc0fc9e294ff0db8b7162b4c1456daa" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOrLla</link>
     </item>
@@ -531,7 +540,7 @@
       <description>20261027期：车牌补领必须要本人到场吗？</description>
       <guid isPermaLink="false">ttfm-YdY3sxqbQa</guid>
       <pubDate>Tue, 27 Oct 2026 15:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1027/9f/38/9f38650d4d546a11e14b4163c448ec80.m4a?auth_key=1798919248-4B71TdGJ-0-741ea68b970f9714e46bffd91b808e6f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1027/9f/38/9f38650d4d546a11e14b4163c448ec80.m4a?auth_key=1798961494-0yHOyuSP-0-16a0ecbdb2e9db62bd343370f80eb0f8" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sxqbQa</link>
     </item>
@@ -540,7 +549,7 @@
       <description>20261026期：丰田车的保养周期是多少天？</description>
       <guid isPermaLink="false">ttfm-QJgAsY0Nbo</guid>
       <pubDate>Mon, 26 Oct 2026 15:13:24 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1026/cf/17/cf17e353151609de41a7a275e1dd4de1.m4a?auth_key=1798919248-OjR8qSDr-0-c2482980599890a97875b4604f8dabf2" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1026/cf/17/cf17e353151609de41a7a275e1dd4de1.m4a?auth_key=1798961494-tSPriKhV-0-fde3b9a1a8d0d627d49f03f054234910" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsY0Nbo</link>
     </item>
@@ -549,7 +558,7 @@
       <description>20261025期：新能源车为什么不能再外面修理？</description>
       <guid isPermaLink="false">ttfm-PJQvsWNxRd</guid>
       <pubDate>Sun, 25 Oct 2026 15:13:39 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1025/af/21/af218d2e83b2936fa92fc8be9af65243.m4a?auth_key=1798919248-TCi9GfAp-0-96d776c97aeee2ebe5f2334940475ddb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1025/af/21/af218d2e83b2936fa92fc8be9af65243.m4a?auth_key=1798961494-1hHVrdSK-0-a5bc1b57949f02cb2ba03f55e65204ab" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PJQvsWNxRd</link>
     </item>
@@ -558,7 +567,7 @@
       <description>20261024期：玻璃膜的透光性怎么才能检测？</description>
       <guid isPermaLink="false">ttfm-5aOXs14xYJ</guid>
       <pubDate>Sat, 24 Oct 2026 15:13:26 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1024/25/35/2535096ec6a0b1e8318c324f8df761a2.m4a?auth_key=1798919248-ZVkLDglk-0-6891cfd39e6567499fb8d6bb1c832e57" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1024/25/35/2535096ec6a0b1e8318c324f8df761a2.m4a?auth_key=1798961494-kUa5hRih-0-53180f581461ff91526ea31d5071b277" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:45</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs14xYJ</link>
     </item>
@@ -567,7 +576,7 @@
       <description>20261023期：大灯的寿命取决于什么？</description>
       <guid isPermaLink="false">ttfm-ea8Rsg37gd</guid>
       <pubDate>Fri, 23 Oct 2026 15:13:03 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1023/46/8a/468a1bf3c0b446dcbb8eaffba7afd677.m4a?auth_key=1798919248-Lfj6F2Jk-0-792e0d84dcdb0f0541c340b3c1ce443a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1023/46/8a/468a1bf3c0b446dcbb8eaffba7afd677.m4a?auth_key=1798961494-fQTUxW7F-0-40a02e968d8e3cb694966058ded52add" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8Rsg37gd</link>
     </item>
@@ -576,7 +585,7 @@
       <description>20261022期：交强险的医保赔偿范围？</description>
       <guid isPermaLink="false">ttfm-3aMvs1AvNJ</guid>
       <pubDate>Thu, 22 Oct 2026 15:12:33 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1022/7c/1e/7c1ed47bd775977a7352f4ced74c95c9.m4a?auth_key=1798919248-2tLHtzd3-0-beb8e35c9381daa3f57fdb310aa01b35" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1022/7c/1e/7c1ed47bd775977a7352f4ced74c95c9.m4a?auth_key=1798961494-tbujnv0z-0-320328fd725a989ca11f6c8faf0dd512" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:23</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/3aMvs1AvNJ</link>
     </item>
@@ -585,7 +594,7 @@
       <description>20261021期：天气凉了，汽车还会自燃吗？</description>
       <guid isPermaLink="false">ttfm-vdz8sOrPza</guid>
       <pubDate>Wed, 21 Oct 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1021/87/db/87db7d0d7d6b9b281f1482ed50eaecdd.m4a?auth_key=1798919248-H4zAIUDn-0-fba22fd70469ef839e55498a0746845d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1021/87/db/87db7d0d7d6b9b281f1482ed50eaecdd.m4a?auth_key=1798961494-pT06yXvZ-0-e9c5705e96f1f801acad5139aa0d42e7" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOrPza</link>
     </item>
@@ -594,7 +603,7 @@
       <description>20261020期：新车的临时牌照应该哪里办理？</description>
       <guid isPermaLink="false">ttfm-ZJ3esKVlpo</guid>
       <pubDate>Tue, 20 Oct 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1020/21/55/215567a0e44802852ffa52ec9d1f187c.m4a?auth_key=1798919248-koS13wzQ-0-c637659c3a846810b59f88984218c319" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1020/21/55/215567a0e44802852ffa52ec9d1f187c.m4a?auth_key=1798961494-LsmeTpOf-0-913a9ca95eb5496279f789d9141e1d90" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKVlpo</link>
     </item>
@@ -603,7 +612,7 @@
       <description>20261019期：油车怎么选才能适合自己？</description>
       <guid isPermaLink="false">ttfm-qaN0sw1jkd</guid>
       <pubDate>Mon, 19 Oct 2026 15:13:04 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1019/8a/c3/8ac37dc23faadff2687b7a197db4ad90.m4a?auth_key=1798919248-M7WkYiAE-0-2d01dabef725b2da26846a50a6dda3b7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1019/8a/c3/8ac37dc23faadff2687b7a197db4ad90.m4a?auth_key=1798961494-HoSqy9J7-0-3189d048c2d547ffada24852afe70697" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/qaN0sw1jkd</link>
     </item>
@@ -612,7 +621,7 @@
       <description>20261018期：四轮定位的数据，怎么样才是标准的？</description>
       <guid isPermaLink="false">ttfm-kdjgsjweDo</guid>
       <pubDate>Sun, 18 Oct 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1018/05/42/05423f0397567f11c35f899cdd51ab92.m4a?auth_key=1798919248-J3Etsndd-0-d9e9339780083671b98062a132dcced5" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1018/05/42/05423f0397567f11c35f899cdd51ab92.m4a?auth_key=1798961494-VojMQyXd-0-6d4e998f3f490d0911713f47bf07e8e2" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:50</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjweDo</link>
     </item>
@@ -621,7 +630,7 @@
       <description>20261017期：老车的玻璃膜多久需要更换？</description>
       <guid isPermaLink="false">ttfm-ZoAws1Mj4J</guid>
       <pubDate>Sat, 17 Oct 2026 15:13:26 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1017/cc/bf/ccbf6f4a81467888dd720d0133c3732c.m4a?auth_key=1798919248-SwUGsKgs-0-9dd12730a8426f78e7c8a7425e40abdc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1017/cc/bf/ccbf6f4a81467888dd720d0133c3732c.m4a?auth_key=1798961494-4I3ARfF6-0-c3f0564a0b8fd9aadf1fa37b580f8d21" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:32</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1Mj4J</link>
     </item>
@@ -630,7 +639,7 @@
       <description>20261016期：EA888发动机是更省油吗？</description>
       <guid isPermaLink="false">ttfm-pdpvsGbvBa</guid>
       <pubDate>Fri, 16 Oct 2026 15:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1016/f8/a0/f8a034e3ae527d0808e2fe88c8aa848a.m4a?auth_key=1798919248-jPg54y3Q-0-7a80b6632c6899a52638bea1a4652e0d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1016/f8/a0/f8a034e3ae527d0808e2fe88c8aa848a.m4a?auth_key=1798961494-T80kLgJr-0-8d49c9c615e2581a631cfa7d0a76565c" type="audio/mp4" length="0"/>
       <itunes:duration>00:57:17</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/pdpvsGbvBa</link>
     </item>
@@ -639,7 +648,7 @@
       <description>20261015期：车险断保，会影响后面的保险吗</description>
       <guid isPermaLink="false">ttfm-9onZsWr6Vo</guid>
       <pubDate>Thu, 15 Oct 2026 15:12:31 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1015/f9/53/f953f21d33bfdf639d9ca8a2943a9acd.m4a?auth_key=1798919248-4LjR7B7g-0-edb2030e94ceba42d5b356e7d54b6a8c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1015/f9/53/f953f21d33bfdf639d9ca8a2943a9acd.m4a?auth_key=1798961494-G0ooQIOx-0-31379fa04169a0097078b986a7a94fa8" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/9onZsWr6Vo</link>
     </item>
@@ -648,7 +657,7 @@
       <description>20261014期：汽车的脚垫怎么选才能满足相关功能？</description>
       <guid isPermaLink="false">ttfm-QJgAsYl35o</guid>
       <pubDate>Wed, 14 Oct 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1014/d2/aa/d2aa7b6332bdd7b04afd3af0cb8736a3.m4a?auth_key=1798919248-AgsJxcA1-0-ab2d08ca42e723c5f6421ae1afdce398" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1014/d2/aa/d2aa7b6332bdd7b04afd3af0cb8736a3.m4a?auth_key=1798961494-2vyTEhEW-0-a7ae151ce675d750aa217747ffa15b93" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsYl35o</link>
     </item>
@@ -657,7 +666,7 @@
       <description>20261013期：小客车变更的公证有指定的公证处吗？</description>
       <guid isPermaLink="false">ttfm-MJmvse5Opd</guid>
       <pubDate>Tue, 13 Oct 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1013/73/1f/731f8aa813047d9ed55b7a17bc85e7a4.m4a?auth_key=1798919248-Bt6Sx7uV-0-4895bd1ad0ea40cba99f512785cb8371" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1013/73/1f/731f8aa813047d9ed55b7a17bc85e7a4.m4a?auth_key=1798961494-oemVDesK-0-f0b4e9073ea546a9d0f48c279b4ed440" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvse5Opd</link>
     </item>
@@ -666,7 +675,7 @@
       <description>20261012期：荣放的四驱和两驱车有什么区别？</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6w11d</guid>
       <pubDate>Mon, 12 Oct 2026 15:12:33 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1012/99/a0/99a082c2dfe87d18b6ce4a809cd59cef.m4a?auth_key=1798919248-4goXGl5z-0-4d65f08c11b649d91eb36afc661ac8ee" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1012/99/a0/99a082c2dfe87d18b6ce4a809cd59cef.m4a?auth_key=1798961494-yQBk1nh9-0-97f71b263ad5f6226d1ec3a19f569c3d" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6w11d</link>
     </item>
@@ -675,7 +684,7 @@
       <description>20261011期：在用车的轮胎怎样检查是否偏磨？</description>
       <guid isPermaLink="false">ttfm-Vob5sYmr7d</guid>
       <pubDate>Sun, 11 Oct 2026 15:13:28 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1011/56/3c/563c7bb728c4414e64abad8cbbfca291.m4a?auth_key=1798919248-XPyDI5z5-0-67c0b0558a6b15eadd55e1bdac91d498" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1011/56/3c/563c7bb728c4414e64abad8cbbfca291.m4a?auth_key=1798961494-f7Z0T54E-0-75f91f4039eeb7d7854487f940e17074" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Vob5sYmr7d</link>
     </item>
@@ -684,7 +693,7 @@
       <description>20261010期：汽车玻璃膜能防止晒黑吗？</description>
       <guid isPermaLink="false">ttfm-Oo5psr6pEd</guid>
       <pubDate>Sat, 10 Oct 2026 15:13:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1010/82/7b/827bd47895ac87123d1a29a3b5d38857.m4a?auth_key=1798919248-SpXxGFbb-0-0ff8c555dc596f1e1f1a2de7694a433e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1010/82/7b/827bd47895ac87123d1a29a3b5d38857.m4a?auth_key=1798961494-BQzRZNXz-0-bb49782e67c5bc957ce90cfdac00e338" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psr6pEd</link>
     </item>
@@ -693,7 +702,7 @@
       <description>20261009期：奥迪新油车，哪些是带智能驾驶的？</description>
       <guid isPermaLink="false">ttfm-VJLvspwpzo</guid>
       <pubDate>Fri, 09 Oct 2026 15:12:58 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1009/38/08/3808ddd2cda804609d6e0de2d24dca72.m4a?auth_key=1798919248-JaZOu87F-0-7d830870b23d2a6f1f3ded21e28dedaa" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1009/38/08/3808ddd2cda804609d6e0de2d24dca72.m4a?auth_key=1798961494-CvHMASeM-0-4d756d1bdbfed9dcbfcc0cf784f3ba7b" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/VJLvspwpzo</link>
     </item>
@@ -702,7 +711,7 @@
       <description>20261008期：保险的免费服务会随时变化吗？</description>
       <guid isPermaLink="false">ttfm-4o6Qs9MeWd</guid>
       <pubDate>Thu, 08 Oct 2026 15:13:01 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1008/d5/df/d5dfde9a80c4286cff37581e656a638d.m4a?auth_key=1798919248-kwv1uP5Q-0-34fdd1bd0afc7379c4e5235b66dee84b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1008/d5/df/d5dfde9a80c4286cff37581e656a638d.m4a?auth_key=1798961494-1tQhhr7N-0-220676d24f86645e4c9f804e945482ee" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:34</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs9MeWd</link>
     </item>
@@ -711,7 +720,7 @@
       <description>20261007期：四缸车更换机油到底是多少升？</description>
       <guid isPermaLink="false">ttfm-6JW8s2Yyzd</guid>
       <pubDate>Wed, 07 Oct 2026 15:13:04 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1007/10/07/1007599dfa6315288bf5fa63feb5d121.m4a?auth_key=1798919248-OCmnwvNf-0-ed1e7196b5b72f85c80135bc1b01ef65" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1007/10/07/1007599dfa6315288bf5fa63feb5d121.m4a?auth_key=1798961494-YgGdfSOK-0-0a3dd256e09e5712d79158260d030122" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s2Yyzd</link>
     </item>
@@ -720,7 +729,7 @@
       <description>20261006期：新车的临时牌照去哪里办理？</description>
       <guid isPermaLink="false">ttfm-ZdRjs8yNpd</guid>
       <pubDate>Tue, 06 Oct 2026 15:12:34 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1006/ec/1d/ec1d4de82ae29c0c127dd12d60c27f31.m4a?auth_key=1798919248-HzItr3Jj-0-c96c87e4759644f680827fa97033ade4" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1006/ec/1d/ec1d4de82ae29c0c127dd12d60c27f31.m4a?auth_key=1798961494-4IfY1Nbk-0-8fc9d5b2439f84b5bc2de7d5380252ba" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs8yNpd</link>
     </item>
@@ -729,7 +738,7 @@
       <description>20261005期：四驱车的维修会比两驱的贵吗？</description>
       <guid isPermaLink="false">ttfm-3aMvs11m2J</guid>
       <pubDate>Mon, 05 Oct 2026 15:13:02 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1005/9a/c3/9ac392bbc2d77d592d4693982d33eaba.m4a?auth_key=1798919248-hb5JpQIR-0-360088dc81d8204cd9abc9c963124683" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1005/9a/c3/9ac392bbc2d77d592d4693982d33eaba.m4a?auth_key=1798961494-0SZJp0yu-0-7dbe31f925da2f21f5b17ae25411aee4" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:21</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/3aMvs11m2J</link>
     </item>
@@ -738,7 +747,7 @@
       <description>20261004期：平时怎么检测轮胎偏磨？</description>
       <guid isPermaLink="false">ttfm-ydkvsPPR3J</guid>
       <pubDate>Sun, 04 Oct 2026 15:12:49 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1004/54/84/54847a1fed34260cefdde6ae3d51990c.m4a?auth_key=1798919248-uTLh7R1q-0-63e1940847229b5c5ff2edefdbd1e34c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1004/54/84/54847a1fed34260cefdde6ae3d51990c.m4a?auth_key=1798961494-CJPooifb-0-97354b074a61b62b5c41542244124cfc" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPPR3J</link>
     </item>
@@ -747,7 +756,7 @@
       <description>20261003期：时间长了，玻璃膜会衰减吗？</description>
       <guid isPermaLink="false">ttfm-vdz8sOOBpa</guid>
       <pubDate>Sat, 03 Oct 2026 15:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1003/b7/25/b725b08c902ee5bcf7a72f21988d4e12.m4a?auth_key=1798919248-31Ao9ITf-0-e5a61e937e4493b6cc95ab9640892b11" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1003/b7/25/b725b08c902ee5bcf7a72f21988d4e12.m4a?auth_key=1798961494-Tj0X2wgk-0-12a9d4d89630e552986a7bc0ba2e2a3e" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOOBpa</link>
     </item>
@@ -756,7 +765,7 @@
       <description>20261002期：车灯的寿命取决于什么因素？</description>
       <guid isPermaLink="false">ttfm-4o6Qs99Erd</guid>
       <pubDate>Fri, 02 Oct 2026 15:12:35 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1002/0e/c0/0ec0c7c7d8a4772754600f6a18f3f31e.m4a?auth_key=1798919248-m5lLcytU-0-d0fd8de6cd1d2e6029deba08e2bb113b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1002/0e/c0/0ec0c7c7d8a4772754600f6a18f3f31e.m4a?auth_key=1798961494-BmmUHCE3-0-4456ba96cdd171e6d1f408ffc0fe02d9" type="audio/mp4" length="0"/>
       <itunes:duration>00:56:23</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs99Erd</link>
     </item>
@@ -765,7 +774,7 @@
       <description>20261001期：外地发生事故可以在当地维修吗？</description>
       <guid isPermaLink="false">ttfm-6JW8s22O6d</guid>
       <pubDate>Thu, 01 Oct 2026 15:12:35 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1001/73/b7/73b713f4001fba8033c3867c438da7af.m4a?auth_key=1798919248-ZEyQ4qKH-0-1cea3f58dd8e6fab87f8dbad9b307a16" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1001/73/b7/73b713f4001fba8033c3867c438da7af.m4a?auth_key=1798961494-TWOqVL7b-0-8dce33def8d8cd3eaff752a1e3ee8a2b" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s22O6d</link>
     </item>
@@ -774,7 +783,7 @@
       <description>20260930期：奥迪车的底盘胶套能单独更换？</description>
       <guid isPermaLink="false">ttfm-ZdRjs887Gd</guid>
       <pubDate>Wed, 30 Sep 2026 15:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0930/59/13/59133863d607d330c6b89f9ae75c5be9.m4a?auth_key=1798919248-ci8Z9TwS-0-2d1a38a3ec7329d18ba587ea5d040008" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0930/59/13/59133863d607d330c6b89f9ae75c5be9.m4a?auth_key=1798961494-NANhpjdD-0-a15a84285a7502d1097db35b340065c2" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs887Gd</link>
     </item>
@@ -783,7 +792,7 @@
       <description>20260929期：沃尔沃XC40是要上新款吗？</description>
       <guid isPermaLink="false">ttfm-0dGMsnnb0a</guid>
       <pubDate>Tue, 29 Sep 2026 15:13:04 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0929/c5/78/c5786ce0621affce89cb263b8111970e.m4a?auth_key=1798919248-42vvszCG-0-4dfc66b187a0959d1699604b44b6d715" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0929/c5/78/c5786ce0621affce89cb263b8111970e.m4a?auth_key=1798961494-w24pQ83g-0-f9f336b3cf76badbb1b05ecff15b250c" type="audio/mp4" length="0"/>
       <itunes:duration>00:55:24</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnnb0a</link>
     </item>
@@ -792,7 +801,7 @@
       <description>20260928期：混动的MPV综合续航能多少公里？</description>
       <guid isPermaLink="false">ttfm-PorqsvvxKd</guid>
       <pubDate>Mon, 28 Sep 2026 15:13:05 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0928/86/85/868576c7f02f3bbcb6ef30d91d26fa5f.m4a?auth_key=1798919248-bwsat08P-0-6e30c41614ca317c87ffc48c890a7406" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0928/86/85/868576c7f02f3bbcb6ef30d91d26fa5f.m4a?auth_key=1798961494-tOGM5hlH-0-eaaa030c8d79a26d5dc91a5a5841e3ca" type="audio/mp4" length="0"/>
       <itunes:duration>00:58:40</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PorqsvvxKd</link>
     </item>
@@ -801,7 +810,7 @@
       <description>20260927期：燃烧室的积碳应该如何清理</description>
       <guid isPermaLink="false">ttfm-eoxBsOOk5J</guid>
       <pubDate>Sun, 27 Sep 2026 15:13:48 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0927/b8/a7/b8a7fc25ab96abf73175590b5dfc510b.m4a?auth_key=1798919248-jlwj16d2-0-bf6857b555dfe06f7506cefee2b18525" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0927/b8/a7/b8a7fc25ab96abf73175590b5dfc510b.m4a?auth_key=1798961494-dPTBL7Us-0-7d52c8eabf8ea19c3bc3ff8d9dc4ce65" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/eoxBsOOk5J</link>
     </item>
@@ -810,7 +819,7 @@
       <description>20260926期：清洗内饰的药液是酸性还是碱性？</description>
       <guid isPermaLink="false">ttfm-PJQvsWW02d</guid>
       <pubDate>Sat, 26 Sep 2026 15:13:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0926/a8/34/a83420a1fb045a31f1a88befdbd886b3.m4a?auth_key=1798919248-ZSPHIlH3-0-c7d6fdb457a494f57ba0b1e02e8088de" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0926/a8/34/a83420a1fb045a31f1a88befdbd886b3.m4a?auth_key=1798961494-aCtsATN5-0-447ca81449168a3db641e20c04f65801" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:08</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PJQvsWW02d</link>
     </item>
@@ -819,7 +828,7 @@
       <description>20260925期：大众车的尾灯都是LED的吗？</description>
       <guid isPermaLink="false">ttfm-OdPXszzppd</guid>
       <pubDate>Fri, 25 Sep 2026 15:12:35 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0925/62/21/6221fe100f973fa2faba4ec603feb3bb.m4a?auth_key=1798919248-5jeoUkXr-0-9037abb70680c77d79105994c8245fdd" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0925/62/21/6221fe100f973fa2faba4ec603feb3bb.m4a?auth_key=1798961494-7vmtZr3I-0-7240ce673e73fa57e741820772813069" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:09</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/OdPXszzppd</link>
     </item>
@@ -828,7 +837,7 @@
       <description>20260924期：和外地车碰撞，必须得叫交警吗？</description>
       <guid isPermaLink="false">ttfm-ea8RsggmXd</guid>
       <pubDate>Thu, 24 Sep 2026 15:13:04 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0924/ef/47/ef47745fcc5e0188fa01f01b8a0a205e.m4a?auth_key=1798919248-GumMDOyz-0-72d9a5974b77e6cbe5f493f480fbf57b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0924/ef/47/ef47745fcc5e0188fa01f01b8a0a205e.m4a?auth_key=1798961494-kN6qneDd-0-31554b326951ce47f547013c4d195bd3" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsggmXd</link>
     </item>
@@ -837,7 +846,7 @@
       <description>20260923期：天窗一般多久清洗一次？</description>
       <guid isPermaLink="false">ttfm-Vob5sYYQBd</guid>
       <pubDate>Wed, 23 Sep 2026 15:13:29 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0923/08/cd/08cd86fe245a66dd5f103f56a5e2d8ca.m4a?auth_key=1798919248-44Qdst5S-0-510334995dcce9ae374ab7090bb22555" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0923/08/cd/08cd86fe245a66dd5f103f56a5e2d8ca.m4a?auth_key=1798961494-t9CPrrcZ-0-1b309896b1d324a8cba3f966f1046a31" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:10</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Vob5sYYQBd</link>
     </item>
@@ -846,7 +855,7 @@
       <description>20260922期：沃尔沃新电车都是电车制造平台吗？</description>
       <guid isPermaLink="false">ttfm-Oo5psrrWYd</guid>
       <pubDate>Tue, 22 Sep 2026 15:13:30 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0922/86/aa/86aafb9da26b4d3c72cb81718b61fd87.m4a?auth_key=1798919248-1vz0b8Ki-0-9bf9b8530126c368ab60f88169c203a9" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0922/86/aa/86aafb9da26b4d3c72cb81718b61fd87.m4a?auth_key=1798961494-QOgc0Hwq-0-42cfa8b15a8f83c3dde95b3386d864eb" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrrWYd</link>
     </item>
@@ -855,7 +864,7 @@
       <description>20260921期：钥匙被洗衣机洗了还能用吗？</description>
       <guid isPermaLink="false">ttfm-goqZsG1Xra</guid>
       <pubDate>Mon, 21 Sep 2026 15:13:01 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0921/9b/96/9b961bcdfc0ba75eb744f37a4a4b7979.m4a?auth_key=1798919248-KzcsKHxY-0-27c7fbe9a066ad494d72eae8e2d5a4c8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0921/9b/96/9b961bcdfc0ba75eb744f37a4a4b7979.m4a?auth_key=1798961494-HfiO4MRh-0-e600f82629b1a231c8d1ef3f5d235e03" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsG1Xra</link>
     </item>
@@ -864,7 +873,7 @@
       <description>20260920期：油性防冻液更换得清洗几次？</description>
       <guid isPermaLink="false">ttfm-YdY3sx3Rja</guid>
       <pubDate>Sun, 20 Sep 2026 15:12:50 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0920/48/a2/48a28dfa61e0fdeee5e0caccd677f181.m4a?auth_key=1798919248-PocmfsVw-0-ab5fc539bd721cdbc1fff78ce117ae07" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0920/48/a2/48a28dfa61e0fdeee5e0caccd677f181.m4a?auth_key=1798961494-gs367V30-0-46ad4b6dd3e2bacb328ba3890d19ca67" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sx3Rja</link>
     </item>
@@ -873,7 +882,7 @@
       <description>20260919期：车内饰大概多久清洗一次？</description>
       <guid isPermaLink="false">ttfm-7oZbsW9Glo</guid>
       <pubDate>Sat, 19 Sep 2026 15:13:19 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0919/b0/ee/b0eecd24dfa5dd4992b7ea19199c37c7.m4a?auth_key=1798919248-Fbz4Z7Mn-0-cecc4224666303863f75c18c8bf9f8a0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0919/b0/ee/b0eecd24dfa5dd4992b7ea19199c37c7.m4a?auth_key=1798961494-Gt00TbOW-0-5efcf5b70686d5b30951aa8d27b8b21a" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:06</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/7oZbsW9Glo</link>
     </item>
@@ -882,7 +891,7 @@
       <description>20260918期：上汽奥迪所有的车都能自动关门吗？</description>
       <guid isPermaLink="false">ttfm-kdjgsjyp1o</guid>
       <pubDate>Fri, 18 Sep 2026 15:13:03 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0918/98/68/986883ea5bfe5c4d82b9ca58fc7280a4.m4a?auth_key=1798919248-arUKCcP9-0-ebee00d80962a18b780e3d2515e4aed8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0918/98/68/986883ea5bfe5c4d82b9ca58fc7280a4.m4a?auth_key=1798961494-5gyu39ag-0-30afd8ad08f1ad7e9d015b5e54bb49d3" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjyp1o</link>
     </item>
@@ -891,7 +900,7 @@
       <description>20260917期：交强险理赔，还会涨价吗？</description>
       <guid isPermaLink="false">ttfm-QdBWs0v1Bo</guid>
       <pubDate>Thu, 17 Sep 2026 15:12:35 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0917/18/3f/183f770c42f1ad5f98a9f297fe393027.m4a?auth_key=1798919248-rjJ4n2Z2-0-4d09a891967ace13c9488474e5b1aff1" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0917/18/3f/183f770c42f1ad5f98a9f297fe393027.m4a?auth_key=1798961494-yRRjFshi-0-226a07cc57d06f47ea9cbefc0d6db247" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QdBWs0v1Bo</link>
     </item>
@@ -900,18 +909,9 @@
       <description>20260916期：老车值得整备收藏吗？</description>
       <guid isPermaLink="false">ttfm-zJeWsWB1Bo</guid>
       <pubDate>Wed, 16 Sep 2026 15:12:35 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0916/b2/74/b274af72dd9379437aad4508139452bc.m4a?auth_key=1798919248-SqFrnQTp-0-79abaf66f54e9d1a30fe9060e0d101c3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0916/b2/74/b274af72dd9379437aad4508139452bc.m4a?auth_key=1798961494-4VLJe4It-0-7d686f877827faa2f836d5404f52f515" type="audio/mp4" length="0"/>
       <itunes:duration>01:00:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsWB1Bo</link>
-    </item>
-    <item>
-      <title>20260915期：沃尔沃老车机能更新到最新样本吗？</title>
-      <description>20260915期：沃尔沃老车机能更新到最新样本吗？</description>
-      <guid isPermaLink="false">ttfm-eaVrsAX5La</guid>
-      <pubDate>Tue, 15 Sep 2026 15:13:04 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0915/02/5c/025c2242b2eed4170b9476ffaf2ed52e.m4a?auth_key=1798919248-Q3OoiNad-0-155af4264ae0cd75daf25eab79ab5be1" type="audio/mp4" length="0"/>
-      <itunes:duration>01:00:07</itunes:duration>
-      <link>https://mobile.tingtingfm.com/v3/vod/2/eaVrsAX5La</link>
     </item>
   </channel>
 </rss>
