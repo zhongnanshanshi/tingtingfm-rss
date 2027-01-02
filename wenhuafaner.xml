@@ -11,14 +11,23 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner><itunes:name>北京新闻广播FM94.5/AM828</itunes:name></itunes:owner>
-    <lastBuildDate>Sat, 02 Jan 2027 04:54:33 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:49:34 +0800</lastBuildDate>
     <generator>tingtingfm-rss</generator>
+    <item>
+      <title>20270102期：文化范儿</title>
+      <description>20270102期：文化范儿</description>
+      <guid isPermaLink="false">ttfm-0dGMsnxN8a</guid>
+      <pubDate>Sat, 02 Jan 2027 15:12:35 +0800</pubDate>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2027/0102/cf/34/cf34f26c814fb0c9ea4410fba38940dc.m4a?auth_key=1799740173-DYhjy55t-0-b079567ceef6d9373232628efccbad5b" type="audio/mp4" length="0"/>
+      <itunes:duration>00:45:42</itunes:duration>
+      <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnxN8a</link>
+    </item>
     <item>
       <title>20270101期：文化范儿</title>
       <description>20270101期：文化范儿</description>
       <guid isPermaLink="false">ttfm-Oo5psrL0Bd</guid>
       <pubDate>Fri, 01 Jan 2027 15:12:36 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2027/0101/ee/2f/ee2f0311a4758a72c61b8be87b0ef226.m4a?auth_key=1799700872-RWP1x7G2-0-82bfd11d92a1bf1d01b518b193433519" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2027/0101/ee/2f/ee2f0311a4758a72c61b8be87b0ef226.m4a?auth_key=1799740173-etIbTe10-0-71c9ae4f31195ca040ca429ddcf36103" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrL0Bd</link>
     </item>
@@ -27,7 +36,7 @@
       <description>20261231期：文化范儿</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6k3Ad</guid>
       <pubDate>Thu, 31 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1231/97/fe/97fe5e9e5a1292cd165c9e8d42f8b27c.m4a?auth_key=1799700872-m3jGHmsb-0-a3a2eb50ecc083c990d8199f189bf942" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1231/97/fe/97fe5e9e5a1292cd165c9e8d42f8b27c.m4a?auth_key=1799740173-8UNrq2If-0-4827e4bcbf9b71fb7484c424f8ee16b3" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:01</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6k3Ad</link>
     </item>
@@ -36,7 +45,7 @@
       <description>20261230期：文化范儿</description>
       <guid isPermaLink="false">ttfm-gay7s9qQEd</guid>
       <pubDate>Wed, 30 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1230/9d/9b/9d9bb9ad77ac9cc7998a7bf0de3ee11e.m4a?auth_key=1799700872-UlDPh6V5-0-65818d9c80a5aef193eb4764375b0b54" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1230/9d/9b/9d9bb9ad77ac9cc7998a7bf0de3ee11e.m4a?auth_key=1799740173-0GhfB0MG-0-bc3c0e2807db9ebbf7d4b725f4263d8f" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:00</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9qQEd</link>
     </item>
@@ -45,7 +54,7 @@
       <description>20261229期：《文化中国的青春岁月》（下）</description>
       <guid isPermaLink="false">ttfm-0dGMsnxBra</guid>
       <pubDate>Tue, 29 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1229/9b/db/9bdbb9bab013039efe1b7f424e695964.m4a?auth_key=1799700872-LeYqhnH1-0-ba94b25c6b4f302e54b5f29722e390af" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1229/9b/db/9bdbb9bab013039efe1b7f424e695964.m4a?auth_key=1799740173-EieYCoAS-0-c4b200bff7e92c361fcb275e83c0b086" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/0dGMsnxBra</link>
     </item>
@@ -54,7 +63,7 @@
       <description>20261228期：《文化中国的青春岁月》（上）</description>
       <guid isPermaLink="false">ttfm-MJmvseqZ8d</guid>
       <pubDate>Mon, 28 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1228/88/ad/88ade5f81b6716f7f09baea7b78abd9d.m4a?auth_key=1799700872-36SqdLs5-0-fbf06b7f202678619a9a04565b7eea0a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1228/88/ad/88ade5f81b6716f7f09baea7b78abd9d.m4a?auth_key=1799740173-OPGlMFSw-0-cedddb97ce5bd14f718a48d30f001952" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:27</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MJmvseqZ8d</link>
     </item>
@@ -63,7 +72,7 @@
       <description>20261227期：院士领航青春路《向阳而生，探索宇宙》</description>
       <guid isPermaLink="false">ttfm-QJgAsYvBro</guid>
       <pubDate>Sun, 27 Dec 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1227/8b/f8/8bf8fa762988a714b5ae3e4f80aa23f7.m4a?auth_key=1799700872-CndU4kAQ-0-d9f3ec5a125219e55d6fc7721f20b810" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1227/8b/f8/8bf8fa762988a714b5ae3e4f80aa23f7.m4a?auth_key=1799740173-9gwsbB5U-0-b770acbe82b5372f98fdc32a5a64d929" type="audio/mp4" length="0"/>
       <itunes:duration>00:49:50</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsYvBro</link>
     </item>
@@ -72,7 +81,7 @@
       <description>20261226期：红楼梦中人：回忆安雯（精编版）</description>
       <guid isPermaLink="false">ttfm-kdjgsjM9wo</guid>
       <pubDate>Sat, 26 Dec 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1226/59/c9/59c9ecc841303242c0fad77c0f7431d4.m4a?auth_key=1799700872-gVudUl9v-0-fbf084bcfd331753ba34cacb9e128456" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1226/59/c9/59c9ecc841303242c0fad77c0f7431d4.m4a?auth_key=1799740173-HCEvQZID-0-3a60081eda1faf26b9ca473c6b56feb4" type="audio/mp4" length="0"/>
       <itunes:duration>00:50:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjM9wo</link>
     </item>
@@ -81,7 +90,7 @@
       <description>20261225期：对话中国音乐喜剧创始人侯乐天 ——看见音乐喜剧的万千脑洞</description>
       <guid isPermaLink="false">ttfm-3aMvs1E0lJ</guid>
       <pubDate>Fri, 25 Dec 2026 15:02:16 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1225/de/bf/debf9002a4a9dc2e9f70f133c6264dab.m4a?auth_key=1799700872-ExhYaqK0-0-ea92e893813b5ceb9575f9d2e15ae06a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1225/de/bf/debf9002a4a9dc2e9f70f133c6264dab.m4a?auth_key=1799740173-Us867na3-0-41d1b30aed4122acec4ddb8c00671c94" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:24</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/3aMvs1E0lJ</link>
     </item>
@@ -90,7 +99,7 @@
       <description>20261224期：文化范儿</description>
       <guid isPermaLink="false">ttfm-ydkvsPmOyJ</guid>
       <pubDate>Thu, 24 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1224/72/39/7239884c26ea8740ae96e2ddb98e328e.m4a?auth_key=1799700872-yf9ITQjR-0-17ecc9adfd14189a82f78c0b1ce29fe6" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1224/72/39/7239884c26ea8740ae96e2ddb98e328e.m4a?auth_key=1799740173-MoYC1qVV-0-830aadb6cdddbebc8ad44afbab2ca236" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:05</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ydkvsPmOyJ</link>
     </item>
@@ -99,7 +108,7 @@
       <description>20261223期：文化范儿</description>
       <guid isPermaLink="false">ttfm-ea8Rsg6Pgd</guid>
       <pubDate>Wed, 23 Dec 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1223/b0/e8/b0e8b3c2664317450daec4a256525630.m4a?auth_key=1799700872-1rW3aLYm-0-2f791864760fbdaa3afdaeb3f7f200ba" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1223/b0/e8/b0e8b3c2664317450daec4a256525630.m4a?auth_key=1799740173-Y3FXfxNz-0-0536b9519fdfe0dfdeeda9c038266c02" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8Rsg6Pgd</link>
     </item>
@@ -108,7 +117,7 @@
       <description>20261222期：八柱国和他们的时代——《西魏北周政权史研究》（下）</description>
       <guid isPermaLink="false">ttfm-Lo7PspY2Ra</guid>
       <pubDate>Tue, 22 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1222/44/1e/441ece0c78f3176350741beae7fad151.m4a?auth_key=1799700872-ARdeitH0-0-b3ad8e8611fc15228700e111c12912ac" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1222/44/1e/441ece0c78f3176350741beae7fad151.m4a?auth_key=1799740173-oeSaEYok-0-c7a57832de54428e527f114dc524479e" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Lo7PspY2Ra</link>
     </item>
@@ -117,7 +126,7 @@
       <description>20261221期：八柱国和他们的时代——《西魏北周政权史研究》（上）</description>
       <guid isPermaLink="false">ttfm-Rd1ZsP43go</guid>
       <pubDate>Mon, 21 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1221/02/ce/02cec140b5fca1a59001f7577b9dfe80.m4a?auth_key=1799700872-SWwWHx2P-0-463c195bfed951eb7123573d6c67636f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1221/02/ce/02cec140b5fca1a59001f7577b9dfe80.m4a?auth_key=1799740173-ssGAcgMp-0-d2ba5a49965086fe9006b135946b1a99" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:45</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsP43go</link>
     </item>
@@ -126,7 +135,7 @@
       <description>20261220期：山水入江湖：专访央美《影之刃零》地图创作团队（下）</description>
       <guid isPermaLink="false">ttfm-xJvKsb56Rd</guid>
       <pubDate>Sun, 20 Dec 2026 15:12:21 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1220/e2/4a/e24a9d2ffb07c2f5763e1eece94e8bb3.m4a?auth_key=1799700872-T6rC3pK4-0-f7bb637706614ca808e854860a599c83" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1220/e2/4a/e24a9d2ffb07c2f5763e1eece94e8bb3.m4a?auth_key=1799740173-r6V7ysZo-0-544cfe05d68ddf6263ea7c658ed4cdb5" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:42</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xJvKsb56Rd</link>
     </item>
@@ -135,7 +144,7 @@
       <description>20261219期：山水入江湖：专访央美《影之刃零》地图创作团队（上）</description>
       <guid isPermaLink="false">ttfm-goqZsG2qwa</guid>
       <pubDate>Sat, 19 Dec 2026 15:12:21 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1219/62/91/6291c382b65f7da09c3e1a049d466037.m4a?auth_key=1799700872-koVX9J8v-0-30115af46d29e3f516fa8d2862dd1cf0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1219/62/91/6291c382b65f7da09c3e1a049d466037.m4a?auth_key=1799740173-Am6ckx5B-0-9ccdbaf0489f7a6a55c0123c5ef96bb8" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsG2qwa</link>
     </item>
@@ -144,7 +153,7 @@
       <description>20261218期：山河入玉，传承与创新——对话岫岩玉雕国家级非遗代表性传承人唐帅</description>
       <guid isPermaLink="false">ttfm-zJeWsWl1xo</guid>
       <pubDate>Fri, 18 Dec 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1218/82/43/8243639402e352fc9b8f1d88210d1588.m4a?auth_key=1799700872-vJ9Cexhd-0-4503c3a3f084a2da0de4f0ce5ea8c84c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1218/82/43/8243639402e352fc9b8f1d88210d1588.m4a?auth_key=1799740173-BkydEHlh-0-f8b2671216834fe632f640f77f4bfcc2" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:23</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsWl1xo</link>
     </item>
@@ -153,7 +162,7 @@
       <description>20261217期：《一朝二三事》—五十个关键词读懂中国史（下）</description>
       <guid isPermaLink="false">ttfm-kdjgsjY5Ko</guid>
       <pubDate>Thu, 17 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1217/49/ba/49ba347d1da6ff4e830fc6cffa8e836e.m4a?auth_key=1799700872-O99Em54p-0-f4371e84b64eadc412f852d6785e8fd7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1217/49/ba/49ba347d1da6ff4e830fc6cffa8e836e.m4a?auth_key=1799740173-MyD2JeKX-0-1afa10ca15204f7fe29ee7011df6e6e0" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:00</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjY5Ko</link>
     </item>
@@ -162,7 +171,7 @@
       <description>20261216期：《一朝二三事》—五十个关键词读懂中国史（上）</description>
       <guid isPermaLink="false">ttfm-5aOXs1xxKJ</guid>
       <pubDate>Wed, 16 Dec 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1216/b5/b5/b5b5c6bc98256818dbe3e2e3413e5bfd.m4a?auth_key=1799700872-qtjYJCWo-0-342d53dc8210cacc21f85cacf0839de5" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1216/b5/b5/b5b5c6bc98256818dbe3e2e3413e5bfd.m4a?auth_key=1799740173-PKoqGwOD-0-0e3644b7b016ddfd4ec8e37de174ce33" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:00</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs1xxKJ</link>
     </item>
@@ -171,7 +180,7 @@
       <description>20261215期：《关公封神记》——从败军之将到万能之神（下）</description>
       <guid isPermaLink="false">ttfm-Porqsv0Qed</guid>
       <pubDate>Tue, 15 Dec 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1215/08/d2/08d2925c1c43555e213f6810119ee79a.m4a?auth_key=1799700872-vblkSRz2-0-280b31890264f4c5b0a1a621b34b8241" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1215/08/d2/08d2925c1c43555e213f6810119ee79a.m4a?auth_key=1799740173-aXUc4EiE-0-cd561123843d0155117e5672f5afecd4" type="audio/mp4" length="0"/>
       <itunes:duration>00:36:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Porqsv0Qed</link>
     </item>
@@ -180,7 +189,7 @@
       <description>20261214期：《关公封神记》——从败军之将到万能之神（上）</description>
       <guid isPermaLink="false">ttfm-ndKes1nBva</guid>
       <pubDate>Mon, 14 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1214/10/63/10631cd0c1619360f9599cce18adf7c6.m4a?auth_key=1799700872-bg2SkctA-0-f5de9c1303a226593bd448896982e52a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1214/10/63/10631cd0c1619360f9599cce18adf7c6.m4a?auth_key=1799740173-xdWg9VgN-0-d8835a1f2451f344b9761a50427aca4b" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:17</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1nBva</link>
     </item>
@@ -189,7 +198,7 @@
       <description>20261213期：从乱世走来的皇帝：赵匡胤（下）</description>
       <guid isPermaLink="false">ttfm-ZdRjs8wXld</guid>
       <pubDate>Sun, 13 Dec 2026 15:12:23 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1213/4e/b5/4eb5f2665b947b4ce9b7c9cd8704fdc3.m4a?auth_key=1799700872-lKZJm9b1-0-588d560999b4c7733b3aa5f0bd4cabcc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1213/4e/b5/4eb5f2665b947b4ce9b7c9cd8704fdc3.m4a?auth_key=1799740173-WHbmRW3a-0-f7283349c68785d29b82dff2dcf24c16" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs8wXld</link>
     </item>
@@ -198,7 +207,7 @@
       <description>20261212期：从乱世走来的皇帝：赵匡胤（上）</description>
       <guid isPermaLink="false">ttfm-Oo5psrVegd</guid>
       <pubDate>Sat, 12 Dec 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1212/e2/f2/e2f2ae1665a2e34b1d8c093b9fe74339.m4a?auth_key=1799700872-goYYvoSx-0-a462456bb531013f1120d4e95ccddedf" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1212/e2/f2/e2f2ae1665a2e34b1d8c093b9fe74339.m4a?auth_key=1799740173-IyYNxKpu-0-44b83c91d5e2e319da4acbc7567ab55e" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrVegd</link>
     </item>
@@ -207,7 +216,7 @@
       <description>20261211期：对话《家有儿女》姥姥扮演者孙桂田</description>
       <guid isPermaLink="false">ttfm-9onZsWVjzo</guid>
       <pubDate>Fri, 11 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1211/84/1b/841b5656e4fcd607b7b67578c04ac29b.m4a?auth_key=1799700872-SB3HWPG1-0-18b291825c7a5399af3e9a7c6da9809c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1211/84/1b/841b5656e4fcd607b7b67578c04ac29b.m4a?auth_key=1799740173-MBjFvndg-0-d566c58e378c9e8f8324e3107b64da16" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:23</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/9onZsWVjzo</link>
     </item>
@@ -216,7 +225,7 @@
       <description>20261210期：《不与天下州府同》——宋代四川的“另类”文化（下）</description>
       <guid isPermaLink="false">ttfm-YdY3sx0y3a</guid>
       <pubDate>Thu, 10 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1210/da/25/da256cf4211ed69a47d4d75fe63e359b.m4a?auth_key=1799700872-OupyYnYh-0-207df58b7e65eb57299cae73734b20cb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1210/da/25/da256cf4211ed69a47d4d75fe63e359b.m4a?auth_key=1799740173-a2uNmO4r-0-83d0a82c264ef56dc1b43988d0144e13" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/YdY3sx0y3a</link>
     </item>
@@ -225,7 +234,7 @@
       <description>20261209期：《不与天下州府同》——宋代四川的“另类”文化（上）</description>
       <guid isPermaLink="false">ttfm-ZoAws1G33J</guid>
       <pubDate>Wed, 09 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1209/60/0f/600fb059cb24e9487e6006d75bf96dfd.m4a?auth_key=1799700872-6eA8p9LN-0-453b063cae3daf54788a95de00d01471" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1209/60/0f/600fb059cb24e9487e6006d75bf96dfd.m4a?auth_key=1799740173-NnZMbig6-0-72412fe7e29643ff9d9469fbd2505666" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:27</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1G33J</link>
     </item>
@@ -234,7 +243,7 @@
       <description>20261208期：《开山令》——陈近南与天地会（下）</description>
       <guid isPermaLink="false">ttfm-goqZsGOvRa</guid>
       <pubDate>Tue, 08 Dec 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1208/6b/d2/6bd21a0f56911c546d2500c1a6758464.m4a?auth_key=1799700872-yhTh6X8W-0-4517976d6f73371805964b7d04e1d1ab" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1208/6b/d2/6bd21a0f56911c546d2500c1a6758464.m4a?auth_key=1799740173-5aMlGH99-0-1ca5207c0e46fc9bca93ff473dc4a38e" type="audio/mp4" length="0"/>
       <itunes:duration>00:33:55</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/goqZsGOvRa</link>
     </item>
@@ -243,7 +252,7 @@
       <description>20261207期：《开山令》——陈近南与天地会（上）</description>
       <guid isPermaLink="false">ttfm-ea8RsgDZ4d</guid>
       <pubDate>Mon, 07 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1207/62/6e/626e14e8662ef0ea002d8d7ee92d0268.m4a?auth_key=1799700872-GaAfHHg2-0-11558cb4fe02307537a843544c1eda3f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1207/62/6e/626e14e8662ef0ea002d8d7ee92d0268.m4a?auth_key=1799740173-XKiT3DEO-0-cea83e6bdff9672b1a3fa78fb0f59f07" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:56</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsgDZ4d</link>
     </item>
@@ -252,7 +261,7 @@
       <description>20261206期：回望蓝星：专访《窗外是蓝星》主创（下）</description>
       <guid isPermaLink="false">ttfm-Vob5sYX1gd</guid>
       <pubDate>Sun, 06 Dec 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1206/15/8b/158b97f46c85e20d93ce84d2a240f312.m4a?auth_key=1799700872-6Do5MuoU-0-611d804866757e6d3cda3d5a506f3173" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1206/15/8b/158b97f46c85e20d93ce84d2a240f312.m4a?auth_key=1799740173-dbXrObqc-0-5f5a27db90938dfbf5e5979888b058f2" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Vob5sYX1gd</link>
     </item>
@@ -261,7 +270,7 @@
       <description>20261205期：回望蓝星：专访《窗外是蓝星》主创（上）</description>
       <guid isPermaLink="false">ttfm-ZdRjs8mM3d</guid>
       <pubDate>Sat, 05 Dec 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1205/f1/e1/f1e138370363a11837ec0410bcb04d1a.m4a?auth_key=1799700872-kFvXVM6w-0-58943cc5074366da45973078debfb547" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1205/f1/e1/f1e138370363a11837ec0410bcb04d1a.m4a?auth_key=1799740173-GAzvnq4T-0-7843866e4059d3fb6cab795e4c00bd55" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:36</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs8mM3d</link>
     </item>
@@ -270,7 +279,7 @@
       <description>20261204期：《立秋》——秋声里的时代长卷（下）</description>
       <guid isPermaLink="false">ttfm-Oo5psrMmLd</guid>
       <pubDate>Fri, 04 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1204/f4/f7/f4f71474fe0c0dd8751b186bf008f12a.m4a?auth_key=1799700872-V96f0lR6-0-b4cc7c0348579ee6997db358026aa93a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1204/f4/f7/f4f71474fe0c0dd8751b186bf008f12a.m4a?auth_key=1799740173-LsDXvZ1w-0-c7de909ae5b5b0b0d213bb1b426a6f40" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrMmLd</link>
     </item>
@@ -279,7 +288,7 @@
       <description>20261203期：《立秋》——秋声里的时代长卷（上）</description>
       <guid isPermaLink="false">ttfm-ZJ3esK1QAo</guid>
       <pubDate>Thu, 03 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1203/c2/56/c2563dc0f04a42cbf714b74c1f73ad8b.m4a?auth_key=1799700872-AWiXCAav-0-089fd62a6420ba0090b0da7da73719da" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1203/c2/56/c2563dc0f04a42cbf714b74c1f73ad8b.m4a?auth_key=1799740173-ZkCTKjaG-0-e7ff5979b95efa8cf2e04817ad2f4fa9" type="audio/mp4" length="0"/>
       <itunes:duration>00:39:16</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esK1QAo</link>
     </item>
@@ -288,7 +297,7 @@
       <description>20261202期：《京剧大师程砚秋》——一代宗师的风骨与回响（下）</description>
       <guid isPermaLink="false">ttfm-ndKes1YpKa</guid>
       <pubDate>Wed, 02 Dec 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1202/65/08/65084137abfed5a737e48655157ae38e.m4a?auth_key=1799700872-A6wZ0wGh-0-e12afb5b3c572e013202afc3eebfd5e7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1202/65/08/65084137abfed5a737e48655157ae38e.m4a?auth_key=1799740173-RKseDODq-0-aa42017cb08f29055efff55019bc98f6" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:24</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1YpKa</link>
     </item>
@@ -297,7 +306,7 @@
       <description>20261201期：《京剧大师程砚秋》——一代宗师的风骨与回响（上）</description>
       <guid isPermaLink="false">ttfm-gay7s9E99d</guid>
       <pubDate>Tue, 01 Dec 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1201/8a/9f/8a9f958cc2495f1f39143bcce3022943.m4a?auth_key=1799700872-5WzocWiE-0-3d53477a7c1a3ce99b478d12634a6804" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1201/8a/9f/8a9f958cc2495f1f39143bcce3022943.m4a?auth_key=1799740173-65U3Pt1C-0-03c6f60840eb48cd83aa2dd44113336e" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:27</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9E99d</link>
     </item>
@@ -306,7 +315,7 @@
       <description>20261130期：《小苗电台》：守护少年精神家园</description>
       <guid isPermaLink="false">ttfm-5aOXs1AR1J</guid>
       <pubDate>Mon, 30 Nov 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1130/07/94/0794a7f913fd7507585ee4d217b6b037.m4a?auth_key=1799700872-Tm92iye9-0-33ecf3635bc0542e8810da9ec84fa979" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1130/07/94/0794a7f913fd7507585ee4d217b6b037.m4a?auth_key=1799740173-kSVorQKV-0-ef8726444761582d80bb8939acc77642" type="audio/mp4" length="0"/>
       <itunes:duration>00:36:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs1AR1J</link>
     </item>
@@ -315,7 +324,7 @@
       <description>20261129期：北大红楼读书会：探寻中国共产主义运动源头</description>
       <guid isPermaLink="false">ttfm-pdpvsGrRka</guid>
       <pubDate>Sun, 29 Nov 2026 15:12:21 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1129/1d/a7/1da7fd42b29d3c5af4e68b3502d424d8.m4a?auth_key=1799700872-mCAjQ49W-0-32406cf353c4d2a27f24bb9eb1401c96" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1129/1d/a7/1da7fd42b29d3c5af4e68b3502d424d8.m4a?auth_key=1799740173-kReghmUs-0-7017629818d3fdcd54eef4724df9d362" type="audio/mp4" length="0"/>
       <itunes:duration>00:50:35</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/pdpvsGrRka</link>
     </item>
@@ -324,7 +333,7 @@
       <description>20261128期：《瞳中剑》——用未来科技解大唐诡谜，以贞观风骨破末世疑云</description>
       <guid isPermaLink="false">ttfm-Vob5sYXkxd</guid>
       <pubDate>Sat, 28 Nov 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/audio/radio/2026/1218/49/7f/497fced2e0f7f436763052cea387212d.m4a?auth_key=1799700872-buEpxtUT-0-2e1f4f1a815693e5d25bfb50b96efbff" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/audio/radio/2026/1218/49/7f/497fced2e0f7f436763052cea387212d.m4a?auth_key=1799740173-UEWGl6jy-0-0cff5e32ad5a9d65a03539b1448f1165" type="audio/mp4" length="0"/>
       <itunes:duration>00:52:24</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Vob5sYXkxd</link>
     </item>
@@ -333,7 +342,7 @@
       <description>20261127期：对话蒙古族音乐人孟和</description>
       <guid isPermaLink="false">ttfm-3aMvs1xmrJ</guid>
       <pubDate>Fri, 27 Nov 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1127/36/29/3629dc899183a2add1efe10b8dbbcfb4.m4a?auth_key=1799700872-DIVEYrbb-0-dac569aa102db2b98d85a6bc643dabb7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1127/36/29/3629dc899183a2add1efe10b8dbbcfb4.m4a?auth_key=1799740173-kHSmMwnr-0-73e8f9c55ab317b60f9c55415a8615f5" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/3aMvs1xmrJ</link>
     </item>
@@ -342,7 +351,7 @@
       <description>20261126期：《即见君子：我们的良师益友》——跨越古今的精神回响（下）</description>
       <guid isPermaLink="false">ttfm-vdz8sO0GXa</guid>
       <pubDate>Thu, 26 Nov 2026 15:01:20 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1126/d1/6c/d16c3e2c6c6bef926b6eac31b82e4d06.m4a?auth_key=1799700872-YeYkk1WZ-0-a1d0bdfdb3eb6d4b087021af496dd36b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1126/d1/6c/d16c3e2c6c6bef926b6eac31b82e4d06.m4a?auth_key=1799740173-4I0bGIoQ-0-4ea6a986b622e3211fc0d37243c50010" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:26</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sO0GXa</link>
     </item>
@@ -351,7 +360,7 @@
       <description>20261125期：《即见君子：我们的良师益友》——跨越古今的精神回响（上）</description>
       <guid isPermaLink="false">ttfm-ea8RsgKBwd</guid>
       <pubDate>Wed, 25 Nov 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1125/08/3a/083a36e9a26f9867c284c34e67e9c791.m4a?auth_key=1799700872-CIp8foOw-0-b96c7c0fa68a094a4ccc2b4711e5d258" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1125/08/3a/083a36e9a26f9867c284c34e67e9c791.m4a?auth_key=1799740173-N1ZAv5R8-0-761b83dd0cc036975ccc9903ca351660" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:15</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsgKBwd</link>
     </item>
@@ -360,7 +369,7 @@
       <description>20261124期：《红砖楼》——在反抗虚无中寻找人生的可能（下）</description>
       <guid isPermaLink="false">ttfm-Rd1ZsP10eo</guid>
       <pubDate>Tue, 24 Nov 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1124/f4/bf/f4bf5c5bf2512be62a0128367ea49ada.m4a?auth_key=1799700872-QqfAlxWt-0-6f18d36741abb107d5d406a99ee3f602" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1124/f4/bf/f4bf5c5bf2512be62a0128367ea49ada.m4a?auth_key=1799740173-Tbrfz4ol-0-63b7772a3a342b50eddc113920ec7a7b" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsP10eo</link>
     </item>
@@ -369,7 +378,7 @@
       <description>20261123期：《红砖楼》——在反抗虚无中寻找人生的可能（上）</description>
       <guid isPermaLink="false">ttfm-ZoAws1q8ZJ</guid>
       <pubDate>Mon, 23 Nov 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1123/f4/41/f441514a69091efc989226b895a30f8a.m4a?auth_key=1799700872-bjUDuiYr-0-50dc4640fd391f88e0e5f0066e418fee" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1123/f4/41/f441514a69091efc989226b895a30f8a.m4a?auth_key=1799740173-3brGJjIo-0-83e40d597651018d3cfe6809ab11d775" type="audio/mp4" length="0"/>
       <itunes:duration>00:39:12</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1q8ZJ</link>
     </item>
@@ -378,7 +387,7 @@
       <description>20261122期：山河无恙，记忆有声：抗战老兵口述纪实（下）</description>
       <guid isPermaLink="false">ttfm-xJvKsbjX6d</guid>
       <pubDate>Sun, 22 Nov 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1122/d7/30/d73089c1ae4697f191753d5bb2ab930d.m4a?auth_key=1799700872-KvOxuJnq-0-632906f3805f7bfbd1475021f85d1335" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1122/d7/30/d73089c1ae4697f191753d5bb2ab930d.m4a?auth_key=1799740173-1zFWnlGZ-0-81371f3a76ef51f65bd250fc1452fa67" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xJvKsbjX6d</link>
     </item>
@@ -387,7 +396,7 @@
       <description>20261121期：山河无恙，记忆有声：抗战老兵口述纪实（上）</description>
       <guid isPermaLink="false">ttfm-pdpvsGPEPa</guid>
       <pubDate>Sat, 21 Nov 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1121/62/03/6203b197ab6abed4a10ddc71815424b1.m4a?auth_key=1799700872-kKKOvtto-0-10365ae862f9bedc9e5e74164fd1be5a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1121/62/03/6203b197ab6abed4a10ddc71815424b1.m4a?auth_key=1799740173-jeki0gyD-0-4968a3c60a5862ae16c9704c9df5aa3d" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/pdpvsGPEPa</link>
     </item>
@@ -396,7 +405,7 @@
       <description>20261120期：对话北京皮影传承人韩冰</description>
       <guid isPermaLink="false">ttfm-zJeWsWVQGo</guid>
       <pubDate>Fri, 20 Nov 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1120/b9/c4/b9c405183e1b4cfe9708a553d28fd544.m4a?auth_key=1799700872-tsBm1a43-0-f7fa46127ff9d8e2f692893714cd7f98" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1120/b9/c4/b9c405183e1b4cfe9708a553d28fd544.m4a?auth_key=1799740173-29koSSLr-0-6ce11525e11463fbd6c741fdf50bb8aa" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/zJeWsWVQGo</link>
     </item>
@@ -405,7 +414,7 @@
       <description>20261119期：《终活：无国界病人2》——疾病也是一段逆旅（下）</description>
       <guid isPermaLink="false">ttfm-2d9esKjjbd</guid>
       <pubDate>Thu, 19 Nov 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1119/c9/24/c924761131e591cb93e1b2a84972cc0b.m4a?auth_key=1799700872-B8PNbrrn-0-2b4694a1f343998798bbb50e798ca1b0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1119/c9/24/c924761131e591cb93e1b2a84972cc0b.m4a?auth_key=1799740173-oi6GLenD-0-bef4405da1c03fa578783a199a227827" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/2d9esKjjbd</link>
     </item>
@@ -414,7 +423,7 @@
       <description>20261118期：《终活：无国界病人2》——疾病也是一段逆旅（上）</description>
       <guid isPermaLink="false">ttfm-5aOXs1e5yJ</guid>
       <pubDate>Wed, 18 Nov 2026 15:01:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1118/59/83/598367be6fc11d304f018cfef1acd803.m4a?auth_key=1799700872-XaebPdXZ-0-92b682ded66fb8a2f12b5fd228cadbd0" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1118/59/83/598367be6fc11d304f018cfef1acd803.m4a?auth_key=1799740173-91UQL6XY-0-4a5b6742e908733f71402ffeedc8919e" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:51</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs1e5yJ</link>
     </item>
@@ -423,7 +432,7 @@
       <description>20261117期：《走啊，去寻萤》——你见过真正的萤火虫吗？</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6rmjd</guid>
       <pubDate>Tue, 17 Nov 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1117/8b/74/8b7498eb63673b350991ce631f122e9f.m4a?auth_key=1799700872-bMCjNBQC-0-24313fa335adf4e6fcf30fd7363a4a89" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1117/8b/74/8b7498eb63673b350991ce631f122e9f.m4a?auth_key=1799740173-Q53PmRFm-0-cf0d854b23c33a0f77ab2ecf590195ec" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:11</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6rmjd</link>
     </item>
@@ -432,7 +441,7 @@
       <description>20261116期：《漫步哥本哈根》——褪去网红打卡滤镜，看见童话之城真实的生活美学</description>
       <guid isPermaLink="false">ttfm-ndKes19Nwa</guid>
       <pubDate>Mon, 16 Nov 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1116/d9/cd/d9cd192fafa18b413dfbfd5bec069e77.m4a?auth_key=1799700872-CymGWLrw-0-734760aabf27226c80ee0868cc4c698a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1116/d9/cd/d9cd192fafa18b413dfbfd5bec069e77.m4a?auth_key=1799740173-jicle5BF-0-5b447d2ecd97d08c8ac44ed5ed0df058" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes19Nwa</link>
     </item>
@@ -441,7 +450,7 @@
       <description>20261115期：古燕重光：探秘北京考古新发现（下）</description>
       <guid isPermaLink="false">ttfm-ZdRjs8pArd</guid>
       <pubDate>Sun, 15 Nov 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1115/44/0d/440d5a9608eb1819256a5c4faefff5d7.m4a?auth_key=1799700872-uR9EpXDa-0-9d4775c641a7ab178963cd0921ef22dd" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1115/44/0d/440d5a9608eb1819256a5c4faefff5d7.m4a?auth_key=1799740173-pGgQwKBL-0-1166cf8591c48e65ab2c722b871083eb" type="audio/mp4" length="0"/>
       <itunes:duration>00:50:48</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs8pArd</link>
     </item>
@@ -450,7 +459,7 @@
       <description>20261114期：古燕重光：探秘北京考古新发现（上）</description>
       <guid isPermaLink="false">ttfm-xJvKsbjq7d</guid>
       <pubDate>Sat, 14 Nov 2026 15:12:23 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1114/81/7a/817ae4182d5537a83388fe65f2a47869.m4a?auth_key=1799700872-3PujdlSw-0-cc12af2748b209b0121dd70e62d2c87f" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1114/81/7a/817ae4182d5537a83388fe65f2a47869.m4a?auth_key=1799740173-wERl7lLn-0-9a8b10fb7cd5328ce2cf34f9fbffa879" type="audio/mp4" length="0"/>
       <itunes:duration>00:49:32</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xJvKsbjq7d</link>
     </item>
@@ -459,7 +468,7 @@
       <description>20261113期：对话国家一级演员常玉红</description>
       <guid isPermaLink="false">ttfm-9onZsWLxno</guid>
       <pubDate>Fri, 13 Nov 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1113/e7/cb/e7cbb1a05041d9ccf392706118c068b2.m4a?auth_key=1799700872-bVwXhIL3-0-6f33b68e32550bbe7156023e294c2077" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1113/e7/cb/e7cbb1a05041d9ccf392706118c068b2.m4a?auth_key=1799740173-0NPu9Kzm-0-e25e495ebdd2113c35276d936321a069" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/9onZsWLxno</link>
     </item>
@@ -468,7 +477,7 @@
       <description>20261112期：《圣人的隐忧》——孔孟岂有隐哉？（下）</description>
       <guid isPermaLink="false">ttfm-QJgAsYb9vo</guid>
       <pubDate>Thu, 12 Nov 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1112/f7/dd/f7ddd57752804846008451dabbbe2b6f.m4a?auth_key=1799700872-3FGhAjGO-0-cffec801ce22c973aefdba7869630069" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1112/f7/dd/f7ddd57752804846008451dabbbe2b6f.m4a?auth_key=1799740173-ZXOHkSnX-0-18648e134be62f0e17b224efa89c2d99" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:16</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsYb9vo</link>
     </item>
@@ -477,7 +486,7 @@
       <description>20261111期：《圣人的隐忧》——孔孟岂有隐哉？（上）</description>
       <guid isPermaLink="false">ttfm-ZoAws1RxAJ</guid>
       <pubDate>Wed, 11 Nov 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1111/a6/67/a667461027f8d0ee213ab6ee36176476.m4a?auth_key=1799700872-ulUdyjbw-0-9841d0a2b4ba3d19f351c512f759d89e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1111/a6/67/a667461027f8d0ee213ab6ee36176476.m4a?auth_key=1799740173-mntLKfee-0-5142858847615fabe8da3ea9907a86e0" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws1RxAJ</link>
     </item>
@@ -486,7 +495,7 @@
       <description>20261110期：凸凹《浮生六记》——京西烟火，温暖苍茫大地（下）</description>
       <guid isPermaLink="false">ttfm-polrsLWwRJ</guid>
       <pubDate>Tue, 10 Nov 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1110/22/6c/226c57c2f525aefbf6edad5b3de0a79c.m4a?auth_key=1799700872-MwHt0NlP-0-efe14071ddb5c9f917f882881fa4ad62" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1110/22/6c/226c57c2f525aefbf6edad5b3de0a79c.m4a?auth_key=1799740173-PdnwboqE-0-76d684896d09a170169cb35a3cc00e56" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/polrsLWwRJ</link>
     </item>
@@ -495,7 +504,7 @@
       <description>20261109期：凸凹《浮生六记》——京西烟火，温暖苍茫大地（上）</description>
       <guid isPermaLink="false">ttfm-ea8Rsg79ed</guid>
       <pubDate>Mon, 09 Nov 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1109/ba/48/ba4848d35802e75cf9286373acfbf749.m4a?auth_key=1799700872-NcgQ7UrS-0-e31cf562ae53428ccd5213b2afa9b296" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1109/ba/48/ba4848d35802e75cf9286373acfbf749.m4a?auth_key=1799740173-ngCkBIMy-0-a3dbb17136f1f6159b447659cce10505" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:16</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8Rsg79ed</link>
     </item>
@@ -504,7 +513,7 @@
       <description>20261108期：共此灯烛光——谈《溥心畬与张大千》特展（下）</description>
       <guid isPermaLink="false">ttfm-6JW8s21mYd</guid>
       <pubDate>Sun, 08 Nov 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1108/a6/bb/a6bb3a99946ccfa918b59431a80e25e0.m4a?auth_key=1799700872-xdtvHmHz-0-2854e8a857a1d23263e982f48770d94c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1108/a6/bb/a6bb3a99946ccfa918b59431a80e25e0.m4a?auth_key=1799740173-zgbt2uTZ-0-3fcdb1a6680326c2e14644c2723453f1" type="audio/mp4" length="0"/>
       <itunes:duration>00:50:32</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s21mYd</link>
     </item>
@@ -513,7 +522,7 @@
       <description>20261107期：共此灯烛光——谈《溥心畬与张大千》特展（上）</description>
       <guid isPermaLink="false">ttfm-ZdRjs8jBzd</guid>
       <pubDate>Sat, 07 Nov 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1107/7b/60/7b60f950c94c8dbe33c9168750dd458e.m4a?auth_key=1799700872-sGlhL1I2-0-6d64418361ba68bfc3e721e9cb50a13d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1107/7b/60/7b60f950c94c8dbe33c9168750dd458e.m4a?auth_key=1799740173-6NntHePy-0-3f7bd986f283e8e8f10e6b8064d2031d" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:36</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs8jBzd</link>
     </item>
@@ -522,7 +531,7 @@
       <description>20261106期：对话曹氏风筝第三代传承人张蕾</description>
       <guid isPermaLink="false">ttfm-Oo5psrpMvd</guid>
       <pubDate>Fri, 06 Nov 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1106/59/19/591912f4b815fb9a3868604c8735b35e.m4a?auth_key=1799700872-PvY7c7tn-0-5354a3b43d89f66d4498ebbf4a3fd848" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1106/59/19/591912f4b815fb9a3868604c8735b35e.m4a?auth_key=1799740173-dqAirIQS-0-4c8c2bf3912a05eb28f9fe74ab7f2a52" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:02</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psrpMvd</link>
     </item>
@@ -531,7 +540,7 @@
       <description>20261105期：《青枝》——流年似水，我们如何挽留（下）</description>
       <guid isPermaLink="false">ttfm-xo4GsKb8xd</guid>
       <pubDate>Thu, 05 Nov 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1105/6d/3a/6d3a3c3bf85f401dd1128b7b000c407d.m4a?auth_key=1799700872-2qtsxeCB-0-52b059aab2ba549c6b6d75169df2396e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1105/6d/3a/6d3a3c3bf85f401dd1128b7b000c407d.m4a?auth_key=1799740173-hTNPP3Rt-0-5caec0821d382140b9f39960fc528d15" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:13</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsKb8xd</link>
     </item>
@@ -540,7 +549,7 @@
       <description>20261104期：《青枝》——流年似水，我们如何挽留（上）</description>
       <guid isPermaLink="false">ttfm-6JW8s21Agd</guid>
       <pubDate>Wed, 04 Nov 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1104/3f/d5/3fd55a269c31ee6f46974ee441ccbdc9.m4a?auth_key=1799700872-Noiau4jd-0-625828b50bda3989f841c724d5f71cbf" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1104/3f/d5/3fd55a269c31ee6f46974ee441ccbdc9.m4a?auth_key=1799740173-inPhKeBF-0-d2340065ef113adf49eefe1e994977aa" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6JW8s21Agd</link>
     </item>
@@ -549,7 +558,7 @@
       <description>20261103期：《物种之眼：达尔文传》——全面触摸达尔文非凡的生命旅程（下）</description>
       <guid isPermaLink="false">ttfm-MaXAs7OQpJ</guid>
       <pubDate>Tue, 03 Nov 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1103/a9/3a/a93aff39a8e5ab04f310ecbf7bb419ca.m4a?auth_key=1799700872-d4o4fGpu-0-608e11a390eb6e97d31331c51514f4ce" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1103/a9/3a/a93aff39a8e5ab04f310ecbf7bb419ca.m4a?auth_key=1799740173-UeiCXarO-0-81df5d835cb6f653ffe928e5d2e13573" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:04</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/MaXAs7OQpJ</link>
     </item>
@@ -558,7 +567,7 @@
       <description>20261102期：《物种之眼：达尔文传》——全面触摸达尔文非凡的生命旅程（上）</description>
       <guid isPermaLink="false">ttfm-5aOXs1jDEJ</guid>
       <pubDate>Mon, 02 Nov 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1102/2a/5a/2a5a12c819c1ce3766a1574418c8bab1.m4a?auth_key=1799700872-4L4mnkOi-0-b29bb50ca04d14dcf8434d066c310a2b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1102/2a/5a/2a5a12c819c1ce3766a1574418c8bab1.m4a?auth_key=1799740173-95vJgpru-0-0c8f8f1f1a635ebb7a07377d9e8c7662" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:53</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/5aOXs1jDEJ</link>
     </item>
@@ -567,7 +576,7 @@
       <description>20261101期：白塔寺旁本草香</description>
       <guid isPermaLink="false">ttfm-raEvsAXMeJ</guid>
       <pubDate>Sun, 01 Nov 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1101/a8/d6/a8d623dc99a6778e511c05a74726a37e.m4a?auth_key=1799700872-my4JM3Yi-0-6be333fc5da99b4909c40c00ee78f278" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1101/a8/d6/a8d623dc99a6778e511c05a74726a37e.m4a?auth_key=1799740173-VqZ0fkUr-0-32b6213e2899180e33c2ef1a08fb8508" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:36</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/raEvsAXMeJ</link>
     </item>
@@ -576,7 +585,7 @@
       <description>20261031期：白塔丹柿，秋日读懂京城博物馆文创</description>
       <guid isPermaLink="false">ttfm-Vob5sY9bld</guid>
       <pubDate>Sat, 31 Oct 2026 15:12:21 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1031/fb/ed/fbed9a83346bbb97652eecfaee4cecd2.m4a?auth_key=1799700872-W0sN83ib-0-a96bdb6f31e6795ad41b17fef41ce0fa" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1031/fb/ed/fbed9a83346bbb97652eecfaee4cecd2.m4a?auth_key=1799740173-DOZAkJ3r-0-c7265e5898b90ed54aafeedd9c3c7cc0" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:37</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Vob5sY9bld</link>
     </item>
@@ -585,7 +594,7 @@
       <description>20261030期：著名作曲家孟文豪——一把吉他开启的音乐人生</description>
       <guid isPermaLink="false">ttfm-ZdRjs8lvwd</guid>
       <pubDate>Fri, 30 Oct 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1030/4a/48/4a48d261f1578ec72f7910ad643dce20.m4a?auth_key=1799700872-8uMToTQN-0-c1830a6bbba24716a8230d1326cc6fb7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1030/4a/48/4a48d261f1578ec72f7910ad643dce20.m4a?auth_key=1799740173-5zRxVah8-0-243d68cc0be03b839151a0c997b3fed5" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:54</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs8lvwd</link>
     </item>
@@ -594,7 +603,7 @@
       <description>20261029期：当我们写这个时代的情义时，我们在写什么？（下）</description>
       <guid isPermaLink="false">ttfm-vdz8sOrpRa</guid>
       <pubDate>Thu, 29 Oct 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1029/78/5b/785b456e5fd83870abc771a713a05ca3.m4a?auth_key=1799700872-Nno2Lbqh-0-70f99f33032ba46d7ff6a7b2016c5fc7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1029/78/5b/785b456e5fd83870abc771a713a05ca3.m4a?auth_key=1799740173-AqkKJnFo-0-d12d4ad2150470ad931364cdc46550aa" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:50</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOrpRa</link>
     </item>
@@ -603,7 +612,7 @@
       <description>20261028期：当我们写这个时代的情义时，我们在写什么？（上）</description>
       <guid isPermaLink="false">ttfm-ea8Rsg3Q5d</guid>
       <pubDate>Wed, 28 Oct 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1028/43/48/4348bc93412cde8a7a3ddb8f0efb9153.m4a?auth_key=1799700872-dKqsVi66-0-831469ad96980532b5498aed95caaf55" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1028/43/48/4348bc93412cde8a7a3ddb8f0efb9153.m4a?auth_key=1799740173-5uikgrbe-0-694b76011386eb9fffa42b110d78a500" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:07</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8Rsg3Q5d</link>
     </item>
@@ -612,7 +621,7 @@
       <description>20261027期：《人杰》——李清照是怎么炼成的？（下）</description>
       <guid isPermaLink="false">ttfm-Rd1ZsPRZEo</guid>
       <pubDate>Tue, 27 Oct 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1027/9e/6c/9e6cd22333dbd26a1f82c35989c8b501.m4a?auth_key=1799700872-V5Pda6k2-0-8339c522df8460d6c440b8e05d807067" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1027/9e/6c/9e6cd22333dbd26a1f82c35989c8b501.m4a?auth_key=1799740173-m5YEo2Ga-0-0d2b46bc07f9c144ee228103881c1841" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Rd1ZsPRZEo</link>
     </item>
@@ -621,7 +630,7 @@
       <description>20261026期：《人杰》——李清照是怎么炼成的？（上）</description>
       <guid isPermaLink="false">ttfm-ZoAws126DJ</guid>
       <pubDate>Mon, 26 Oct 2026 15:02:16 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1026/8f/30/8f30720f3a0ad85eac03f3a6d952ba52.m4a?auth_key=1799700872-bjMaXqju-0-1e2aa0c3c06b7822d25fd5d8ed024d95" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1026/8f/30/8f30720f3a0ad85eac03f3a6d952ba52.m4a?auth_key=1799740173-RSpD8zdc-0-d13d5160149f83fef780b836ef01bcd7" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:26</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZoAws126DJ</link>
     </item>
@@ -630,7 +639,7 @@
       <description>20261025期：万里西行，重识玄奘（下）</description>
       <guid isPermaLink="false">ttfm-QdBWs043ro</guid>
       <pubDate>Sun, 25 Oct 2026 15:12:21 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1025/72/7c/727c5f04902ed39aa15d73f47d74d1aa.m4a?auth_key=1799700872-V68Embr0-0-1d072d2c12ba2bfc8645be296f21e476" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1025/72/7c/727c5f04902ed39aa15d73f47d74d1aa.m4a?auth_key=1799740173-i2GA5inM-0-5e19d99dc945f3efed8eb096667e027d" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:38</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QdBWs043ro</link>
     </item>
@@ -639,7 +648,7 @@
       <description>20261024期：万里西行，重识玄奘（上）</description>
       <guid isPermaLink="false">ttfm-pdpvsGgWya</guid>
       <pubDate>Sat, 24 Oct 2026 15:12:20 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1024/8b/75/8b75f49b4b192d904c60c761fae6a2ca.m4a?auth_key=1799700872-p30pAuEn-0-71df2211467f17212496252694a00607" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1024/8b/75/8b75f49b4b192d904c60c761fae6a2ca.m4a?auth_key=1799740173-jPkASb2y-0-198023fe6c116757e3b2cc270183038b" type="audio/mp4" length="0"/>
       <itunes:duration>00:50:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/pdpvsGgWya</link>
     </item>
@@ -648,7 +657,7 @@
       <description>20261023期：图像叙事 重构鲁迅经典—纪念鲁迅逝世90周年特别节目（下）</description>
       <guid isPermaLink="false">ttfm-Vob5sY9NLd</guid>
       <pubDate>Fri, 23 Oct 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1023/61/36/61363a687b04f5e670c0b45f5345cef8.m4a?auth_key=1799700872-j854nchb-0-f6dfd57fd426411ca1fb128bb8afc312" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1023/61/36/61363a687b04f5e670c0b45f5345cef8.m4a?auth_key=1799740173-YfaXUuno-0-bd3f36ca20b2861f97568384abbaaae3" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Vob5sY9NLd</link>
     </item>
@@ -657,7 +666,7 @@
       <description>20261022期：图像叙事 重构鲁迅经典—纪念鲁迅逝世90周年特别节目（上）</description>
       <guid isPermaLink="false">ttfm-2d9esKm2Ad</guid>
       <pubDate>Thu, 22 Oct 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1022/70/d3/70d3a71197c2432b7af10e4d8483bc7d.m4a?auth_key=1799700872-oOsIVtmD-0-87c84bfe6fd98b9551b47ca92495bf6e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1022/70/d3/70d3a71197c2432b7af10e4d8483bc7d.m4a?auth_key=1799740173-vrrbGJZH-0-02be0b0b273049ecdfb066b631683715" type="audio/mp4" length="0"/>
       <itunes:duration>00:39:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/2d9esKm2Ad</link>
     </item>
@@ -666,7 +675,7 @@
       <description>20261021期：《不完美传说》——B站百万UP主江无情首部溯源解谜书</description>
       <guid isPermaLink="false">ttfm-ZJ3esKVnQo</guid>
       <pubDate>Wed, 21 Oct 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1021/e7/29/e7298338f036721b30c37719571ec583.m4a?auth_key=1799700872-ID3JbHJl-0-efdbaf37a12804856988ef7d986073d8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1021/e7/29/e7298338f036721b30c37719571ec583.m4a?auth_key=1799740173-UDAQdBT2-0-ba5d4fbc5a81245fe031a79b36949027" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:22</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKVnQo</link>
     </item>
@@ -675,7 +684,7 @@
       <description>20261020期：文化范儿</description>
       <guid isPermaLink="false">ttfm-Ka2Ps6xGyd</guid>
       <pubDate>Tue, 20 Oct 2026 15:02:16 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1020/6e/a7/6ea7e5042b43a23a0e3646848368f147.m4a?auth_key=1799700872-4BbqxbNY-0-ec9023696e89f02c0e18f9baf4f85349" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1020/6e/a7/6ea7e5042b43a23a0e3646848368f147.m4a?auth_key=1799740173-ufupLTnU-0-d4741be47f43ee9102877ee60defa27f" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:33</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Ka2Ps6xGyd</link>
     </item>
@@ -684,7 +693,7 @@
       <description>20261019期：纪念鲁迅逝世90周年——从《朝花夕拾》中读懂鲁迅</description>
       <guid isPermaLink="false">ttfm-ndKes17WWa</guid>
       <pubDate>Mon, 19 Oct 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1019/5e/28/5e2891f1e4a5df95166c1c6591558a93.m4a?auth_key=1799700872-P1569YyK-0-fc15397d0619cbfd3723de000bdd33c7" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1019/5e/28/5e2891f1e4a5df95166c1c6591558a93.m4a?auth_key=1799740173-PAquO9Pj-0-ebb90689e774ad210f5f5d4e49043516" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:41</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes17WWa</link>
     </item>
@@ -693,7 +702,7 @@
       <description>20261018期：飞驰中年：对话作家刘阳子（下）</description>
       <guid isPermaLink="false">ttfm-vJ0PsMYGkJ</guid>
       <pubDate>Sun, 18 Oct 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1018/50/dc/50dc52793a02d2273f706a04b5019bc7.m4a?auth_key=1799700872-w1mlBFGt-0-9c87a2ec09cbe5c62ad14a0690ce429b" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1018/50/dc/50dc52793a02d2273f706a04b5019bc7.m4a?auth_key=1799740173-f88y2atp-0-0f2a2edb2a2aff6f68009d54caed2c71" type="audio/mp4" length="0"/>
       <itunes:duration>00:50:14</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vJ0PsMYGkJ</link>
     </item>
@@ -702,7 +711,7 @@
       <description>20261017期：飞驰中年：对话作家刘阳子（上）</description>
       <guid isPermaLink="false">ttfm-xJvKsbD8Pd</guid>
       <pubDate>Sat, 17 Oct 2026 15:12:20 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1017/7b/bd/7bbddffadce916e9221d5d1ef155e9cc.m4a?auth_key=1799700872-d7zr1q1i-0-470d33731e09681bccc767c2db806858" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1017/7b/bd/7bbddffadce916e9221d5d1ef155e9cc.m4a?auth_key=1799740173-H8s1L79S-0-676e74c2ce80c0f25462a815dab7bb6c" type="audio/mp4" length="0"/>
       <itunes:duration>00:49:17</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xJvKsbD8Pd</link>
     </item>
@@ -711,7 +720,7 @@
       <description>20261016期：《朝花夕拾》百年纪念版——跨越百年，读懂鲁迅的精神内核（下）</description>
       <guid isPermaLink="false">ttfm-7oZbsWMVDo</guid>
       <pubDate>Fri, 16 Oct 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1016/4b/dc/4bdcf6f31f1adddf6cd631379f000f54.m4a?auth_key=1799700872-4qFw0hOg-0-9c64185e28174d915052dce0d16fa43d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1016/4b/dc/4bdcf6f31f1adddf6cd631379f000f54.m4a?auth_key=1799740173-64GGNLZM-0-9935fef5a4feb88244e60fdb50b61472" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:59</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/7oZbsWMVDo</link>
     </item>
@@ -720,7 +729,7 @@
       <description>20261015期：《朝花夕拾》百年纪念版——跨越百年，读懂鲁迅的精神内核（上）</description>
       <guid isPermaLink="false">ttfm-xo4GsKQ9Xd</guid>
       <pubDate>Thu, 15 Oct 2026 15:02:16 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1015/e4/b3/e4b3c0799fc50223497ac798408ced28.m4a?auth_key=1799700872-Fh1kpvlx-0-5d775534cc19341e4c8687cc6cb4f629" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1015/e4/b3/e4b3c0799fc50223497ac798408ced28.m4a?auth_key=1799740173-P7XYU3HO-0-e08d1ed1d4615074de83c42dbb938244" type="audio/mp4" length="0"/>
       <itunes:duration>00:33:43</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/xo4GsKQ9Xd</link>
     </item>
@@ -729,7 +738,7 @@
       <description>20261014期：丰子恺和他的孩子们与猫</description>
       <guid isPermaLink="false">ttfm-kdjgsjwrAo</guid>
       <pubDate>Wed, 14 Oct 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1014/e8/ee/e8ee61cbed28ac8b8046f77d071b40d1.m4a?auth_key=1799700872-5io1mmcH-0-cd3eefa86ca575fd30f420e1be00cf96" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1014/e8/ee/e8ee61cbed28ac8b8046f77d071b40d1.m4a?auth_key=1799740173-edOHS6d7-0-ee2e897f1261af1df89f28d3a2ca2958" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:57</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/kdjgsjwrAo</link>
     </item>
@@ -738,7 +747,7 @@
       <description>20261013期：班固——一个人、一个家族与一个时代（下）</description>
       <guid isPermaLink="false">ttfm-qaN0swn3Xd</guid>
       <pubDate>Tue, 13 Oct 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1013/24/4a/244aeceb38de62afbd8fc068acbf865d.m4a?auth_key=1799700872-mC2xe1Hk-0-b22cc1d4810a9dce688be703e7f8d1eb" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1013/24/4a/244aeceb38de62afbd8fc068acbf865d.m4a?auth_key=1799740173-LPnOl90O-0-9e631e0c736faf4cee2d84d950c2939a" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/qaN0swn3Xd</link>
     </item>
@@ -747,7 +756,7 @@
       <description>20261012期：班固——一个人、一个家族与一个时代（上）</description>
       <guid isPermaLink="false">ttfm-Lo7PspvB8a</guid>
       <pubDate>Mon, 12 Oct 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1012/e8/6b/e86b8a3669c50fc32c95a4d4db9b3f35.m4a?auth_key=1799700872-Sth9HQ8T-0-81d85a88ae225bd534c260cfdfe8d38e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1012/e8/6b/e86b8a3669c50fc32c95a4d4db9b3f35.m4a?auth_key=1799740173-yg7q4a0u-0-2d334fdb880f48e0cf62a48ca5125851" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:49</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Lo7PspvB8a</link>
     </item>
@@ -756,7 +765,7 @@
       <description>20261011期：听见游戏的万千世界（下）</description>
       <guid isPermaLink="false">ttfm-2d9esKVw7d</guid>
       <pubDate>Sun, 11 Oct 2026 15:12:20 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1011/c8/81/c881c9e2e78ea57ca4f9d6bb3edd5d4f.m4a?auth_key=1799700872-YvljgQIJ-0-8964d913bc18127e2e271f63acf70e03" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1011/c8/81/c881c9e2e78ea57ca4f9d6bb3edd5d4f.m4a?auth_key=1799740173-jfMQD41M-0-1b27a5396b570dc820babe7e143e90e2" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:38</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/2d9esKVw7d</link>
     </item>
@@ -765,7 +774,7 @@
       <description>20261010期：听见游戏的万千世界（上）</description>
       <guid isPermaLink="false">ttfm-vdz8sOeAWa</guid>
       <pubDate>Sat, 10 Oct 2026 15:12:21 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1010/9d/11/9d11c6d0de44336dde6d991192feaac4.m4a?auth_key=1799700872-gGSd9s8S-0-e5be74db31731ed3a406dde596e5059a" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1010/9d/11/9d11c6d0de44336dde6d991192feaac4.m4a?auth_key=1799740173-Y1jpcILh-0-150e4628a37c6fd08fe59609fdeefec1" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:39</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOeAWa</link>
     </item>
@@ -774,7 +783,7 @@
       <description>20261009期：「大时代里的小人物」——我们该如何在不确定中安放自己？</description>
       <guid isPermaLink="false">ttfm-ZJ3esKbK3o</guid>
       <pubDate>Fri, 09 Oct 2026 15:02:16 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1009/a3/81/a381433ba529de5e5791244d01c4e0a1.m4a?auth_key=1799700872-8i8EJVaH-0-2cc162db62706cb59e627ba35e6be6a3" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1009/a3/81/a381433ba529de5e5791244d01c4e0a1.m4a?auth_key=1799740173-0u85X4Pl-0-455a16ebd44c6b4bef386008311f57f1" type="audio/mp4" length="0"/>
       <itunes:duration>00:35:15</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZJ3esKbK3o</link>
     </item>
@@ -783,7 +792,7 @@
       <description>20261008期：李清照的十二时辰（下）</description>
       <guid isPermaLink="false">ttfm-ndKes1Zzea</guid>
       <pubDate>Thu, 08 Oct 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1008/12/01/1201a970c3e50936c37baac10a2346c5.m4a?auth_key=1799700872-hN6MJK1Q-0-d882f689033537ccb52e927a3ddc914d" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1008/12/01/1201a970c3e50936c37baac10a2346c5.m4a?auth_key=1799740173-tEStsOxj-0-5ba8142129c646606e5d390d7db88728" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:55</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ndKes1Zzea</link>
     </item>
@@ -792,7 +801,7 @@
       <description>20261007期：李清照的十二时辰（上）</description>
       <guid isPermaLink="false">ttfm-gay7s9bjMd</guid>
       <pubDate>Wed, 07 Oct 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1007/9b/d9/9bd9b983752c95644c83cd013a35904a.m4a?auth_key=1799700872-kKVdfDo6-0-8e771d34c10e7c9a3e710b800b1217c8" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1007/9b/d9/9bd9b983752c95644c83cd013a35904a.m4a?auth_key=1799740173-Wep5gGAB-0-2a237d22f34140c861ae858f8d4d3d75" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:46</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/gay7s9bjMd</link>
     </item>
@@ -801,7 +810,7 @@
       <description>20261006期：《唐宋之变》——为什么说唐宋之变式中国的第二次近代化（下）</description>
       <guid isPermaLink="false">ttfm-Oo5psr6ORd</guid>
       <pubDate>Tue, 06 Oct 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1006/01/31/01313a3b9866785397f0c5bbf8dccaf6.m4a?auth_key=1799700872-uIA37eVV-0-018810de980a03ef0a7979ef76eaf69e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1006/01/31/01313a3b9866785397f0c5bbf8dccaf6.m4a?auth_key=1799740173-FZcNKYBe-0-8ca0ef33c12d97d6e23ce9a40eba87cf" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/Oo5psr6ORd</link>
     </item>
@@ -810,7 +819,7 @@
       <description>20261005期：《唐宋之变》——为什么说唐宋之变式中国的第二次近代化（上）</description>
       <guid isPermaLink="false">ttfm-PJQvsWWRKd</guid>
       <pubDate>Mon, 05 Oct 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1005/a7/9d/a79d4e37216679d6c69c55f503b0fa66.m4a?auth_key=1799700872-pFvgn2HN-0-a7d3d96b3a543c1b58bdbb805a122d2e" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1005/a7/9d/a79d4e37216679d6c69c55f503b0fa66.m4a?auth_key=1799740173-2vBrhb1L-0-14be22d3a24fa3f3acadf047c4b416a6" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:55</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/PJQvsWWRKd</link>
     </item>
@@ -819,7 +828,7 @@
       <description>20261004期：《给阿嬷的情书，给我们的情书》精编版</description>
       <guid isPermaLink="false">ttfm-OdPXszz16d</guid>
       <pubDate>Sun, 04 Oct 2026 15:12:21 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1004/f9/c9/f9c9383b39ce172b2d27099c80c575e1.m4a?auth_key=1799700872-eMp9ceM9-0-f6ddb65ccdf8ac23a4d96a421f57fd10" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1004/f9/c9/f9c9383b39ce172b2d27099c80c575e1.m4a?auth_key=1799740173-00AeSnmB-0-1c6a44b843f282c6db3022845fd848c9" type="audio/mp4" length="0"/>
       <itunes:duration>00:49:58</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/OdPXszz16d</link>
     </item>
@@ -828,7 +837,7 @@
       <description>20261003期：对话小柯原创音乐剧《西游“渡”记》</description>
       <guid isPermaLink="false">ttfm-4o6Qs99zyd</guid>
       <pubDate>Sat, 03 Oct 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1003/64/de/64de7b7cd12a4a143e3506341606c9fb.m4a?auth_key=1799700872-M4CO2loc-0-ffbfa2613c4f3a57a139e60389da7936" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1003/64/de/64de7b7cd12a4a143e3506341606c9fb.m4a?auth_key=1799740173-krDgPcNC-0-d4d6bd5b9565c4b5d36147356fe6cdb9" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:39</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/4o6Qs99zyd</link>
     </item>
@@ -837,7 +846,7 @@
       <description>20261002期：专访演员成泰燊——听热播剧《交锋》背后的故事</description>
       <guid isPermaLink="false">ttfm-raEvsAA9wJ</guid>
       <pubDate>Fri, 02 Oct 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1002/05/df/05dfa6ed078fd07673b543739bcc8f44.m4a?auth_key=1799700872-S4luPkTD-0-3f9bc78973a827ea15c77ece19497d86" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1002/05/df/05dfa6ed078fd07673b543739bcc8f44.m4a?auth_key=1799740173-dA0ex7LR-0-b03ea63b86513bb3caabc00cda69ee92" type="audio/mp4" length="0"/>
       <itunes:duration>00:33:42</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/raEvsAA9wJ</link>
     </item>
@@ -846,7 +855,7 @@
       <description>20261001期：《回收世界的人》——致敬努力生活的自己（下）</description>
       <guid isPermaLink="false">ttfm-ZdRjs880Yd</guid>
       <pubDate>Thu, 01 Oct 2026 15:02:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1001/a0/df/a0df4beb045f79349b588163ea5e4710.m4a?auth_key=1799700872-V2VXBhXe-0-1914c108173a9e4a3bd6d7c16c5ddcfc" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/1001/a0/df/a0df4beb045f79349b588163ea5e4710.m4a?auth_key=1799740173-L5kDsf61-0-5fe228091c3e8a986cf3cc204ff095d0" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:21</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ZdRjs880Yd</link>
     </item>
@@ -855,7 +864,7 @@
       <description>20260930期：《回收世界的人》——致敬努力生活的自己（上）</description>
       <guid isPermaLink="false">ttfm-vdz8sOOMba</guid>
       <pubDate>Wed, 30 Sep 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0930/c2/12/c212c47d05ef95fdc319ccecadccef32.m4a?auth_key=1799700872-6iTVxmCp-0-dd9e34cfa57481ab2b024472098c760c" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0930/c2/12/c212c47d05ef95fdc319ccecadccef32.m4a?auth_key=1799740173-lNNE3pFK-0-056fbce316e6a3cfde38c9e946da2430" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:20</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/vdz8sOOMba</link>
     </item>
@@ -864,7 +873,7 @@
       <description>20260929期：《钻洞营》——钓鱼城的“无名之辈”（下）</description>
       <guid isPermaLink="false">ttfm-ea8RsgglEd</guid>
       <pubDate>Tue, 29 Sep 2026 15:02:16 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0929/f8/68/f86898ebbbccdfd87e879e2714401d8d.m4a?auth_key=1799700872-9kmNdZ8y-0-8552e6c860225fef1bf0d4cfa3ba1925" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0929/f8/68/f86898ebbbccdfd87e879e2714401d8d.m4a?auth_key=1799740173-Cu3jsV3u-0-916f2a6e78fb0e31664cc7e6ff067a1d" type="audio/mp4" length="0"/>
       <itunes:duration>00:33:54</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/ea8RsgglEd</link>
     </item>
@@ -873,7 +882,7 @@
       <description>20260928期：《钻洞营》——钓鱼城的“无名之辈”（上）</description>
       <guid isPermaLink="false">ttfm-QJgAsYY7Bo</guid>
       <pubDate>Mon, 28 Sep 2026 15:02:16 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0928/28/42/2842a5e481aa4dc24423c0ce9620943a.m4a?auth_key=1799700872-Bl6DMks1-0-8c4f24e6547f8600c56e30271b9aecd5" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0928/28/42/2842a5e481aa4dc24423c0ce9620943a.m4a?auth_key=1799740173-Bq2hNA8Y-0-fbe93d12286b59e8b2bc92c65ab101b4" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:34</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QJgAsYY7Bo</link>
     </item>
@@ -882,7 +891,7 @@
       <description>20260927期：北大红楼读书会《在北大红楼回望鲁迅先生》</description>
       <guid isPermaLink="false">ttfm-6oDvsBB9LJ</guid>
       <pubDate>Sun, 27 Sep 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0927/0b/d2/0bd235cf31cbaaccddd3efe4db48597a.m4a?auth_key=1799700872-ma4P7NIu-0-f99cd3b57f58be35acf4a969ebaa0cae" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0927/0b/d2/0bd235cf31cbaaccddd3efe4db48597a.m4a?auth_key=1799740173-t2xUYZvW-0-f60c4d25d3d3adc66f86b56d943c1e71" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:39</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/6oDvsBB9LJ</link>
     </item>
@@ -891,7 +900,7 @@
       <description>20260926期：科普月特别节目《科普点亮生活》</description>
       <guid isPermaLink="false">ttfm-OdPXszzg0d</guid>
       <pubDate>Sat, 26 Sep 2026 15:12:22 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0926/2e/d8/2ed8912864dffc62614a1f3f3bda4522.m4a?auth_key=1799700872-nnm8bkNu-0-331cab6d6f1f8b8a396671c8721b2f90" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0926/2e/d8/2ed8912864dffc62614a1f3f3bda4522.m4a?auth_key=1799740173-euCWNu7t-0-e9f9f37e8d381143f8b0fbc3d4fdcd0a" type="audio/mp4" length="0"/>
       <itunes:duration>00:45:39</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/OdPXszzg0d</link>
     </item>
@@ -900,18 +909,9 @@
       <description>20260925期：专访著名相声演员李金斗</description>
       <guid isPermaLink="false">ttfm-QdBWs00O2o</guid>
       <pubDate>Fri, 25 Sep 2026 15:02:17 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0925/45/fb/45fb5194ec33440b99f9f55c2bceff76.m4a?auth_key=1799700872-mFUs5ONd-0-5be0a6ddaa9a95ff4e3f1e22caca9e14" type="audio/mp4" length="0"/>
+      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0925/45/fb/45fb5194ec33440b99f9f55c2bceff76.m4a?auth_key=1799740173-hJuEse5J-0-75c8ba813b672128beefeef263dd4477" type="audio/mp4" length="0"/>
       <itunes:duration>00:34:45</itunes:duration>
       <link>https://mobile.tingtingfm.com/v3/vod/2/QdBWs00O2o</link>
-    </item>
-    <item>
-      <title>20260924期：《铸造天帝》——揭开青铜器纹饰的奥秘（下）</title>
-      <description>20260924期：《铸造天帝》——揭开青铜器纹饰的奥秘（下）</description>
-      <guid isPermaLink="false">ttfm-Vob5sYY5Ad</guid>
-      <pubDate>Thu, 24 Sep 2026 15:01:18 +0800</pubDate>
-      <enclosure url="https://ttfm2018-oss-cdn.tingtingfm.com/radio/2026/0924/de/e2/dee2fb1767b02c11dddcd54e8663db18.m4a?auth_key=1799700872-Po4owfPQ-0-31b3e4cfd1e0fb97fc007f6b9df1c5dd" type="audio/mp4" length="0"/>
-      <itunes:duration>00:34:40</itunes:duration>
-      <link>https://mobile.tingtingfm.com/v3/vod/2/Vob5sYY5Ad</link>
     </item>
   </channel>
 </rss>
